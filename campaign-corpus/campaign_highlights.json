@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-11-29T07:47:53.893614+00:00",
-  "total_campaigns": 4030,
-  "active_campaigns": 1999,
+  "generated_at": "2026-11-29T20:45:32.566651+00:00",
+  "total_campaigns": 4209,
+  "active_campaigns": 2178,
   "ended_campaigns": 2031,
-  "new_this_run": 0,
+  "new_this_run": 179,
   "reactivated_this_run": 0,
-  "largest_campaign_ip_count": 2507,
+  "largest_campaign_ip_count": 2526,
   "largest_campaign_name": "mdrfckr SSH Key Injection",
   "top_ttp_ids": [
     {
       "ttp": "T1140",
-      "count": 1091
+      "count": 1092
     },
     {
       "ttp": "T1105",
-      "count": 173
+      "count": 175
     },
     {
       "ttp": "T1082",
-      "count": 157
+      "count": 159
     },
     {
       "ttp": "T1592",
-      "count": 122
+      "count": 124
     },
     {
       "ttp": "T1083",
-      "count": 113
+      "count": 114
     },
     {
       "ttp": "T1070",
-      "count": 92
+      "count": 93
     },
     {
       "ttp": "T1078",
-      "count": 91
+      "count": 92
     },
     {
       "ttp": "T1021.004",
-      "count": 77
+      "count": 78
     },
     {
       "ttp": "T1547",
-      "count": 70
+      "count": 71
     },
     {
       "ttp": "T1059.004",
-      "count": 62
+      "count": 63
     }
   ],
   "note": "session_count accumulation uses an IP-set-growth proxy, not individual session_id tracking, because command_clusters.json does not enumerate session IDs per cluster (unlike ssh_fingerprints.json). See tool docstring."
