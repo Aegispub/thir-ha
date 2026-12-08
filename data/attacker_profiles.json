@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:44:03.212132+00:00",
+  "generated_at": "2026-12-08T02:25:26.307663+00:00",
   "thresholds": {
     "credential_replay_min_unique_ips": 50,
     "fingerprint_concentration_min_sessions": 10000,
@@ -44,9 +44,9 @@
         "username": "admin",
         "password": "admin",
         "unique_source_ips": 478,
-        "total_success_events": 1021,
+        "total_success_events": 1022,
         "first_seen": "2026-08-30T14:51:51.555984+00:00",
-        "last_seen": "2026-12-07T08:44:02.675847+00:00",
+        "last_seen": "2026-12-08T02:25:25.820331+00:00",
         "note": "478 distinct source IPs successfully authenticated with this credential pair -- consistent with credential stuffing or botnet replay of a known-valid credential, not organic independent discovery."
       },
       {
@@ -64,9 +64,9 @@
         "username": "support",
         "password": "support",
         "unique_source_ips": 292,
-        "total_success_events": 932,
+        "total_success_events": 934,
         "first_seen": "2026-08-30T03:20:37.711864+00:00",
-        "last_seen": "2026-12-07T08:44:02.675847+00:00",
+        "last_seen": "2026-12-08T02:25:25.820331+00:00",
         "note": "292 distinct source IPs successfully authenticated with this credential pair -- consistent with credential stuffing or botnet replay of a known-valid credential, not organic independent discovery."
       },
       {
@@ -132,12 +132,12 @@
         "version_strings": [
           "SSH-2.0-Go"
         ],
-        "session_count": 64124,
-        "unique_ip_count_ever": 9,
-        "sessions_per_ip": 7124.9,
+        "session_count": 64127,
+        "unique_ip_count_ever": 10,
+        "sessions_per_ip": 6412.7,
         "first_seen": "2026-08-31T12:01:48.882615+00:00",
-        "last_seen": "2026-12-06T06:00:00.414594+00:00",
-        "note": "64124 cumulative sessions from only 9 distinct source IP(s) sharing one SSH client fingerprint -- a small, fixed, sustained source set, not broad opportunistic scanning."
+        "last_seen": "2026-12-08T00:55:03.248324+00:00",
+        "note": "64127 cumulative sessions from only 10 distinct source IP(s) sharing one SSH client fingerprint -- a small, fixed, sustained source set, not broad opportunistic scanning."
       }
     ]
   }
