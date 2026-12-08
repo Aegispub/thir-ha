@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-08T00:56:53Z",
-  "total_attacks": 33,
-  "unique_ips": 20,
-  "confirmed_threats": 31,
-  "false_positives": 2,
-  "fp_rate": 0.0606,
-  "high_severity": 20,
-  "medium_severity": 0,
-  "low_severity": 13,
-  "total_ttps": 6,
+  "generated_at": "2026-12-08T22:45:19Z",
+  "total_attacks": 659,
+  "unique_ips": 266,
+  "confirmed_threats": 573,
+  "false_positives": 86,
+  "fp_rate": 0.1305,
+  "high_severity": 389,
+  "medium_severity": 1,
+  "low_severity": 269,
+  "total_ttps": 7,
   "top_ttps": [
     {
       "ttp": "T1592",
-      "count": 23
+      "count": 414
     },
     {
       "ttp": "T1078",
-      "count": 20
+      "count": 389
     },
     {
-      "ttp": "T1021.004",
-      "count": 2
+      "ttp": "T1059.004",
+      "count": 220
     },
     {
-      "ttp": "T1110.001",
-      "count": 1
+      "ttp": "T1083",
+      "count": 9
     },
     {
       "ttp": "T1105",
-      "count": 1
+      "count": 8
     }
   ],
   "honeypot_status": "HEALTHY",
   "integrity_status": "OK",
-  "unique_countries": 12,
-  "peak_sessions": 33,
+  "unique_countries": 53,
+  "peak_sessions": 659,
   "peak_date": "2026-12-08",
-  "peak_unique_ips": 20,
+  "peak_unique_ips": 266,
   "peak_ip_date": "2026-12-08",
-  "peak_confirmed_threats": 31,
+  "peak_confirmed_threats": 573,
   "peak_threats_date": "2026-12-08"
 }
