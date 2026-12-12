@@ -1,109 +1,59 @@
 {
-  "generated_at": "2026-12-11T04:57:48Z",
+  "generated_at": "2026-12-12T04:43:41Z",
   "threshold_used": 25,
-  "total_cases_in": 61,
-  "confirmed_threats": 52,
-  "flagged_as_fp": 9,
-  "fp_rate": 0.1475,
+  "total_cases_in": 35,
+  "confirmed_threats": 32,
+  "flagged_as_fp": 3,
+  "fp_rate": 0.0857,
   "fp_cases": [
     {
-      "case_id": "IR-3cd93bd52ddb",
-      "src_ip": "195.160.222.150",
+      "case_id": "IR-61ab92e7ddf7",
+      "src_ip": "102.209.220.17",
+      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
+    },
+    {
+      "case_id": "IR-34771507a346",
+      "src_ip": "200.68.152.137",
+      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
+    },
+    {
+      "case_id": "IR-19bb7dc7ccce",
+      "src_ip": "147.185.132.162",
       "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-c671aeb63fca",
-      "src_ip": "178.207.171.116",
-      "reason": "AbuseIPDB score 5 below threshold 25"
-    },
-    {
-      "case_id": "IR-14783382b656",
-      "src_ip": "69.164.214.183",
-      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
-    },
-    {
-      "case_id": "IR-3d60270e879c",
-      "src_ip": "147.185.133.94",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-7c0047a88b02",
-      "src_ip": "45.89.63.172",
-      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
-    },
-    {
-      "case_id": "IR-2976ddf716bb",
-      "src_ip": "180.191.59.93",
-      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
-    },
-    {
-      "case_id": "IR-9edb27d52b6d",
-      "src_ip": "197.238.9.206",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-118e320252a5",
-      "src_ip": "137.184.68.122",
-      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
-    },
-    {
-      "case_id": "IR-0e08a5007619",
-      "src_ip": "24.5.223.8",
-      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
     }
   ],
   "clean_cases": [
-    "IR-15a2e1a8f9bf",
-    "IR-1a017efc2d77",
-    "IR-dcc20d889cff",
-    "IR-75d6fe1c7f70",
-    "IR-7cfd8b148e51",
-    "IR-02152dceeede",
-    "IR-7a2da14bcac3",
-    "IR-9eb4831958c0",
-    "IR-c920b2d2e8f1",
-    "IR-0bfb42dea692",
-    "IR-77f77f938ff4",
-    "IR-2952e34d96dc",
-    "IR-eee5318387ab",
-    "IR-04c71045eb99",
-    "IR-45c429893869",
-    "IR-0737b179681c",
-    "IR-5bb1f7351018",
-    "IR-a5e3949a8af6",
-    "IR-bf28fe30d785",
-    "IR-814b3187a110",
-    "IR-8a0c716b73cf",
-    "IR-0eaf785f776d",
-    "IR-40f1f536a26a",
-    "IR-1f1a86ae7608",
-    "IR-394d5956dac3",
-    "IR-a76e3f5242f1",
-    "IR-e1a4e771dbc4",
-    "IR-de1fc32f3c1f",
-    "IR-0a3de23fe761",
-    "IR-4df118a465fa",
-    "IR-3185e8413dd8",
-    "IR-d50be3f3fedb",
-    "IR-66bff3d67252",
-    "IR-1d8d8f71650b",
-    "IR-d57d90365a71",
-    "IR-603331f1b957",
-    "IR-7fdadb10202b",
-    "IR-ddc7898c0f99",
-    "IR-46740383ae1c",
-    "IR-0ff54b043a86",
-    "IR-30a925417439",
-    "IR-9d10d26dbae1",
-    "IR-6ebd8973204a",
-    "IR-813f3838f161",
-    "IR-f8e234d6a02a",
-    "IR-b19d807bc6c5",
-    "IR-b59935fbdfad",
-    "IR-747139d803fd",
-    "IR-32aed6bd4c8b",
-    "IR-e89fe965082b",
-    "IR-87d4934f7243",
-    "IR-a0f85639e71d"
+    "IR-367397ad2b1c",
+    "IR-97c19f414749",
+    "IR-2aaadf91b764",
+    "IR-8c7273bd9f10",
+    "IR-5f3b98f58fc3",
+    "IR-d8ea03650e03",
+    "IR-3666c910ba84",
+    "IR-fb5a471b7d7c",
+    "IR-f2fd84a75f35",
+    "IR-d40d40371d9e",
+    "IR-bc97c4dfc43e",
+    "IR-8c5942ecc116",
+    "IR-127efd00d7a7",
+    "IR-c1c7d46814fc",
+    "IR-15f3d6668133",
+    "IR-fd817c87fb0d",
+    "IR-3e472b6a196c",
+    "IR-28eea23c54d5",
+    "IR-ba7b9d1decc7",
+    "IR-c7c7a8e37ed8",
+    "IR-39d42eca93b8",
+    "IR-fdbb1c4b5207",
+    "IR-aa1d01e7be28",
+    "IR-e8410b14c870",
+    "IR-3c7ecb4fc5a1",
+    "IR-7f19a583479e",
+    "IR-ccacc6e23786",
+    "IR-341ebd088c89",
+    "IR-ab251d4e3c3c",
+    "IR-faa8fc484c7c",
+    "IR-3ea0c81ffeb0",
+    "IR-abf471b3930e"
   ]
 }
