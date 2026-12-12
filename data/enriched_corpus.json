@@ -1402,7 +1402,6 @@
     "enriched_at": "2026-12-08T02:25:25.269600+00:00",
     "enrichment_ttl_days": 7,
     "_seen_case_ids": {
-      "IR-cbd2fe35ffd7": "2026-12-09T06:16:54.906070Z",
       "IR-7a2da14bcac3": "2026-12-11T02:30:33.666704Z"
     }
   },
@@ -48734,9 +48733,9 @@
   },
   "80.94.95.118": {
     "first_seen": "2026-09-04T16:34:45.444216+00:00",
-    "last_seen": "2026-12-11T02:42:49.102805+00:00",
-    "session_count": 275,
-    "login_success_count": 275,
+    "last_seen": "2026-12-12T01:17:15.814987+00:00",
+    "session_count": 276,
+    "login_success_count": 276,
     "last_session_severity": "HIGH",
     "ttps_observed": [
       "T1078",
@@ -48756,7 +48755,8 @@
     "enriched_at": "2026-12-06T20:47:12.808435+00:00",
     "enrichment_ttl_days": 7,
     "_seen_case_ids": {
-      "IR-2952e34d96dc": "2026-12-11T02:42:49.102805Z"
+      "IR-2952e34d96dc": "2026-12-11T02:42:49.102805Z",
+      "IR-8c7273bd9f10": "2026-12-12T01:17:15.814987Z"
     }
   },
   "81.23.170.238": {
@@ -52574,8 +52574,8 @@
   },
   "139.19.117.129": {
     "first_seen": "2026-09-05T10:14:57.242114+00:00",
-    "last_seen": "2026-12-02T02:49:36.375811+00:00",
-    "session_count": 258,
+    "last_seen": "2026-12-12T02:46:10.599906+00:00",
+    "session_count": 260,
     "login_success_count": 0,
     "last_session_severity": "LOW",
     "ttps_observed": [
@@ -52586,16 +52586,19 @@
     "malware_downloaded": false,
     "abuse_score": 100,
     "country": "DE",
-    "asn": "",
+    "asn": "AS680",
     "isp": "Max-Planck-Institut fuer Informatik",
-    "org": "",
+    "org": "AS680 Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.",
     "is_tor": false,
     "is_proxy": false,
     "is_vpn": false,
     "otx_pulses": 50,
-    "enriched_at": "2026-11-29T20:45:32.155361+00:00",
+    "enriched_at": "2026-12-12T05:59:49.042153+00:00",
     "enrichment_ttl_days": 7,
-    "_seen_case_ids": {}
+    "_seen_case_ids": {
+      "IR-fb5a471b7d7c": "2026-12-12T01:46:09.652261Z",
+      "IR-ccacc6e23786": "2026-12-12T02:46:10.599906Z"
+    }
   },
   "14.103.117.84": {
     "first_seen": "2026-09-05T07:58:58.820946+00:00",
@@ -83691,9 +83694,7 @@
     "otx_pulses": 32,
     "enriched_at": "2026-12-09T11:49:05.172907+00:00",
     "enrichment_ttl_days": 7,
-    "_seen_case_ids": {
-      "IR-fa7a06a54911": "2026-12-09T06:09:51.937161Z"
-    }
+    "_seen_case_ids": {}
   },
   "78.84.93.28": {
     "first_seen": "2026-09-11T10:48:13.409281+00:00",
@@ -143167,9 +143168,7 @@
     "otx_pulses": 50,
     "enriched_at": "2026-12-06T20:47:12.808435+00:00",
     "enrichment_ttl_days": 7,
-    "_seen_case_ids": {
-      "IR-52f9ef23be06": "2026-12-10T00:54:34.123687Z"
-    }
+    "_seen_case_ids": {}
   },
   "106.13.107.35": {
     "first_seen": "2026-09-23T05:15:32.996731+00:00",
@@ -173374,9 +173373,7 @@
     "otx_pulses": 0,
     "enriched_at": "2026-11-30T08:49:07.218336+00:00",
     "enrichment_ttl_days": 30,
-    "_seen_case_ids": {
-      "IR-e6951b549e0f": "2026-12-10T00:34:55.634256Z"
-    }
+    "_seen_case_ids": {}
   },
   "122.240.169.104": {
     "first_seen": "2026-09-29T05:09:40.373060+00:00",
@@ -186754,11 +186751,13 @@
   },
   "66.132.172.140": {
     "first_seen": "2026-10-02T07:50:33.954184+00:00",
-    "last_seen": "2026-10-13T12:37:55.928605+00:00",
-    "session_count": 2,
+    "last_seen": "2026-12-12T02:03:30.011026+00:00",
+    "session_count": 3,
     "login_success_count": 0,
     "last_session_severity": "LOW",
-    "ttps_observed": [],
+    "ttps_observed": [
+      "T1592"
+    ],
     "commands_observed": false,
     "malware_downloaded": false,
     "abuse_score": 100,
@@ -186770,9 +186769,11 @@
     "is_proxy": false,
     "is_vpn": false,
     "otx_pulses": 50,
-    "enriched_at": "2026-10-13T19:25:53.277039+00:00",
+    "enriched_at": "2026-12-12T05:59:49.042153+00:00",
     "enrichment_ttl_days": 7,
-    "_seen_case_ids": {}
+    "_seen_case_ids": {
+      "IR-d40d40371d9e": "2026-12-12T02:03:30.011026Z"
+    }
   },
   "66.132.172.208": {
     "first_seen": "2026-10-02T04:08:06.704803+00:00",
@@ -191119,8 +191120,8 @@
   },
   "165.22.105.175": {
     "first_seen": "2026-10-04T00:00:47.409780+00:00",
-    "last_seen": "2026-12-09T06:29:48.591607+00:00",
-    "session_count": 81,
+    "last_seen": "2026-12-12T01:31:44.254950+00:00",
+    "session_count": 82,
     "login_success_count": 0,
     "last_session_severity": "LOW",
     "ttps_observed": [],
@@ -191138,7 +191139,7 @@
     "enriched_at": "2026-12-09T11:49:05.172907+00:00",
     "enrichment_ttl_days": 7,
     "_seen_case_ids": {
-      "IR-edea47110a6e": "2026-12-09T06:29:48.591607Z"
+      "IR-d8ea03650e03": "2026-12-12T01:31:44.254950Z"
     }
   },
   "169.58.238.126": {
@@ -223948,8 +223949,8 @@
   },
   "70.32.86.195": {
     "first_seen": "2026-10-14T00:35:42.342793+00:00",
-    "last_seen": "2026-12-09T06:18:19.675274+00:00",
-    "session_count": 44,
+    "last_seen": "2026-12-12T02:52:38.229425+00:00",
+    "session_count": 45,
     "login_success_count": 0,
     "last_session_severity": "LOW",
     "ttps_observed": [],
@@ -223964,10 +223965,10 @@
     "is_proxy": false,
     "is_vpn": false,
     "otx_pulses": 50,
-    "enriched_at": "2026-12-04T13:27:58.814570+00:00",
+    "enriched_at": "2026-12-12T05:59:49.042153+00:00",
     "enrichment_ttl_days": 7,
     "_seen_case_ids": {
-      "IR-83d24f684f60": "2026-12-09T06:18:19.675274Z"
+      "IR-3ea0c81ffeb0": "2026-12-12T02:52:38.229425Z"
     }
   },
   "84.46.241.102": {
@@ -246450,9 +246451,7 @@
     "otx_pulses": 0,
     "enriched_at": "2026-12-03T15:12:15.409608+00:00",
     "enrichment_ttl_days": 30,
-    "_seen_case_ids": {
-      "IR-47080191546a": "2026-12-09T06:17:08.997553Z"
-    }
+    "_seen_case_ids": {}
   },
   "152.200.183.148": {
     "first_seen": "2026-10-21T07:58:54.184794+00:00",
@@ -247180,9 +247179,7 @@
     "otx_pulses": 0,
     "enriched_at": "2026-11-20T20:37:38.028955+00:00",
     "enrichment_ttl_days": 30,
-    "_seen_case_ids": {
-      "IR-427664288bbd": "2026-12-09T06:12:01.817195Z"
-    }
+    "_seen_case_ids": {}
   },
   "200.138.46.131": {
     "first_seen": "2026-10-21T01:00:34.047577+00:00",
@@ -255603,9 +255600,7 @@
     "otx_pulses": 0,
     "enriched_at": "2026-11-24T00:09:31.827369+00:00",
     "enrichment_ttl_days": 30,
-    "_seen_case_ids": {
-      "IR-2a233a83d503": "2026-12-09T06:37:54.720164Z"
-    }
+    "_seen_case_ids": {}
   },
   "138.124.124.210": {
     "first_seen": "2026-10-24T11:57:51.626371+00:00",
@@ -298133,9 +298128,7 @@
     "otx_pulses": 50,
     "enriched_at": "2026-12-10T03:26:36.436793+00:00",
     "enrichment_ttl_days": 30,
-    "_seen_case_ids": {
-      "IR-89463d8b1c36": "2026-12-10T00:52:11.626107Z"
-    }
+    "_seen_case_ids": {}
   },
   "52.161.51.64": {
     "first_seen": "2026-11-03T15:41:24.719899+00:00",
@@ -315392,9 +315385,9 @@
   },
   "35.210.160.81": {
     "first_seen": "2026-11-10T03:00:26.127344+00:00",
-    "last_seen": "2026-12-11T04:51:22.867745+00:00",
-    "session_count": 10,
-    "login_success_count": 7,
+    "last_seen": "2026-12-12T02:43:41.060138+00:00",
+    "session_count": 12,
+    "login_success_count": 8,
     "last_session_severity": "HIGH",
     "ttps_observed": [
       "T1078",
@@ -315419,7 +315412,9 @@
       "IR-32aed6bd4c8b": "2026-12-11T04:51:16.577983Z",
       "IR-e89fe965082b": "2026-12-11T04:51:16.585181Z",
       "IR-87d4934f7243": "2026-12-11T04:51:21.963847Z",
-      "IR-a0f85639e71d": "2026-12-11T04:51:22.867745Z"
+      "IR-a0f85639e71d": "2026-12-11T04:51:22.867745Z",
+      "IR-aa1d01e7be28": "2026-12-12T02:43:20.694185Z",
+      "IR-e8410b14c870": "2026-12-12T02:43:41.060138Z"
     }
   },
   "35.210.4.255": {
@@ -348901,9 +348896,9 @@
   },
   "35.206.178.206": {
     "first_seen": "2026-11-17T09:40:11.596192+00:00",
-    "last_seen": "2026-11-17T09:40:14.988869+00:00",
-    "session_count": 2,
-    "login_success_count": 1,
+    "last_seen": "2026-12-12T02:45:39.306573+00:00",
+    "session_count": 4,
+    "login_success_count": 2,
     "last_session_severity": "LOW",
     "ttps_observed": [
       "T1078",
@@ -348919,10 +348914,13 @@
     "is_tor": false,
     "is_proxy": false,
     "is_vpn": false,
-    "otx_pulses": 6,
-    "enriched_at": "2026-11-17T21:10:46.756627+00:00",
+    "otx_pulses": 45,
+    "enriched_at": "2026-12-12T05:59:49.042153+00:00",
     "enrichment_ttl_days": 7,
-    "_seen_case_ids": {}
+    "_seen_case_ids": {
+      "IR-3c7ecb4fc5a1": "2026-12-12T02:45:39.306573Z",
+      "IR-7f19a583479e": "2026-12-12T02:45:39.195515Z"
+    }
   },
   "35.210.236.56": {
     "first_seen": "2026-11-17T05:17:04.443075+00:00",
@@ -355568,9 +355566,7 @@
     "otx_pulses": 24,
     "enriched_at": "2026-12-10T03:26:36.436793+00:00",
     "enrichment_ttl_days": 7,
-    "_seen_case_ids": {
-      "IR-ce9b76f7dd0d": "2026-12-10T00:36:14.979806Z"
-    }
+    "_seen_case_ids": {}
   },
   "146.158.111.113": {
     "first_seen": "2026-11-19T14:17:29.723023+00:00",
@@ -395497,9 +395493,7 @@
     "otx_pulses": 50,
     "enriched_at": "2026-12-10T03:26:36.436793+00:00",
     "enrichment_ttl_days": 7,
-    "_seen_case_ids": {
-      "IR-4dfb74f18aec": "2026-12-10T00:35:37.412361Z"
-    }
+    "_seen_case_ids": {}
   },
   "98.81.148.54": {
     "first_seen": "2026-11-29T01:19:38.346409+00:00",
@@ -398804,8 +398798,8 @@
   },
   "85.155.15.188": {
     "first_seen": "2026-11-30T02:17:55.315459+00:00",
-    "last_seen": "2026-12-03T01:48:05.474586+00:00",
-    "session_count": 2,
+    "last_seen": "2026-12-12T02:46:34.258397+00:00",
+    "session_count": 3,
     "login_success_count": 0,
     "last_session_severity": "LOW",
     "ttps_observed": [
@@ -398821,10 +398815,12 @@
     "is_tor": false,
     "is_proxy": false,
     "is_vpn": false,
-    "otx_pulses": 5,
-    "enriched_at": "2026-11-30T08:49:07.218336+00:00",
+    "otx_pulses": 50,
+    "enriched_at": "2026-12-12T05:59:49.042153+00:00",
     "enrichment_ttl_days": 7,
-    "_seen_case_ids": {}
+    "_seen_case_ids": {
+      "IR-341ebd088c89": "2026-12-12T02:46:34.258397Z"
+    }
   },
   "101.47.20.56": {
     "first_seen": "2026-11-30T16:33:16.850145+00:00",
@@ -402320,9 +402316,7 @@
     "otx_pulses": 0,
     "enriched_at": "2026-12-09T11:49:05.172907+00:00",
     "enrichment_ttl_days": 7,
-    "_seen_case_ids": {
-      "IR-9ee8ecc34618": "2026-12-09T06:10:48.136175Z"
-    }
+    "_seen_case_ids": {}
   },
   "47.109.104.63": {
     "first_seen": "2026-12-02T06:39:50.931617+00:00",
@@ -407972,12 +407966,13 @@
   },
   "35.210.19.131": {
     "first_seen": "2026-12-05T07:02:21.250717+00:00",
-    "last_seen": "2026-12-05T07:02:41.571999+00:00",
-    "session_count": 2,
+    "last_seen": "2026-12-12T02:47:39.897526+00:00",
+    "session_count": 3,
     "login_success_count": 1,
-    "last_session_severity": "HIGH",
+    "last_session_severity": "LOW",
     "ttps_observed": [
-      "T1078"
+      "T1078",
+      "T1592"
     ],
     "commands_observed": true,
     "malware_downloaded": false,
@@ -407992,7 +407987,9 @@
     "otx_pulses": 50,
     "enriched_at": "2026-12-05T20:45:59.483529+00:00",
     "enrichment_ttl_days": 7,
-    "_seen_case_ids": {}
+    "_seen_case_ids": {
+      "IR-ab251d4e3c3c": "2026-12-12T02:47:39.897526Z"
+    }
   },
   "35.210.47.20": {
     "first_seen": "2026-12-05T06:48:02.396509+00:00",
@@ -411398,8 +411395,8 @@
   },
   "104.238.118.239": {
     "first_seen": "2026-12-07T04:07:41.918351+00:00",
-    "last_seen": "2026-12-11T03:08:49.852478+00:00",
-    "session_count": 6,
+    "last_seen": "2026-12-12T01:21:41.259851+00:00",
+    "session_count": 7,
     "login_success_count": 0,
     "last_session_severity": "LOW",
     "ttps_observed": [],
@@ -411417,7 +411414,8 @@
     "enriched_at": "2026-12-07T08:44:02.113621+00:00",
     "enrichment_ttl_days": 7,
     "_seen_case_ids": {
-      "IR-45c429893869": "2026-12-11T03:08:49.852478Z"
+      "IR-45c429893869": "2026-12-11T03:08:49.852478Z",
+      "IR-5f3b98f58fc3": "2026-12-12T01:21:41.259851Z"
     }
   },
   "106.0.165.219": {
@@ -417675,10 +417673,7 @@
     "otx_pulses": 21,
     "enriched_at": "2026-12-09T11:49:05.172907+00:00",
     "enrichment_ttl_days": 7,
-    "_seen_case_ids": {
-      "IR-82a8756a5380": "2026-12-09T06:46:30.694957Z",
-      "IR-f071f8a39870": "2026-12-09T06:46:42.086559Z"
-    }
+    "_seen_case_ids": {}
   },
   "162.216.149.30": {
     "first_seen": "2026-12-09T00:08:42.726596+00:00",
@@ -417747,9 +417742,7 @@
     "otx_pulses": 0,
     "enriched_at": "2026-12-09T11:49:05.172907+00:00",
     "enrichment_ttl_days": 30,
-    "_seen_case_ids": {
-      "IR-8e6d0143589c": "2026-12-09T06:45:09.255976Z"
-    }
+    "_seen_case_ids": {}
   },
   "181.46.164.149": {
     "first_seen": "2026-12-09T04:24:00.188641+00:00",
@@ -417866,10 +417859,7 @@
     "otx_pulses": 50,
     "enriched_at": "2026-12-09T11:49:05.172907+00:00",
     "enrichment_ttl_days": 7,
-    "_seen_case_ids": {
-      "IR-0ab553645480": "2026-12-09T06:02:10.447108Z",
-      "IR-cd0da7d0f3ce": "2026-12-09T06:51:45.087651Z"
-    }
+    "_seen_case_ids": {}
   },
   "195.66.192.18": {
     "first_seen": "2026-12-09T05:10:35.609783+00:00",
@@ -417957,9 +417947,7 @@
     "otx_pulses": 3,
     "enriched_at": "2026-12-09T11:49:05.172907+00:00",
     "enrichment_ttl_days": 7,
-    "_seen_case_ids": {
-      "IR-40d3eb5a73df": "2026-12-09T06:07:25.615469Z"
-    }
+    "_seen_case_ids": {}
   },
   "35.139.120.164": {
     "first_seen": "2026-12-09T01:12:19.426398+00:00",
@@ -418251,9 +418239,7 @@
     "otx_pulses": 30,
     "enriched_at": "2026-12-10T03:26:36.436793+00:00",
     "enrichment_ttl_days": 7,
-    "_seen_case_ids": {
-      "IR-966c32b99ff7": "2026-12-10T00:43:47.267790Z"
-    }
+    "_seen_case_ids": {}
   },
   "151.250.165.127": {
     "first_seen": "2026-12-10T00:40:03.305001+00:00",
@@ -418275,9 +418261,7 @@
     "otx_pulses": 0,
     "enriched_at": "2026-12-10T03:26:36.436793+00:00",
     "enrichment_ttl_days": 30,
-    "_seen_case_ids": {
-      "IR-1cc90aaa45d9": "2026-12-10T00:40:16.241731Z"
-    }
+    "_seen_case_ids": {}
   },
   "190.5.49.8": {
     "first_seen": "2026-12-10T00:38:39.847679+00:00",
@@ -418299,9 +418283,7 @@
     "otx_pulses": 2,
     "enriched_at": "2026-12-10T03:26:36.436793+00:00",
     "enrichment_ttl_days": 7,
-    "_seen_case_ids": {
-      "IR-0f6ba4305030": "2026-12-10T00:38:39.849250Z"
-    }
+    "_seen_case_ids": {}
   },
   "194.177.14.0": {
     "first_seen": "2026-12-10T00:36:16.967864+00:00",
@@ -418323,9 +418305,7 @@
     "otx_pulses": 0,
     "enriched_at": "2026-12-10T03:26:36.436793+00:00",
     "enrichment_ttl_days": 30,
-    "_seen_case_ids": {
-      "IR-cb1a1e8d18da": "2026-12-10T00:36:16.972566Z"
-    }
+    "_seen_case_ids": {}
   },
   "216.25.90.12": {
     "first_seen": "2026-12-10T00:45:31.348709+00:00",
@@ -418347,9 +418327,7 @@
     "otx_pulses": 50,
     "enriched_at": "2026-12-10T03:26:36.436793+00:00",
     "enrichment_ttl_days": 30,
-    "_seen_case_ids": {
-      "IR-4a04a3c9c813": "2026-12-10T00:45:31.556339Z"
-    }
+    "_seen_case_ids": {}
   },
   "69.5.169.147": {
     "first_seen": "2026-12-10T00:51:24.213471+00:00",
@@ -418371,9 +418349,7 @@
     "otx_pulses": 50,
     "enriched_at": "2026-12-10T03:26:36.436793+00:00",
     "enrichment_ttl_days": 30,
-    "_seen_case_ids": {
-      "IR-958d7b4c18e7": "2026-12-10T00:51:24.306550Z"
-    }
+    "_seen_case_ids": {}
   },
   "77.239.124.221": {
     "first_seen": "2026-12-10T00:34:00.682342+00:00",
@@ -418398,10 +418374,7 @@
     "otx_pulses": 7,
     "enriched_at": "2026-12-10T03:26:36.436793+00:00",
     "enrichment_ttl_days": 7,
-    "_seen_case_ids": {
-      "IR-aa88b21de9a3": "2026-12-10T00:34:09.260015Z",
-      "IR-f4680e14b62c": "2026-12-10T00:55:02.249815Z"
-    }
+    "_seen_case_ids": {}
   },
   "114.98.230.202": {
     "first_seen": "2026-12-11T03:06:27.399791+00:00",
@@ -418712,6 +418685,367 @@
     "enrichment_ttl_days": 7,
     "_seen_case_ids": {
       "IR-de1fc32f3c1f": "2026-12-11T03:53:16.106957Z"
+    }
+  },
+  "102.209.220.17": {
+    "first_seen": "2026-12-12T01:10:58.835192+00:00",
+    "last_seen": "2026-12-12T01:10:58.836520+00:00",
+    "session_count": 1,
+    "login_success_count": 0,
+    "last_session_severity": "LOW",
+    "ttps_observed": [],
+    "commands_observed": false,
+    "malware_downloaded": false,
+    "abuse_score": 62,
+    "country": "CI",
+    "asn": "AS29571",
+    "isp": "ORANGE COTE D'IVOIRE",
+    "org": "AS29571 Orange C\u00f4te d'Ivoire",
+    "is_tor": false,
+    "is_proxy": false,
+    "is_vpn": false,
+    "otx_pulses": 4,
+    "enriched_at": "2026-12-12T05:59:49.042153+00:00",
+    "enrichment_ttl_days": 30,
+    "_seen_case_ids": {
+      "IR-61ab92e7ddf7": "2026-12-12T01:10:58.836520Z"
+    }
+  },
+  "118.145.111.33": {
+    "first_seen": "2026-12-12T01:31:17.582308+00:00",
+    "last_seen": "2026-12-12T01:31:19.212469+00:00",
+    "session_count": 1,
+    "login_success_count": 1,
+    "last_session_severity": "HIGH",
+    "ttps_observed": [
+      "T1078",
+      "T1592"
+    ],
+    "commands_observed": false,
+    "malware_downloaded": false,
+    "abuse_score": 100,
+    "country": "CN",
+    "asn": "AS137718",
+    "isp": "Beijing Volcano Engine Technology Co., Ltd.",
+    "org": "AS137718 Beijing Volcano Engine Technology Co., Ltd.",
+    "is_tor": false,
+    "is_proxy": false,
+    "is_vpn": false,
+    "otx_pulses": 42,
+    "enriched_at": "2026-12-12T05:59:49.042153+00:00",
+    "enrichment_ttl_days": 7,
+    "_seen_case_ids": {
+      "IR-3666c910ba84": "2026-12-12T01:31:19.212469Z"
+    }
+  },
+  "118.99.124.243": {
+    "first_seen": "2026-12-12T02:05:22.399383+00:00",
+    "last_seen": "2026-12-12T02:05:24.225754+00:00",
+    "session_count": 2,
+    "login_success_count": 1,
+    "last_session_severity": "HIGH",
+    "ttps_observed": [
+      "T1078",
+      "T1592"
+    ],
+    "commands_observed": false,
+    "malware_downloaded": false,
+    "abuse_score": 100,
+    "country": "ID",
+    "asn": "AS17451",
+    "isp": "Biznet Networks",
+    "org": "AS17451 BIZNET NETWORKS",
+    "is_tor": false,
+    "is_proxy": false,
+    "is_vpn": false,
+    "otx_pulses": 2,
+    "enriched_at": "2026-12-12T05:59:49.042153+00:00",
+    "enrichment_ttl_days": 7,
+    "_seen_case_ids": {
+      "IR-bc97c4dfc43e": "2026-12-12T02:05:24.225754Z",
+      "IR-8c5942ecc116": "2026-12-12T02:05:24.223559Z"
+    }
+  },
+  "139.59.58.140": {
+    "first_seen": "2026-12-12T02:12:21.058483+00:00",
+    "last_seen": "2026-12-12T02:12:21.533747+00:00",
+    "session_count": 1,
+    "login_success_count": 0,
+    "last_session_severity": "LOW",
+    "ttps_observed": [
+      "T1592"
+    ],
+    "commands_observed": false,
+    "malware_downloaded": false,
+    "abuse_score": 100,
+    "country": "IN",
+    "asn": "AS14061",
+    "isp": "DigitalOcean, LLC",
+    "org": "AS14061 DigitalOcean, LLC",
+    "is_tor": false,
+    "is_proxy": false,
+    "is_vpn": false,
+    "otx_pulses": 0,
+    "enriched_at": "2026-12-12T05:59:49.042153+00:00",
+    "enrichment_ttl_days": 7,
+    "_seen_case_ids": {
+      "IR-c1c7d46814fc": "2026-12-12T02:12:21.533747Z"
+    }
+  },
+  "147.185.132.162": {
+    "first_seen": "2026-12-12T02:45:30.399529+00:00",
+    "last_seen": "2026-12-12T02:45:30.546613+00:00",
+    "session_count": 1,
+    "login_success_count": 0,
+    "last_session_severity": "LOW",
+    "ttps_observed": [],
+    "commands_observed": false,
+    "malware_downloaded": false,
+    "abuse_score": 0,
+    "country": "US",
+    "asn": "AS396982",
+    "isp": "Palo Alto Networks, Inc",
+    "org": "AS396982 Google LLC",
+    "is_tor": false,
+    "is_proxy": false,
+    "is_vpn": false,
+    "otx_pulses": 50,
+    "enriched_at": "2026-12-12T05:59:49.042153+00:00",
+    "enrichment_ttl_days": 30,
+    "_seen_case_ids": {
+      "IR-19bb7dc7ccce": "2026-12-12T02:45:30.546613Z"
+    }
+  },
+  "151.243.11.196": {
+    "first_seen": "2026-12-12T02:07:55.134323+00:00",
+    "last_seen": "2026-12-12T02:07:58.635230+00:00",
+    "session_count": 1,
+    "login_success_count": 0,
+    "last_session_severity": "LOW",
+    "ttps_observed": [],
+    "commands_observed": false,
+    "malware_downloaded": false,
+    "abuse_score": 100,
+    "country": "NL",
+    "asn": "AS209630",
+    "isp": "LLC VASH KREDIT BANK",
+    "org": "AS209630 LLC VASH KREDIT BANK",
+    "is_tor": false,
+    "is_proxy": false,
+    "is_vpn": false,
+    "otx_pulses": 38,
+    "enriched_at": "2026-12-12T05:59:49.042153+00:00",
+    "enrichment_ttl_days": 7,
+    "_seen_case_ids": {
+      "IR-127efd00d7a7": "2026-12-12T02:07:58.635230Z"
+    }
+  },
+  "181.225.190.248": {
+    "first_seen": "2026-12-12T02:40:08.101140+00:00",
+    "last_seen": "2026-12-12T02:40:08.795636+00:00",
+    "session_count": 1,
+    "login_success_count": 0,
+    "last_session_severity": "LOW",
+    "ttps_observed": [],
+    "commands_observed": false,
+    "malware_downloaded": false,
+    "abuse_score": 100,
+    "country": "CO",
+    "asn": "AS272139",
+    "isp": "@ DIGITAL GROUP S.A.S.",
+    "org": "AS272139 @ DIGITAL GROUP S.A.S.",
+    "is_tor": false,
+    "is_proxy": false,
+    "is_vpn": false,
+    "otx_pulses": 1,
+    "enriched_at": "2026-12-12T05:59:49.042153+00:00",
+    "enrichment_ttl_days": 7,
+    "_seen_case_ids": {
+      "IR-fdbb1c4b5207": "2026-12-12T02:40:08.795636Z"
+    }
+  },
+  "200.68.152.137": {
+    "first_seen": "2026-12-12T01:29:07.988224+00:00",
+    "last_seen": "2026-12-12T01:29:21.200128+00:00",
+    "session_count": 1,
+    "login_success_count": 0,
+    "last_session_severity": "LOW",
+    "ttps_observed": [],
+    "commands_observed": false,
+    "malware_downloaded": false,
+    "abuse_score": 32,
+    "country": "MX",
+    "asn": "AS28403",
+    "isp": "RadioMovil Dipsa, S.A. de C.V.",
+    "org": "AS28403 RadioMovil Dipsa, S.A. de C.V.",
+    "is_tor": false,
+    "is_proxy": false,
+    "is_vpn": false,
+    "otx_pulses": 0,
+    "enriched_at": "2026-12-12T05:59:49.042153+00:00",
+    "enrichment_ttl_days": 30,
+    "_seen_case_ids": {
+      "IR-34771507a346": "2026-12-12T01:29:21.200128Z"
+    }
+  },
+  "202.1.26.13": {
+    "first_seen": "2026-12-12T02:22:14.472125+00:00",
+    "last_seen": "2026-12-12T02:22:29.232044+00:00",
+    "session_count": 1,
+    "login_success_count": 0,
+    "last_session_severity": "LOW",
+    "ttps_observed": [],
+    "commands_observed": false,
+    "malware_downloaded": false,
+    "abuse_score": 93,
+    "country": "PK",
+    "asn": "AS151330",
+    "isp": "VARIANT COMMUNICATIONS (PRIVATE) LIMITED",
+    "org": "AS151330 PLAY BROADBAND (PRIVATE) LIMITED",
+    "is_tor": false,
+    "is_proxy": false,
+    "is_vpn": false,
+    "otx_pulses": 35,
+    "enriched_at": "2026-12-12T05:59:49.042153+00:00",
+    "enrichment_ttl_days": 7,
+    "_seen_case_ids": {
+      "IR-15f3d6668133": "2026-12-12T02:22:29.232044Z"
+    }
+  },
+  "213.230.92.5": {
+    "first_seen": "2026-12-12T01:58:44.410784+00:00",
+    "last_seen": "2026-12-12T01:58:44.412281+00:00",
+    "session_count": 1,
+    "login_success_count": 0,
+    "last_session_severity": "LOW",
+    "ttps_observed": [],
+    "commands_observed": false,
+    "malware_downloaded": false,
+    "abuse_score": 96,
+    "country": "UZ",
+    "asn": "AS8193",
+    "isp": "Uzbektelekom Joint Stock Company",
+    "org": "AS8193 \"Uzbektelekom\" Joint Stock Company",
+    "is_tor": false,
+    "is_proxy": false,
+    "is_vpn": false,
+    "otx_pulses": 14,
+    "enriched_at": "2026-12-12T05:59:49.042153+00:00",
+    "enrichment_ttl_days": 7,
+    "_seen_case_ids": {
+      "IR-f2fd84a75f35": "2026-12-12T01:58:44.412281Z"
+    }
+  },
+  "35.210.33.61": {
+    "first_seen": "2026-12-12T02:29:40.447048+00:00",
+    "last_seen": "2026-12-12T02:29:58.967628+00:00",
+    "session_count": 6,
+    "login_success_count": 5,
+    "last_session_severity": "HIGH",
+    "ttps_observed": [
+      "T1078"
+    ],
+    "commands_observed": true,
+    "malware_downloaded": false,
+    "abuse_score": 100,
+    "country": "BE",
+    "asn": "AS15169",
+    "isp": "Google LLC",
+    "org": "AS15169 Google LLC",
+    "is_tor": false,
+    "is_proxy": false,
+    "is_vpn": false,
+    "otx_pulses": 50,
+    "enriched_at": "2026-12-12T05:59:49.042153+00:00",
+    "enrichment_ttl_days": 7,
+    "_seen_case_ids": {
+      "IR-fd817c87fb0d": "2026-12-12T02:29:40.540434Z",
+      "IR-3e472b6a196c": "2026-12-12T02:29:50.988427Z",
+      "IR-28eea23c54d5": "2026-12-12T02:29:52.809265Z",
+      "IR-ba7b9d1decc7": "2026-12-12T02:29:52.799794Z",
+      "IR-c7c7a8e37ed8": "2026-12-12T02:29:58.080059Z",
+      "IR-39d42eca93b8": "2026-12-12T02:29:58.967628Z"
+    }
+  },
+  "59.21.187.28": {
+    "first_seen": "2026-12-12T01:15:12.063757+00:00",
+    "last_seen": "2026-12-12T01:15:36.116551+00:00",
+    "session_count": 1,
+    "login_success_count": 0,
+    "last_session_severity": "LOW",
+    "ttps_observed": [],
+    "commands_observed": false,
+    "malware_downloaded": false,
+    "abuse_score": 100,
+    "country": "KR",
+    "asn": "AS4766",
+    "isp": "Korea Telecom",
+    "org": "AS4766 Korea Telecom",
+    "is_tor": false,
+    "is_proxy": false,
+    "is_vpn": false,
+    "otx_pulses": 2,
+    "enriched_at": "2026-12-12T05:59:49.042153+00:00",
+    "enrichment_ttl_days": 7,
+    "_seen_case_ids": {
+      "IR-2aaadf91b764": "2026-12-12T01:15:36.116551Z"
+    }
+  },
+  "77.239.124.237": {
+    "first_seen": "2026-12-12T00:50:46.683467+00:00",
+    "last_seen": "2026-12-12T01:38:22.761071+00:00",
+    "session_count": 2,
+    "login_success_count": 1,
+    "last_session_severity": "LOW",
+    "ttps_observed": [
+      "T1078",
+      "T1110.001",
+      "T1592"
+    ],
+    "commands_observed": true,
+    "malware_downloaded": false,
+    "abuse_score": 100,
+    "country": "NL",
+    "asn": "AS198364",
+    "isp": "ROCKET & MARINICA LTD",
+    "org": "AS198364 BANATSYNC SRL",
+    "is_tor": false,
+    "is_proxy": false,
+    "is_vpn": false,
+    "otx_pulses": 24,
+    "enriched_at": "2026-12-12T05:59:49.042153+00:00",
+    "enrichment_ttl_days": 7,
+    "_seen_case_ids": {
+      "IR-367397ad2b1c": "2026-12-12T01:38:22.761071Z",
+      "IR-97c19f414749": "2026-12-12T00:50:48.615024Z"
+    }
+  },
+  "77.239.124.47": {
+    "first_seen": "2026-12-12T02:51:14.800977+00:00",
+    "last_seen": "2026-12-12T02:51:46.324290+00:00",
+    "session_count": 2,
+    "login_success_count": 1,
+    "last_session_severity": "HIGH",
+    "ttps_observed": [
+      "T1078",
+      "T1592"
+    ],
+    "commands_observed": false,
+    "malware_downloaded": false,
+    "abuse_score": 100,
+    "country": "NL",
+    "asn": "AS198364",
+    "isp": "ROCKET & MARINICA LTD",
+    "org": "AS198364 BANATSYNC SRL",
+    "is_tor": false,
+    "is_proxy": false,
+    "is_vpn": false,
+    "otx_pulses": 46,
+    "enriched_at": "2026-12-12T05:59:49.042153+00:00",
+    "enrichment_ttl_days": 7,
+    "_seen_case_ids": {
+      "IR-faa8fc484c7c": "2026-12-12T02:51:14.900503Z",
+      "IR-abf471b3930e": "2026-12-12T02:51:46.324290Z"
     }
   }
 }
