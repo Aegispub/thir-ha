@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-14T03:54:33.006335+00:00",
-  "total_campaigns": 4962,
-  "active_campaigns": 788,
-  "ended_campaigns": 4174,
-  "new_this_run": 0,
+  "generated_at": "2026-12-15T10:13:13.790360+00:00",
+  "total_campaigns": 5033,
+  "active_campaigns": 822,
+  "ended_campaigns": 4211,
+  "new_this_run": 71,
   "reactivated_this_run": 0,
   "largest_campaign_ip_count": 2554,
   "largest_campaign_name": "mdrfckr SSH Key Injection",
   "top_ttp_ids": [
     {
       "ttp": "T1140",
-      "count": 1098
+      "count": 1099
     },
     {
       "ttp": "T1105",
-      "count": 186
+      "count": 189
     },
     {
       "ttp": "T1082",
-      "count": 175
+      "count": 180
     },
     {
       "ttp": "T1592",
-      "count": 140
+      "count": 142
     },
     {
       "ttp": "T1083",
-      "count": 121
+      "count": 123
     },
     {
       "ttp": "T1070",
@@ -41,12 +41,12 @@
       "count": 82
     },
     {
-      "ttp": "T1547",
-      "count": 71
+      "ttp": "T1059.004",
+      "count": 72
     },
     {
-      "ttp": "T1059.004",
-      "count": 70
+      "ttp": "T1547",
+      "count": 71
     }
   ],
   "note": "session_count accumulation uses an IP-set-growth proxy, not individual session_id tracking, because command_clusters.json does not enumerate session IDs per cluster (unlike ssh_fingerprints.json). See tool docstring."
