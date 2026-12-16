@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-15T09:11:06.733488+00:00",
+  "generated_at": "2026-12-16T05:28:31.701439+00:00",
   "downloads_dir": "/tmp/cowrie-downloads",
   "downloads_found": true,
-  "files_scanned": 534,
+  "files_scanned": 535,
   "files_skipped": 414,
-  "files_classified": 366,
+  "files_classified": 367,
   "yara_available": false,
   "analysis_method": "heuristic",
   "families_detected": [
     {
       "family": "Downloader",
-      "count": 287
+      "count": 288
     },
     {
       "family": "Rootkit",
@@ -53,7 +53,7 @@
     "CRITICAL": 255,
     "HIGH": 27,
     "UNKNOWN": 168,
-    "LOW": 81,
+    "LOW": 82,
     "MEDIUM": 3
   },
   "critical_samples": [
@@ -61,12 +61,12 @@
       "filename": "0056cc09cf81211b753d79839e3399935a2aa6dd0217232a294f3953b9a7fc26",
       "sha256": "0056cc09cf81211b753d79839e3399935a2aa6dd0217232a294f3953b9a7fc26",
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -74,8 +74,8 @@
       "filename": "00b374d5249b32ab298f86c2137962e6bf1f71e03c4db8e3ae169b601480d730",
       "sha256": "00b374d5249b32ab298f86c2137962e6bf1f71e03c4db8e3ae169b601480d730",
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH"
     },
@@ -92,11 +92,11 @@
       "filename": "026cc4f630776e0c9d42905bf3e9b048fda4da68d58c66e4a2e5bb3d8a9d787c",
       "sha256": "026cc4f630776e0c9d42905bf3e9b048fda4da68d58c66e4a2e5bb3d8a9d787c",
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
+        "Downloader",
+        "Sora",
         "Rootkit",
-        "Downloader"
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -120,8 +120,8 @@
       "filename": "0583d9e18684b6297a1219d34dd99c1045658f58c3e9a74ca060d8499a5a0439",
       "sha256": "0583d9e18684b6297a1219d34dd99c1045658f58c3e9a74ca060d8499a5a0439",
       "families": [
-        "Mirai",
-        "Rootkit"
+        "Rootkit",
+        "Mirai"
       ],
       "severity": "CRITICAL"
     },
@@ -150,10 +150,10 @@
       "sha256": "0886e17b38d09ef7b0855a2394dd33454939edb3f33a43096c93e0dccfe6a81c",
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -161,11 +161,11 @@
       "filename": "094d2147548839ba5ed36d884983aaf14bd7ae650095dec96a1cf537d3b23b48",
       "sha256": "094d2147548839ba5ed36d884983aaf14bd7ae650095dec96a1cf537d3b23b48",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -200,12 +200,12 @@
       "filename": "0de787cffbec4dcc42e0ecd9491795c7dfe8fe4a955cb67a87544d5c36070982",
       "sha256": "0de787cffbec4dcc42e0ecd9491795c7dfe8fe4a955cb67a87544d5c36070982",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -213,12 +213,12 @@
       "filename": "107a9bfb3d0bb71a33ae17a9eac844a7a7562270a09b5ccce608a78316df0222",
       "sha256": "107a9bfb3d0bb71a33ae17a9eac844a7a7562270a09b5ccce608a78316df0222",
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -226,11 +226,11 @@
       "filename": "11707e3902992c8e20e19de09cbc78381e43234c4560a706a031fe01ce7e96fb",
       "sha256": "11707e3902992c8e20e19de09cbc78381e43234c4560a706a031fe01ce7e96fb",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -238,12 +238,12 @@
       "filename": "16254f69dc7011bdd51beb489af5e9825959e4098e565332da99f8cb58b7a76e",
       "sha256": "16254f69dc7011bdd51beb489af5e9825959e4098e565332da99f8cb58b7a76e",
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -252,10 +252,10 @@
       "sha256": "163cb287fd8f81c13901eb4ddaea2db326213f4d2095e0e64321b9afd8300480",
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -280,12 +280,12 @@
       "filename": "1913ed2ad175632b1b75e99bf5e291f551302b16dea51df318379e77a36f1ce9",
       "sha256": "1913ed2ad175632b1b75e99bf5e291f551302b16dea51df318379e77a36f1ce9",
       "families": [
-        "Sora",
-        "Rootkit",
-        "CoinMiner",
-        "Tsunami",
         "XMRig",
-        "Downloader"
+        "Downloader",
+        "CoinMiner",
+        "Sora",
+        "Tsunami",
+        "Rootkit"
       ],
       "severity": "CRITICAL"
     },
@@ -309,8 +309,8 @@
       "filename": "1b3d42e9c13d4d3c0ac6b6aa1584d060b3bc354936be815e12c9a243a470c7f3",
       "sha256": "1b3d42e9c13d4d3c0ac6b6aa1584d060b3bc354936be815e12c9a243a470c7f3",
       "families": [
-        "Sora",
-        "Hajime"
+        "Hajime",
+        "Sora"
       ],
       "severity": "HIGH"
     },
@@ -318,11 +318,11 @@
       "filename": "1bd3745a4f9043ead807d7777669b0dbf5b56985e5b3dd9d7cff8384154ea4a8",
       "sha256": "1bd3745a4f9043ead807d7777669b0dbf5b56985e5b3dd9d7cff8384154ea4a8",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -330,8 +330,8 @@
       "filename": "1c847d3bd3ef4bf7e21a7091f1479e0e2ca432585ebea996653845b9adfb150e",
       "sha256": "1c847d3bd3ef4bf7e21a7091f1479e0e2ca432585ebea996653845b9adfb150e",
       "families": [
-        "XMRig",
         "Rootkit",
+        "XMRig",
         "Gafgyt"
       ],
       "severity": "CRITICAL"
@@ -375,12 +375,12 @@
       "filename": "1ec20680994f17b88492809aa5d135fb463c04ec5868639c5515126e2149a240",
       "sha256": "1ec20680994f17b88492809aa5d135fb463c04ec5868639c5515126e2149a240",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -412,12 +412,12 @@
       "filename": "20261105-105425_sftp__root__16",
       "sha256": "0de787cffbec4dcc42e0ecd9491795c7dfe8fe4a955cb67a87544d5c36070982",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -425,12 +425,12 @@
       "filename": "20261107-105429_sftp__root__16",
       "sha256": "f609b7d911ffd85f90fa6cbb8575a9db5c5a235b58182e31a85a5c767910e1f1",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -438,12 +438,12 @@
       "filename": "20261108-005209_sftp__dev_shm__16",
       "sha256": "8e9db283c40447a6625a2f1b6b992375537f7a9aaed16e0246093314d9780906",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -451,12 +451,12 @@
       "filename": "20261109-005416_sftp__dev_shm__16",
       "sha256": "fdc54d0e4bf1fa5247ef7801c0143c9ff55326ed853f2144b4f9f64a7a5b0de6",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -464,11 +464,11 @@
       "filename": "20261120-105328_sftp__root__6205809763167097198_sshd",
       "sha256": "63dd77ad3b416ec09f6313613be16c64c79a63a320be5da001f37f31d3763698",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -476,11 +476,11 @@
       "filename": "20261122-105356_sftp__root__250747281266903855_sshd",
       "sha256": "c81b72a01d7d2a0eaa25101b6d24cf73128b4fd545a59817c0f2373087162538",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -523,11 +523,11 @@
       "filename": "2a39d592018600e4b3db2caed6cdaa8c651d3dacbebf8ac1f0960e493843c435",
       "sha256": "2a39d592018600e4b3db2caed6cdaa8c651d3dacbebf8ac1f0960e493843c435",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -535,8 +535,8 @@
       "filename": "2bd2ab1d4b75aa2b4eed1af697188b8bce35a882faf4335cb4fafc2847197995",
       "sha256": "2bd2ab1d4b75aa2b4eed1af697188b8bce35a882faf4335cb4fafc2847197995",
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH"
     },
@@ -588,11 +588,11 @@
       "filename": "3552f719a379865960a169e2dacea968f4e8f46bd31907f2f89df431d09d9d9e",
       "sha256": "3552f719a379865960a169e2dacea968f4e8f46bd31907f2f89df431d09d9d9e",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -600,11 +600,11 @@
       "filename": "3625cfdcd6d434bfa672753ef4b197df8a01388d220bafc9edfa2d0d29c7fcef",
       "sha256": "3625cfdcd6d434bfa672753ef4b197df8a01388d220bafc9edfa2d0d29c7fcef",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -621,10 +621,10 @@
       "sha256": "36fc4d5ed8fa4c31a5f17aba983958388fae85a9c03dbc1b43011ff77185f522",
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -662,11 +662,11 @@
       "sha256": "3968de7168701c8663bc5ff32768a83db435de79b1d08c12a05d423b3d108c61",
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "Mirai",
-        "Downloader"
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -760,9 +760,9 @@
       "filename": "42390022ffee42dc52a3e497721342ee32cd5b3fe8d5af54709deb1eeca89151",
       "sha256": "42390022ffee42dc52a3e497721342ee32cd5b3fe8d5af54709deb1eeca89151",
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL"
     },
@@ -778,11 +778,11 @@
       "filename": "44272f1f153709662b3b973e7b4a601df852e7eae3dd9a22661860394889b1eb",
       "sha256": "44272f1f153709662b3b973e7b4a601df852e7eae3dd9a22661860394889b1eb",
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
+        "Downloader",
+        "Sora",
         "Rootkit",
-        "Downloader"
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -790,8 +790,8 @@
       "filename": "4481c88954298a5e5e0f0d70cd011644e8442e1aeb0ce42cc3c8b4d51a637f02",
       "sha256": "4481c88954298a5e5e0f0d70cd011644e8442e1aeb0ce42cc3c8b4d51a637f02",
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH"
     },
@@ -817,8 +817,8 @@
       "filename": "494ab0439cd9a373aca71bf5107e0718a9e14b9b805632835c99c42b88a50984",
       "sha256": "494ab0439cd9a373aca71bf5107e0718a9e14b9b805632835c99c42b88a50984",
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH"
     },
@@ -845,8 +845,8 @@
       "sha256": "4cd88f5819fa89655b2f1c55312d25acea99bc0c276fce6969ee2c306bf9dc61",
       "families": [
         "Rootkit",
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "CRITICAL"
     },
@@ -854,11 +854,11 @@
       "filename": "4d69afe32d396ef8edfb757361c6b7230c36fa76abd0b4ed44b63d16e5e3efc9",
       "sha256": "4d69afe32d396ef8edfb757361c6b7230c36fa76abd0b4ed44b63d16e5e3efc9",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -902,12 +902,12 @@
       "filename": "52038cfc082ec409184c9a6a13956416a79adbd0b14976c0c7fd461b1051941f",
       "sha256": "52038cfc082ec409184c9a6a13956416a79adbd0b14976c0c7fd461b1051941f",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -915,8 +915,8 @@
       "filename": "526c830542c17e6883da850de8dc2c3c2ffc35b446f33c61892b193e50f8d8ed",
       "sha256": "526c830542c17e6883da850de8dc2c3c2ffc35b446f33c61892b193e50f8d8ed",
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH"
     },
@@ -924,11 +924,11 @@
       "filename": "5348b12f049d86c5306ad9ea227b8483155183cb2a535c25b5c587c4c2491923",
       "sha256": "5348b12f049d86c5306ad9ea227b8483155183cb2a535c25b5c587c4c2491923",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -937,8 +937,8 @@
       "sha256": "5492f9606bf12add8b8414b224e8272b7d422baedbd951e8874a4bda0cb716bc",
       "families": [
         "Rootkit",
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "CRITICAL"
     },
@@ -946,11 +946,11 @@
       "filename": "54ba0ca58afb1889431f35b392ef1f1527abc67ed8b8b494de3da6323203073b",
       "sha256": "54ba0ca58afb1889431f35b392ef1f1527abc67ed8b8b494de3da6323203073b",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -967,11 +967,11 @@
       "filename": "57f23cc6bcf9cc5955922d4d09c854567897e66d550673ce16cd55ff395f1421",
       "sha256": "57f23cc6bcf9cc5955922d4d09c854567897e66d550673ce16cd55ff395f1421",
       "families": [
+        "XMRig",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "CoinMiner",
-        "XMRig"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1009,8 +1009,8 @@
       "filename": "59691617d4c9bfe4a9202c318e632faa7c8a2d5dfdb46297e27c1a33971f3530",
       "sha256": "59691617d4c9bfe4a9202c318e632faa7c8a2d5dfdb46297e27c1a33971f3530",
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH"
     },
@@ -1026,11 +1026,11 @@
       "filename": "5a85f6400740f096bfa7a7bf8ad7439a6c44dee83336701daca96b47c3e1472e",
       "sha256": "5a85f6400740f096bfa7a7bf8ad7439a6c44dee83336701daca96b47c3e1472e",
       "families": [
-        "Mushtik",
-        "Rootkit",
         "XMRig",
+        "Mushtik",
         "Mirai",
-        "Downloader"
+        "Downloader",
+        "Rootkit"
       ],
       "severity": "CRITICAL"
     },
@@ -1055,9 +1055,9 @@
       "filename": "603dd8562b98ed7e13618d591a2d359f02a3d33b5b8787435aaa0d06f2bf1451",
       "sha256": "603dd8562b98ed7e13618d591a2d359f02a3d33b5b8787435aaa0d06f2bf1451",
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL"
     },
@@ -1073,12 +1073,12 @@
       "filename": "60c3986439f423123eeb6e04e04dac447883863fe79dd8b664283cc4d20ec96d",
       "sha256": "60c3986439f423123eeb6e04e04dac447883863fe79dd8b664283cc4d20ec96d",
       "families": [
-        "Sora",
-        "Rootkit",
-        "CoinMiner",
-        "Tsunami",
         "XMRig",
-        "Downloader"
+        "Downloader",
+        "CoinMiner",
+        "Sora",
+        "Tsunami",
+        "Rootkit"
       ],
       "severity": "CRITICAL"
     },
@@ -1094,12 +1094,12 @@
       "filename": "62e3e86a7586174df485af5936639769971cfc62fd9d0f2d5385d5bfa61ea88c",
       "sha256": "62e3e86a7586174df485af5936639769971cfc62fd9d0f2d5385d5bfa61ea88c",
       "families": [
-        "Sora",
-        "Rootkit",
-        "CoinMiner",
-        "Tsunami",
         "XMRig",
-        "Downloader"
+        "Downloader",
+        "CoinMiner",
+        "Sora",
+        "Tsunami",
+        "Rootkit"
       ],
       "severity": "CRITICAL"
     },
@@ -1115,8 +1115,8 @@
       "filename": "64b8416c418c265ee1a7999470d9f688ad8204c1d85341e270e23649ee21e11b",
       "sha256": "64b8416c418c265ee1a7999470d9f688ad8204c1d85341e270e23649ee21e11b",
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH"
     },
@@ -1133,10 +1133,10 @@
       "sha256": "65f241c68881b33c85bff7786a43495627151898e8e36b74f2595aaf1944a438",
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1172,12 +1172,12 @@
       "filename": "698eb8393d55ac1d3e6c2b979a0da5dc297e77a77e656ed198f15d9cb27924b9",
       "sha256": "698eb8393d55ac1d3e6c2b979a0da5dc297e77a77e656ed198f15d9cb27924b9",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1193,11 +1193,11 @@
       "filename": "69d2cc6584f3e273192c863f027dc8d618952a6a40e98fac6533aaa060115ab7",
       "sha256": "69d2cc6584f3e273192c863f027dc8d618952a6a40e98fac6533aaa060115ab7",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1222,9 +1222,9 @@
       "filename": "6d1fe6ab3cd04ca5d1ab790339ee2b6577553bc042af3b7587ece0c195267c9b",
       "sha256": "6d1fe6ab3cd04ca5d1ab790339ee2b6577553bc042af3b7587ece0c195267c9b",
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL"
     },
@@ -1232,8 +1232,8 @@
       "filename": "6d38d8be9058928878b583202c87b80fe8ff66b347e0d325a3c2b956094bfe7c",
       "sha256": "6d38d8be9058928878b583202c87b80fe8ff66b347e0d325a3c2b956094bfe7c",
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH"
     },
@@ -1241,12 +1241,12 @@
       "filename": "701536eb0009ae8a05ef4e5de4b38faf55e86556d75e998cff2d4030537228d1",
       "sha256": "701536eb0009ae8a05ef4e5de4b38faf55e86556d75e998cff2d4030537228d1",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1254,12 +1254,12 @@
       "filename": "72b4db8a74da275ed7c51ce919e9e8b6d0897c45e50ad8a4bb748a9b681c7ea5",
       "sha256": "72b4db8a74da275ed7c51ce919e9e8b6d0897c45e50ad8a4bb748a9b681c7ea5",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1287,11 +1287,11 @@
       "filename": "75737a0d2987fb60d7a1f17ff2a7122132545e84a327e3a5372be51500a3be12",
       "sha256": "75737a0d2987fb60d7a1f17ff2a7122132545e84a327e3a5372be51500a3be12",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1345,12 +1345,12 @@
       "filename": "7a9da7d10aa80b0f9e2e3f9e518030c86026a636e0b6de35905e15dd4c8e3e2d",
       "sha256": "7a9da7d10aa80b0f9e2e3f9e518030c86026a636e0b6de35905e15dd4c8e3e2d",
       "families": [
-        "Sora",
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1359,8 +1359,8 @@
       "sha256": "7c4924e260187ddf3efc26e2b305fb1ebd333cd15fdb773f37ff3313da732d36",
       "families": [
         "Rootkit",
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "CRITICAL"
     },
@@ -1385,8 +1385,8 @@
       "sha256": "7e76874a7c3612f333e1dfb68a9d35c111b5f138df4941f7a6005d6c1ebb83bc",
       "families": [
         "Rootkit",
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "CRITICAL"
     },
@@ -1394,11 +1394,11 @@
       "filename": "7eeb49a12710a14273958e8a5c0594987416ce88d46e57f5c28906d9ff892c1d",
       "sha256": "7eeb49a12710a14273958e8a5c0594987416ce88d46e57f5c28906d9ff892c1d",
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
+        "CoinMiner",
+        "Sora",
         "Rootkit",
-        "CoinMiner"
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1406,8 +1406,8 @@
       "filename": "806c1a4193780bbdfdc3db8606747edf12cdc16e8b38e318ed86928c5ce95457",
       "sha256": "806c1a4193780bbdfdc3db8606747edf12cdc16e8b38e318ed86928c5ce95457",
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH"
     },
@@ -1424,8 +1424,8 @@
       "filename": "80e404f6a1b7c29380ce6a82ed5379e81b3bd50f9ddfde1ab6a849d30959a3d4",
       "sha256": "80e404f6a1b7c29380ce6a82ed5379e81b3bd50f9ddfde1ab6a849d30959a3d4",
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH"
     },
@@ -1443,11 +1443,11 @@
       "filename": "84fac1d9c9d83182fa6428365907f7fbeb4c621eb7eb2b2a0140fdcd245b20e9",
       "sha256": "84fac1d9c9d83182fa6428365907f7fbeb4c621eb7eb2b2a0140fdcd245b20e9",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1507,8 +1507,8 @@
       "sha256": "885eedb41d5008249366afbedb69879cb793555ed0594b9bfa7f61f0cecfb0c6",
       "families": [
         "Rootkit",
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "CRITICAL"
     },
@@ -1535,11 +1535,11 @@
       "filename": "8bb7c5f5bbdf9d1738a2304d6741ea3613737c563dd5b876e6a89942fa469e10",
       "sha256": "8bb7c5f5bbdf9d1738a2304d6741ea3613737c563dd5b876e6a89942fa469e10",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1564,12 +1564,12 @@
       "filename": "8e5214c220d8b78bb694ec350dbcabaeba5b1597df13805570ff1b6ba17610c1",
       "sha256": "8e5214c220d8b78bb694ec350dbcabaeba5b1597df13805570ff1b6ba17610c1",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1577,9 +1577,9 @@
       "filename": "8ee57538c54d91114aaf824330878c6bca5e905f32a7d4ee7517e1efd364e19c",
       "sha256": "8ee57538c54d91114aaf824330878c6bca5e905f32a7d4ee7517e1efd364e19c",
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL"
     },
@@ -1587,12 +1587,12 @@
       "filename": "9066ac0e2cc708b8cf5ced8e5b7d9d754f848c5769521a2db252bf518616ef33",
       "sha256": "9066ac0e2cc708b8cf5ced8e5b7d9d754f848c5769521a2db252bf518616ef33",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1608,8 +1608,8 @@
       "filename": "938d5d3054da170715410084aef8fc7d029a4adf6e622b4245619ec0cc3bddf2",
       "sha256": "938d5d3054da170715410084aef8fc7d029a4adf6e622b4245619ec0cc3bddf2",
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH"
     },
@@ -1646,12 +1646,12 @@
       "filename": "948252b47f283f37068e4df704dc3b426a6f4ca2f9d489785a5b4c219e89bfc3",
       "sha256": "948252b47f283f37068e4df704dc3b426a6f4ca2f9d489785a5b4c219e89bfc3",
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1659,8 +1659,8 @@
       "filename": "95751fb3af9932d49605b8e5a35e34797b97e00592a8ed97cc389e6f348b9b8c",
       "sha256": "95751fb3af9932d49605b8e5a35e34797b97e00592a8ed97cc389e6f348b9b8c",
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH"
     },
@@ -1668,9 +1668,9 @@
       "filename": "9646ec7df450cf35e898623f8eb1dd3fe66569730156d0bb055d04ebb5272afc",
       "sha256": "9646ec7df450cf35e898623f8eb1dd3fe66569730156d0bb055d04ebb5272afc",
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL"
     },
@@ -1678,11 +1678,11 @@
       "filename": "97e5f3961aa9b4b9915df76d888f6ffee14b520871f1cc9ee1be21aed99b8d29",
       "sha256": "97e5f3961aa9b4b9915df76d888f6ffee14b520871f1cc9ee1be21aed99b8d29",
       "families": [
-        "Sora",
-        "Rootkit",
-        "Tsunami",
         "XMRig",
-        "Downloader"
+        "Downloader",
+        "Sora",
+        "Tsunami",
+        "Rootkit"
       ],
       "severity": "CRITICAL"
     },
@@ -1700,11 +1700,11 @@
       "filename": "99eb3db242fe9195e0d63f93ea0d498454841620b556a5f4d7a3aaa336842520",
       "sha256": "99eb3db242fe9195e0d63f93ea0d498454841620b556a5f4d7a3aaa336842520",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1712,11 +1712,11 @@
       "filename": "9b3fde5cad3037c0ed14a74c1d9b339081b7eb53dbcb2057573834a9d37a4db3",
       "sha256": "9b3fde5cad3037c0ed14a74c1d9b339081b7eb53dbcb2057573834a9d37a4db3",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1724,12 +1724,12 @@
       "filename": "9c1706f25c502852bbc7b7bb9477392e17d9e7f6e33c9aec3a8a7ffa04a74a6c",
       "sha256": "9c1706f25c502852bbc7b7bb9477392e17d9e7f6e33c9aec3a8a7ffa04a74a6c",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1738,8 +1738,8 @@
       "sha256": "9c67e4693e9c4cbcc2daadb3a09722977c4b5f90c31c7a5815d8be4ba371dc3f",
       "families": [
         "Rootkit",
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "CRITICAL"
     },
@@ -1747,9 +1747,9 @@
       "filename": "9cbbeb3f16791eb75f9dd1311268e2d6f584d442320b1ff453c5e12903b30f7b",
       "sha256": "9cbbeb3f16791eb75f9dd1311268e2d6f584d442320b1ff453c5e12903b30f7b",
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL"
     },
@@ -1757,11 +1757,11 @@
       "filename": "9f50ff1eb3f4d67a685791f56e38a9ec1d7368b1f16e42b603857672a3f448cf",
       "sha256": "9f50ff1eb3f4d67a685791f56e38a9ec1d7368b1f16e42b603857672a3f448cf",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1769,11 +1769,11 @@
       "filename": "a14be5443d928591e68c359b6573681329ef20cc700f08c1f3fcab2e70d0e944",
       "sha256": "a14be5443d928591e68c359b6573681329ef20cc700f08c1f3fcab2e70d0e944",
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
+        "Downloader",
+        "Sora",
         "Rootkit",
-        "Downloader"
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1781,12 +1781,12 @@
       "filename": "a151d3f4f2422531f30a843ffb35479596c86722bb103bdf8591105687f9b125",
       "sha256": "a151d3f4f2422531f30a843ffb35479596c86722bb103bdf8591105687f9b125",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1859,11 +1859,11 @@
       "sha256": "a7736dcdbdcfb5fe804d00c2d11dcb7b1ecf31b9d8da65941e1a8c0c7bd64f4e",
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "Mirai",
-        "Downloader"
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1924,12 +1924,12 @@
       "filename": "ad2c2ec738ac3b8e517ccc21b33167316434fb0cb27af247d4087a30820aa66a",
       "sha256": "ad2c2ec738ac3b8e517ccc21b33167316434fb0cb27af247d4087a30820aa66a",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1948,11 +1948,11 @@
       "sha256": "b0a92514df516b4d386bf55b419c620225d4c5e020ea93fc48183fa72b226ba8",
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "Mirai",
-        "Downloader"
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1960,11 +1960,11 @@
       "filename": "b1382d28cde143d28367944962e5b5fc01161663e6c34913ffb1d48e9242f1f1",
       "sha256": "b1382d28cde143d28367944962e5b5fc01161663e6c34913ffb1d48e9242f1f1",
       "families": [
+        "XMRig",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "CoinMiner",
-        "XMRig"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -1972,8 +1972,8 @@
       "filename": "b1633346a694467b99d9596fe36d0cc88ff1f82f8e86f1c53d3218de1839a43e",
       "sha256": "b1633346a694467b99d9596fe36d0cc88ff1f82f8e86f1c53d3218de1839a43e",
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH"
     },
@@ -1991,9 +1991,9 @@
       "filename": "b1b8308d882329d9d10fed76e51cbdcba10a899abeeda81cda4764f61a4804d1",
       "sha256": "b1b8308d882329d9d10fed76e51cbdcba10a899abeeda81cda4764f61a4804d1",
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL"
     },
@@ -2001,11 +2001,11 @@
       "filename": "b1e4374da060cb4bf9ff872f3e060486d9cd400519e0b2823f61670d64148ab4",
       "sha256": "b1e4374da060cb4bf9ff872f3e060486d9cd400519e0b2823f61670d64148ab4",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2013,11 +2013,11 @@
       "filename": "b20f39fc00d242e706b6c30367ad811c676e0575050a4ec2f30104b696944b49",
       "sha256": "b20f39fc00d242e706b6c30367ad811c676e0575050a4ec2f30104b696944b49",
       "families": [
+        "XMRig",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "CoinMiner",
-        "XMRig"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2034,9 +2034,9 @@
       "filename": "b3d1bcd1f1b31cdf0b512001d257de143549dc7a8b955f0539fb9ab987de3dd2",
       "sha256": "b3d1bcd1f1b31cdf0b512001d257de143549dc7a8b955f0539fb9ab987de3dd2",
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL"
     },
@@ -2053,12 +2053,12 @@
       "filename": "b65b8dd173d10c56ee2193b6cda16d4ad0912de28ed98cf36d46023fcc78a793",
       "sha256": "b65b8dd173d10c56ee2193b6cda16d4ad0912de28ed98cf36d46023fcc78a793",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2084,12 +2084,12 @@
       "filename": "ba94350c0df51ffebfc75e2a721c46b6cbe63ae94450ba8e3cc58a319ed3f17b",
       "sha256": "ba94350c0df51ffebfc75e2a721c46b6cbe63ae94450ba8e3cc58a319ed3f17b",
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2097,8 +2097,8 @@
       "filename": "baf25a0c5669269aaa9ce31a1e827e7ef3870691538542a4ed21ff5f746aea11",
       "sha256": "baf25a0c5669269aaa9ce31a1e827e7ef3870691538542a4ed21ff5f746aea11",
       "families": [
-        "XMRig",
         "Rootkit",
+        "XMRig",
         "Gafgyt"
       ],
       "severity": "CRITICAL"
@@ -2152,12 +2152,12 @@
       "filename": "c4267b376a0d4b9153ea0d44d5986cd469bd36beb3fd16dfe79c12148c54b5d1",
       "sha256": "c4267b376a0d4b9153ea0d44d5986cd469bd36beb3fd16dfe79c12148c54b5d1",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2165,12 +2165,12 @@
       "filename": "c68b566863960c84300388c0d900581b4b20fcc724ba9ad594b5b345ede13027",
       "sha256": "c68b566863960c84300388c0d900581b4b20fcc724ba9ad594b5b345ede13027",
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2272,10 +2272,10 @@
       "sha256": "cef714f762fe668a28a3df64c4651571638939aebdb5939e8ccf23d8fbd3b008",
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2292,8 +2292,8 @@
       "filename": "cf8d2f6b2c8972d6418e690c06d538e1d81a28fc16ecf998897ea9a4976d61b3",
       "sha256": "cf8d2f6b2c8972d6418e690c06d538e1d81a28fc16ecf998897ea9a4976d61b3",
       "families": [
-        "Sora",
-        "Hajime"
+        "Hajime",
+        "Sora"
       ],
       "severity": "HIGH"
     },
@@ -2309,8 +2309,8 @@
       "filename": "d0f5cafd9fb6a363a8b97c84a3546f601a4ba10d49cdd7dae418288caec6940b",
       "sha256": "d0f5cafd9fb6a363a8b97c84a3546f601a4ba10d49cdd7dae418288caec6940b",
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH"
     },
@@ -2416,11 +2416,11 @@
       "filename": "dc8a54933fa0427b2dfa4988fb42251ffaa4be83d27c769d4ea9f64b7a473d64",
       "sha256": "dc8a54933fa0427b2dfa4988fb42251ffaa4be83d27c769d4ea9f64b7a473d64",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2474,11 +2474,11 @@
       "filename": "e20f675c8df2bf4abbe8868e0cf7e16869473c9d4fe22e8b8e52d458e9880ac6",
       "sha256": "e20f675c8df2bf4abbe8868e0cf7e16869473c9d4fe22e8b8e52d458e9880ac6",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2486,12 +2486,12 @@
       "filename": "e27e963b2b49cc758ddd65456d335d0183ca9ddc54349494d6a9f49d7c0603f4",
       "sha256": "e27e963b2b49cc758ddd65456d335d0183ca9ddc54349494d6a9f49d7c0603f4",
       "families": [
-        "Sora",
-        "Rootkit",
-        "CoinMiner",
-        "Tsunami",
         "XMRig",
-        "Downloader"
+        "Downloader",
+        "CoinMiner",
+        "Sora",
+        "Tsunami",
+        "Rootkit"
       ],
       "severity": "CRITICAL"
     },
@@ -2499,12 +2499,12 @@
       "filename": "e3fcfcf7146caed0b23e2a2e2ecaa4d0b4ed898c74bc8ac6d5bf95bd28c65589",
       "sha256": "e3fcfcf7146caed0b23e2a2e2ecaa4d0b4ed898c74bc8ac6d5bf95bd28c65589",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2521,8 +2521,8 @@
       "filename": "e48278fbe3d856e7c8e337eb92c75044bd2c36edb467a40b19d4830d0fd47357",
       "sha256": "e48278fbe3d856e7c8e337eb92c75044bd2c36edb467a40b19d4830d0fd47357",
       "families": [
-        "Mirai",
-        "Rootkit"
+        "Rootkit",
+        "Mirai"
       ],
       "severity": "CRITICAL"
     },
@@ -2530,9 +2530,9 @@
       "filename": "e53619ba943f2780f1ec5022fecd0bf50c38789c5c56ab39b256b7331d014e03",
       "sha256": "e53619ba943f2780f1ec5022fecd0bf50c38789c5c56ab39b256b7331d014e03",
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL"
     },
@@ -2550,11 +2550,11 @@
       "filename": "e60956d9926d18dad03ca3fdf71dfe8e1ac47300c8fe12a4248354c60fbfba66",
       "sha256": "e60956d9926d18dad03ca3fdf71dfe8e1ac47300c8fe12a4248354c60fbfba66",
       "families": [
-        "Sora",
-        "Rootkit",
-        "Tsunami",
         "XMRig",
-        "Downloader"
+        "Downloader",
+        "Sora",
+        "Tsunami",
+        "Rootkit"
       ],
       "severity": "CRITICAL"
     },
@@ -2580,11 +2580,11 @@
       "filename": "e93228129efcb6cb49794ab64e4ea6828b466f781ca1459b58ebfe3cd91a415e",
       "sha256": "e93228129efcb6cb49794ab64e4ea6828b466f781ca1459b58ebfe3cd91a415e",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2592,9 +2592,9 @@
       "filename": "ea73a088909b53110444807188562c406c6c6c89b3748aee016bc996ab1f1318",
       "sha256": "ea73a088909b53110444807188562c406c6c6c89b3748aee016bc996ab1f1318",
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL"
     },
@@ -2602,11 +2602,11 @@
       "filename": "eb57ca3dbad519573d65317a8b35ddfb6921e6cf6d44aafd466f856283e28803",
       "sha256": "eb57ca3dbad519573d65317a8b35ddfb6921e6cf6d44aafd466f856283e28803",
       "families": [
+        "XMRig",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "CoinMiner",
-        "XMRig"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2614,11 +2614,11 @@
       "filename": "eb833c08985e773b44477dcea23305a8092bd59d4590734c9b3ebb008d7e59ce",
       "sha256": "eb833c08985e773b44477dcea23305a8092bd59d4590734c9b3ebb008d7e59ce",
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
+        "Downloader",
+        "Sora",
         "Rootkit",
-        "Downloader"
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2626,12 +2626,12 @@
       "filename": "ebe891df3802d21c34d1821c5c772d77de4c6e71eb84690ec19aecb923a95aca",
       "sha256": "ebe891df3802d21c34d1821c5c772d77de4c6e71eb84690ec19aecb923a95aca",
       "families": [
-        "Sora",
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2639,12 +2639,12 @@
       "filename": "ec69d3e0d4d9e797c2942cd2aa177b269db94edf5bd104d7a8eb2ecc73029b4c",
       "sha256": "ec69d3e0d4d9e797c2942cd2aa177b269db94edf5bd104d7a8eb2ecc73029b4c",
       "families": [
-        "Sora",
-        "Rootkit",
-        "CoinMiner",
-        "Tsunami",
         "XMRig",
-        "Downloader"
+        "Downloader",
+        "CoinMiner",
+        "Sora",
+        "Tsunami",
+        "Rootkit"
       ],
       "severity": "CRITICAL"
     },
@@ -2671,12 +2671,12 @@
       "filename": "f066d63e657d08a4df142b4815570c92963326da8a8f4e58c5964279ce6aa674",
       "sha256": "f066d63e657d08a4df142b4815570c92963326da8a8f4e58c5964279ce6aa674",
       "families": [
-        "Sora",
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2692,12 +2692,12 @@
       "filename": "f11dd1e4a3d27eef85d44154d662ce94234ee71b54468aeb2c23edb30b74a5c5",
       "sha256": "f11dd1e4a3d27eef85d44154d662ce94234ee71b54468aeb2c23edb30b74a5c5",
       "families": [
-        "Sora",
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2705,9 +2705,9 @@
       "filename": "f18a1520de59c4f7bdacc41bfbecb29c0e5b01966c2ff7ca7f3ff114ec61a6d5",
       "sha256": "f18a1520de59c4f7bdacc41bfbecb29c0e5b01966c2ff7ca7f3ff114ec61a6d5",
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL"
     },
@@ -2741,11 +2741,11 @@
       "filename": "f2d28067948df3ba5410da3fb2ef41fc25c16884291cf5c4ef316ed7fb72fa5c",
       "sha256": "f2d28067948df3ba5410da3fb2ef41fc25c16884291cf5c4ef316ed7fb72fa5c",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2754,10 +2754,10 @@
       "sha256": "f304c1bfc082214a49bc57db5cf41acb86b11a5a192a56d29a2cae5035753418",
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2773,12 +2773,12 @@
       "filename": "f609b7d911ffd85f90fa6cbb8575a9db5c5a235b58182e31a85a5c767910e1f1",
       "sha256": "f609b7d911ffd85f90fa6cbb8575a9db5c5a235b58182e31a85a5c767910e1f1",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2787,11 +2787,11 @@
       "sha256": "f746f461e20d92df054e1bdea69fe9b5b12324b0db96501f59fb4488057b8029",
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "Mirai",
-        "Downloader"
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2799,12 +2799,12 @@
       "filename": "f8a904aa0d94a489d010ce10b0cd5a3e2a581a543fbc1c3bd969442e5c1c3dda",
       "sha256": "f8a904aa0d94a489d010ce10b0cd5a3e2a581a543fbc1c3bd969442e5c1c3dda",
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2813,10 +2813,10 @@
       "sha256": "f8b973a2386d9095f12e0e6192b77c1b7e2408a4c48f56b33f9e3ef362a9935b",
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2832,12 +2832,12 @@
       "filename": "faa2d7bd3fdbbc72a47b9089b2e59cc2c6b60b33781debe1fcad34d54ea787a3",
       "sha256": "faa2d7bd3fdbbc72a47b9089b2e59cc2c6b60b33781debe1fcad34d54ea787a3",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2856,10 +2856,10 @@
       "sha256": "fb16a7b6bac257b6f3e5bca7ccc0ebf083efc5aa8fd8e736521b81220a3f0e94",
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2867,12 +2867,12 @@
       "filename": "fba55fd42a6cb14c417c3922d09fbcd105bdce13aff48ef908e6a201174a535d",
       "sha256": "fba55fd42a6cb14c417c3922d09fbcd105bdce13aff48ef908e6a201174a535d",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2880,11 +2880,11 @@
       "filename": "fd759e637d53562c98e78158f0e2637d7393c61cfc4cd548489344e663220119",
       "sha256": "fd759e637d53562c98e78158f0e2637d7393c61cfc4cd548489344e663220119",
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -2892,12 +2892,12 @@
       "filename": "fe3574a50efc3cebc591804ef3b34791171b0c76e8154decd02e19abbfd716af",
       "sha256": "fe3574a50efc3cebc591804ef3b34791171b0c76e8154decd02e19abbfd716af",
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL"
     },
@@ -4579,12 +4579,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -4710,8 +4710,8 @@
       "file_type": "Text/Script",
       "classified": true,
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH",
       "match_count": 2,
@@ -4843,11 +4843,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
+        "Downloader",
+        "Sora",
         "Rootkit",
-        "Downloader"
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -5056,8 +5056,8 @@
       "file_type": "Shell script",
       "classified": true,
       "families": [
-        "Mirai",
-        "Rootkit"
+        "Rootkit",
+        "Mirai"
       ],
       "severity": "CRITICAL",
       "match_count": 2,
@@ -5337,10 +5337,10 @@
       "classified": true,
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -5449,11 +5449,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -5809,12 +5809,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -5979,12 +5979,12 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -6110,11 +6110,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -6305,12 +6305,12 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -6437,10 +6437,10 @@
       "classified": true,
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -6685,12 +6685,12 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Sora",
-        "Rootkit",
-        "CoinMiner",
-        "Tsunami",
         "XMRig",
-        "Downloader"
+        "Downloader",
+        "CoinMiner",
+        "Sora",
+        "Tsunami",
+        "Rootkit"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -6920,8 +6920,8 @@
       "file_type": "Shell script",
       "classified": true,
       "families": [
-        "Sora",
-        "Hajime"
+        "Hajime",
+        "Sora"
       ],
       "severity": "HIGH",
       "match_count": 2,
@@ -7007,11 +7007,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -7120,8 +7120,8 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "XMRig",
         "Rootkit",
+        "XMRig",
         "Gafgyt"
       ],
       "severity": "CRITICAL",
@@ -7399,12 +7399,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -7714,12 +7714,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -7849,12 +7849,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -7984,12 +7984,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -8119,12 +8119,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -8254,11 +8254,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -8367,11 +8367,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -8816,11 +8816,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -8955,8 +8955,8 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH",
       "match_count": 2,
@@ -9338,11 +9338,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -9451,11 +9451,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -9659,10 +9659,10 @@
       "classified": true,
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -9982,11 +9982,11 @@
       "classified": true,
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "Mirai",
-        "Downloader"
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -10857,9 +10857,9 @@
       "file_type": "Text/Script",
       "classified": true,
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL",
       "match_count": 3,
@@ -10964,11 +10964,11 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
+        "Downloader",
+        "Sora",
         "Rootkit",
-        "Downloader"
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -11088,8 +11088,8 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH",
       "match_count": 2,
@@ -11373,8 +11373,8 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH",
       "match_count": 2,
@@ -11676,8 +11676,8 @@
       "classified": true,
       "families": [
         "Rootkit",
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "CRITICAL",
       "match_count": 3,
@@ -11748,11 +11748,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -12123,12 +12123,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -12258,8 +12258,8 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH",
       "match_count": 2,
@@ -12324,11 +12324,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -12451,8 +12451,8 @@
       "classified": true,
       "families": [
         "Rootkit",
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "CRITICAL",
       "match_count": 3,
@@ -12523,11 +12523,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -12750,11 +12750,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
+        "XMRig",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "CoinMiner",
-        "XMRig"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -13120,8 +13120,8 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH",
       "match_count": 2,
@@ -13246,11 +13246,11 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Rootkit",
         "XMRig",
+        "Mushtik",
         "Mirai",
-        "Downloader"
+        "Downloader",
+        "Rootkit"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -13517,9 +13517,9 @@
       "file_type": "Text/Script",
       "classified": true,
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL",
       "match_count": 3,
@@ -13624,12 +13624,12 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Sora",
-        "Rootkit",
-        "CoinMiner",
-        "Tsunami",
         "XMRig",
-        "Downloader"
+        "Downloader",
+        "CoinMiner",
+        "Sora",
+        "Tsunami",
+        "Rootkit"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -13915,12 +13915,12 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Sora",
-        "Rootkit",
-        "CoinMiner",
-        "Tsunami",
         "XMRig",
-        "Downloader"
+        "Downloader",
+        "CoinMiner",
+        "Sora",
+        "Tsunami",
+        "Rootkit"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -14116,8 +14116,8 @@
       "file_type": "Text/Script",
       "classified": true,
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH",
       "match_count": 2,
@@ -14218,10 +14218,10 @@
       "classified": true,
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -14521,12 +14521,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -14690,11 +14690,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -15019,9 +15019,9 @@
       "file_type": "Shell script",
       "classified": true,
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL",
       "match_count": 3,
@@ -15105,8 +15105,8 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH",
       "match_count": 2,
@@ -15231,12 +15231,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -15461,12 +15461,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -15755,11 +15755,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -16416,12 +16416,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Sora",
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -16657,8 +16657,8 @@
       "classified": true,
       "families": [
         "Rootkit",
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "CRITICAL",
       "match_count": 3,
@@ -16798,8 +16798,8 @@
       "classified": true,
       "families": [
         "Rootkit",
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "CRITICAL",
       "match_count": 3,
@@ -16905,11 +16905,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
+        "CoinMiner",
+        "Sora",
         "Rootkit",
-        "CoinMiner"
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -17076,8 +17076,8 @@
       "file_type": "Text/Script",
       "classified": true,
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH",
       "match_count": 2,
@@ -17197,8 +17197,8 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH",
       "match_count": 2,
@@ -17418,11 +17418,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -17857,8 +17857,8 @@
       "classified": true,
       "families": [
         "Rootkit",
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "CRITICAL",
       "match_count": 3,
@@ -18104,11 +18104,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -18317,12 +18317,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -18513,9 +18513,9 @@
       "file_type": "Text/Script",
       "classified": true,
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL",
       "match_count": 3,
@@ -18633,12 +18633,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -18795,6 +18795,40 @@
       "analysis_method": "heuristic"
     },
     {
+      "filename": "931adaa3c865434597d9380d19910325a28993545b98b436654db8fc6d358cc5",
+      "sha256": "931adaa3c865434597d9380d19910325a28993545b98b436654db8fc6d358cc5",
+      "md5": "5bcdcc3e2bb9b3796a9a94d9007766db",
+      "file_size_bytes": 1544,
+      "file_type": "Shell script",
+      "classified": true,
+      "families": [
+        "Downloader"
+      ],
+      "severity": "LOW",
+      "match_count": 1,
+      "matches": [
+        {
+          "rule": "heuristic_downloader",
+          "family": "Downloader",
+          "description": "Shell/script downloader",
+          "tags": [
+            "Downloader",
+            "heuristic"
+          ],
+          "meta": {
+            "description": "Shell/script downloader",
+            "author": "THIR-heuristic",
+            "severity": "LOW"
+          },
+          "strings_matched": [
+            "chmod +x"
+          ],
+          "match_type": "heuristic"
+        }
+      ],
+      "analysis_method": "heuristic"
+    },
+    {
       "filename": "938d5d3054da170715410084aef8fc7d029a4adf6e622b4245619ec0cc3bddf2",
       "sha256": "938d5d3054da170715410084aef8fc7d029a4adf6e622b4245619ec0cc3bddf2",
       "md5": "113123469d3594321c0ca472efe13aac",
@@ -18802,8 +18836,8 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH",
       "match_count": 2,
@@ -19091,12 +19125,12 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -19222,8 +19256,8 @@
       "file_type": "Text/Script",
       "classified": true,
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH",
       "match_count": 2,
@@ -19276,9 +19310,9 @@
       "file_type": "Text/Script",
       "classified": true,
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL",
       "match_count": 3,
@@ -19430,11 +19464,11 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Sora",
-        "Rootkit",
-        "Tsunami",
         "XMRig",
-        "Downloader"
+        "Downloader",
+        "Sora",
+        "Tsunami",
+        "Rootkit"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -19650,11 +19684,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -19789,11 +19823,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -19902,12 +19936,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -20038,8 +20072,8 @@
       "classified": true,
       "families": [
         "Rootkit",
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "CRITICAL",
       "match_count": 3,
@@ -20111,9 +20145,9 @@
       "file_type": "Text/Script",
       "classified": true,
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL",
       "match_count": 3,
@@ -20223,11 +20257,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -20362,11 +20396,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
+        "Downloader",
+        "Sora",
         "Rootkit",
-        "Downloader"
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -20473,12 +20507,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -21103,11 +21137,11 @@
       "classified": true,
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "Mirai",
-        "Downloader"
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -21688,12 +21722,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -21936,11 +21970,11 @@
       "classified": true,
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "Mirai",
-        "Downloader"
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -22100,11 +22134,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
+        "XMRig",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "CoinMiner",
-        "XMRig"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -22217,8 +22251,8 @@
       "file_type": "Text/Script",
       "classified": true,
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH",
       "match_count": 2,
@@ -22358,9 +22392,9 @@
       "file_type": "Text/Script",
       "classified": true,
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL",
       "match_count": 3,
@@ -22431,11 +22465,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -22544,11 +22578,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
+        "XMRig",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "CoinMiner",
-        "XMRig"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -22798,9 +22832,9 @@
       "file_type": "Text/Script",
       "classified": true,
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL",
       "match_count": 3,
@@ -23023,12 +23057,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -23434,12 +23468,12 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -23599,8 +23633,8 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "XMRig",
         "Rootkit",
+        "XMRig",
         "Gafgyt"
       ],
       "severity": "CRITICAL",
@@ -24156,12 +24190,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -24304,12 +24338,12 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -25141,10 +25175,10 @@
       "classified": true,
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -25305,8 +25339,8 @@
       "file_type": "Shell script",
       "classified": true,
       "families": [
-        "Sora",
-        "Hajime"
+        "Hajime",
+        "Sora"
       ],
       "severity": "HIGH",
       "match_count": 2,
@@ -25418,8 +25452,8 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Downloader",
-        "Gafgyt"
+        "Gafgyt",
+        "Downloader"
       ],
       "severity": "HIGH",
       "match_count": 2,
@@ -26266,11 +26300,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -26780,11 +26814,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -26893,12 +26927,12 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Sora",
-        "Rootkit",
-        "CoinMiner",
-        "Tsunami",
         "XMRig",
-        "Downloader"
+        "Downloader",
+        "CoinMiner",
+        "Sora",
+        "Tsunami",
+        "Rootkit"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -27026,12 +27060,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -27215,8 +27249,8 @@
       "file_type": "Shell script",
       "classified": true,
       "families": [
-        "Mirai",
-        "Rootkit"
+        "Rootkit",
+        "Mirai"
       ],
       "severity": "CRITICAL",
       "match_count": 2,
@@ -27281,9 +27315,9 @@
       "file_type": "Text/Script",
       "classified": true,
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL",
       "match_count": 3,
@@ -27441,11 +27475,11 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Sora",
-        "Rootkit",
-        "Tsunami",
         "XMRig",
-        "Downloader"
+        "Downloader",
+        "Sora",
+        "Tsunami",
+        "Rootkit"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -27709,11 +27743,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -27874,9 +27908,9 @@
       "file_type": "Text/Script",
       "classified": true,
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL",
       "match_count": 3,
@@ -27960,11 +27994,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
+        "XMRig",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "CoinMiner",
-        "XMRig"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -28077,11 +28111,11 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
+        "Downloader",
+        "Sora",
         "Rootkit",
-        "Downloader"
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -28188,12 +28222,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Sora",
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -28333,12 +28367,12 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Sora",
-        "Rootkit",
-        "CoinMiner",
-        "Tsunami",
         "XMRig",
-        "Downloader"
+        "Downloader",
+        "CoinMiner",
+        "Sora",
+        "Tsunami",
+        "Rootkit"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -28631,12 +28665,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Sora",
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -28797,12 +28831,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Sora",
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -28929,9 +28963,9 @@
       "file_type": "Text/Script",
       "classified": true,
       "families": [
+        "Gafgyt",
         "Tsunami",
-        "Downloader",
-        "Gafgyt"
+        "Downloader"
       ],
       "severity": "CRITICAL",
       "match_count": 3,
@@ -29172,11 +29206,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -29286,10 +29320,10 @@
       "classified": true,
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -29432,12 +29466,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -29629,11 +29663,11 @@
       "classified": true,
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "Mirai",
-        "Downloader"
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -29819,12 +29853,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -29951,10 +29985,10 @@
       "classified": true,
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -30144,12 +30178,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -30353,10 +30387,10 @@
       "classified": true,
       "families": [
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -30463,12 +30497,12 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
-        "CoinMiner",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "CoinMiner",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
@@ -30671,11 +30705,11 @@
       "file_type": "ELF 64-bit executable",
       "classified": true,
       "families": [
-        "Mushtik",
-        "Gafgyt",
-        "Rootkit",
         "XMRig",
-        "Downloader"
+        "Mushtik",
+        "Downloader",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 5,
@@ -30851,12 +30885,12 @@
       "file_type": "ELF 32-bit executable",
       "classified": true,
       "families": [
-        "Sora",
         "Mushtik",
-        "Gafgyt",
-        "Rootkit",
+        "Downloader",
         "CoinMiner",
-        "Downloader"
+        "Sora",
+        "Rootkit",
+        "Gafgyt"
       ],
       "severity": "CRITICAL",
       "match_count": 6,
