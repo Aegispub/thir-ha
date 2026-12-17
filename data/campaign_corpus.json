@@ -3581,7 +3581,7 @@
   },
   "49efc5eb7bb5604b": {
     "sequence_hash": "49efc5eb7bb5604b",
-    "cluster_id_last_seen_as": "CLU-001",
+    "cluster_id_last_seen_as": "CLU-003",
     "is_campaign": false,
     "campaign_name": null,
     "campaign_severity": null,
@@ -3593,7 +3593,7 @@
         "name": "File & Directory Discovery"
       }
     ],
-    "session_count": 70,
+    "session_count": 72,
     "unique_ips_ever": [
       "147.185.132.127",
       "147.185.132.154",
@@ -3615,6 +3615,7 @@
       "147.185.133.48",
       "147.185.133.77",
       "162.216.149.103",
+      "162.216.149.115",
       "162.216.149.118",
       "162.216.149.16",
       "162.216.149.164",
@@ -3632,6 +3633,7 @@
       "162.216.150.133",
       "162.216.150.143",
       "162.216.150.218",
+      "162.216.150.24",
       "162.216.150.246",
       "162.216.150.6",
       "162.216.150.65",
@@ -3666,9 +3668,9 @@
       "35.203.211.65",
       "35.203.211.95"
     ],
-    "unique_ip_count_ever": 70,
+    "unique_ip_count_ever": 72,
     "first_seen": "2026-08-30T14:51:51.429778+00:00",
-    "last_seen": "2026-12-14T03:54:33.006335+00:00",
+    "last_seen": "2026-12-17T06:19:07.720980+00:00",
     "status": "active"
   },
   "560104d0f634867a": {
@@ -3817,7 +3819,7 @@
   },
   "876deb10d4cf5b5c": {
     "sequence_hash": "876deb10d4cf5b5c",
-    "cluster_id_last_seen_as": "CLU-264",
+    "cluster_id_last_seen_as": "CLU-004",
     "is_campaign": false,
     "campaign_name": null,
     "campaign_severity": null,
@@ -3891,7 +3893,7 @@
     ],
     "unique_ip_count_ever": 57,
     "first_seen": "2026-08-30T19:18:44.464598+00:00",
-    "last_seen": "2026-12-16T21:18:02.903166+00:00",
+    "last_seen": "2026-12-17T06:19:07.720980+00:00",
     "status": "active"
   },
   "ce810d21e5e52f01": {
@@ -3970,7 +3972,7 @@
   },
   "7ab552f01de999cb": {
     "sequence_hash": "7ab552f01de999cb",
-    "cluster_id_last_seen_as": "CLU-259",
+    "cluster_id_last_seen_as": "CLU-006",
     "is_campaign": false,
     "campaign_name": null,
     "campaign_severity": null,
@@ -4141,7 +4143,7 @@
     ],
     "unique_ip_count_ever": 154,
     "first_seen": "2026-08-30T22:43:41.693829+00:00",
-    "last_seen": "2026-12-16T21:18:02.903166+00:00",
+    "last_seen": "2026-12-17T06:19:07.720980+00:00",
     "status": "active"
   },
   "c32b4937ce8564ea": {
@@ -26912,23 +26914,24 @@
   },
   "2b848ad21c6b728b": {
     "sequence_hash": "2b848ad21c6b728b",
-    "cluster_id_last_seen_as": "CLU-064",
+    "cluster_id_last_seen_as": "CLU-002",
     "is_campaign": false,
     "campaign_name": null,
     "campaign_severity": null,
     "campaign_description": null,
     "matched_campaigns": [],
     "ttps": [],
-    "session_count": 4,
+    "session_count": 5,
     "unique_ips_ever": [
       "5.226.140.45",
       "64.205.72.140",
       "64.205.72.21",
-      "69.5.169.74"
+      "69.5.169.74",
+      "69.5.169.96"
     ],
-    "unique_ip_count_ever": 4,
+    "unique_ip_count_ever": 5,
     "first_seen": "2026-11-03T19:41:53.755056+00:00",
-    "last_seen": "2026-12-16T06:02:42.681596+00:00",
+    "last_seen": "2026-12-17T06:19:07.720980+00:00",
     "status": "active"
   },
   "d435a55ff6a3df67": {
@@ -54463,7 +54466,7 @@
   },
   "a1159e9df3670d54": {
     "sequence_hash": "a1159e9df3670d54",
-    "cluster_id_last_seen_as": "CLU-082",
+    "cluster_id_last_seen_as": "CLU-005",
     "is_campaign": false,
     "campaign_name": null,
     "campaign_severity": null,
@@ -54477,7 +54480,7 @@
     ],
     "unique_ip_count_ever": 2,
     "first_seen": "2026-11-15T19:00:43.863557+00:00",
-    "last_seen": "2026-12-15T10:13:13.790360+00:00",
+    "last_seen": "2026-12-17T06:19:07.720980+00:00",
     "status": "active"
   },
   "dd291cd6294bafef": {
@@ -112733,6 +112736,67 @@
     "unique_ip_count_ever": 1,
     "first_seen": "2026-12-16T21:18:02.903166+00:00",
     "last_seen": "2026-12-16T21:18:02.903166+00:00",
+    "status": "active"
+  },
+  "ae1ef6cda4da95ce": {
+    "sequence_hash": "ae1ef6cda4da95ce",
+    "cluster_id_last_seen_as": "CLU-001",
+    "is_campaign": true,
+    "campaign_name": "mdrfckr SSH Key Injection",
+    "campaign_severity": "HIGH",
+    "campaign_description": "Backdoor SSH key injection campaign. Wipes existing authorized_keys and injects attacker public key.",
+    "matched_campaigns": [
+      {
+        "name": "mdrfckr SSH Key Injection",
+        "ttps": [
+          "T1021.004",
+          "T1078",
+          "T1105"
+        ],
+        "severity": "HIGH",
+        "description": "Backdoor SSH key injection campaign. Wipes existing authorized_keys and injects attacker public key.",
+        "pattern_hits": 3,
+        "pattern_total": 3
+      }
+    ],
+    "ttps": [
+      {
+        "id": "T1021.004",
+        "name": "Remote Services: SSH"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1082",
+        "name": "System Information Discovery"
+      },
+      {
+        "id": "T1592",
+        "name": "Gather Victim Host Info"
+      },
+      {
+        "id": "T1070",
+        "name": "Indicator Removal"
+      },
+      {
+        "id": "T1140",
+        "name": "Deobfuscate/Decode Files"
+      },
+      {
+        "id": "T1105",
+        "name": "T1105"
+      }
+    ],
+    "session_count": 2,
+    "unique_ips_ever": [
+      "104.248.160.169",
+      "154.73.171.250"
+    ],
+    "unique_ip_count_ever": 2,
+    "first_seen": "2026-12-17T06:19:07.720980+00:00",
+    "last_seen": "2026-12-17T06:19:07.720980+00:00",
     "status": "active"
   }
 }
