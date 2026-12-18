@@ -1,36 +1,32 @@
 {
-  "generated_at": "2026-12-17T17:25:20.002745+00:00",
-  "total_sessions_parsed": 408,
-  "sessions_with_fingerprint": 26,
-  "sessions_without_kex": 123,
-  "unique_fingerprints": 26,
+  "generated_at": "2026-12-18T03:02:59.457959+00:00",
+  "total_sessions_parsed": 86,
+  "sessions_with_fingerprint": 14,
+  "sessions_without_kex": 28,
+  "unique_fingerprints": 14,
   "top_families": [
     {
       "family": "Go SSH scanner",
-      "sessions": 238
+      "sessions": 36
     },
     {
       "family": "OpenSSH",
-      "sessions": 24
-    },
-    {
-      "family": "Unknown",
       "sessions": 10
     },
     {
       "family": "libssh",
-      "sessions": 9
+      "sessions": 5
     },
     {
-      "family": "AsyncSSH (Python)",
-      "sessions": 2
-    },
-    {
-      "family": "Nmap scanner",
-      "sessions": 1
+      "family": "Unknown",
+      "sessions": 4
     },
     {
       "family": "Perl Net::SSH",
+      "sessions": 2
+    },
+    {
+      "family": "AsyncSSH (Python)",
       "sessions": 1
     }
   ],
@@ -38,76 +34,32 @@
     {
       "hassh": "2ec37a7cc8daf20b10e1ad6221061ca5",
       "signature": "Mirai/variant",
-      "session_count": 200,
+      "session_count": 25,
       "unique_ips": [
-        "2.57.122.150",
-        "80.94.92.179",
-        "92.118.39.50",
-        "92.118.39.63",
-        "92.118.39.75",
-        "92.118.39.78"
+        "92.118.39.77"
       ]
     },
     {
       "hassh": "f02b0c4629050efa53687c1acd216b58",
       "signature": "libssh-based",
-      "session_count": 21,
+      "session_count": 10,
       "unique_ips": [
-        "103.63.101.24",
-        "119.93.153.181",
+        "103.152.179.78",
+        "107.155.15.218",
         "125.162.167.112",
-        "136.248.121.226",
-        "141.94.245.19",
-        "152.32.163.183",
-        "163.7.11.155",
-        "172.190.13.234",
-        "183.56.197.63",
-        "189.178.87.65",
-        "197.44.15.210",
-        "20.193.141.133",
-        "20.229.185.186",
-        "202.165.22.173",
-        "222.107.156.227",
-        "41.205.88.70",
-        "42.96.20.16",
-        "51.91.96.79",
-        "62.234.190.216",
-        "78.135.111.47",
-        "98.70.48.241"
-      ]
-    },
-    {
-      "hassh": "16443846184eafde36765c9bab2f4397",
-      "signature": "Generic scanner",
-      "session_count": 16,
-      "unique_ips": [
-        "101.96.193.183",
-        "115.190.185.243",
-        "115.79.192.73",
-        "118.145.236.200",
-        "118.196.36.59",
-        "14.103.111.16",
-        "14.103.120.124",
-        "14.161.40.22",
-        "45.148.10.183",
-        "49.0.87.123",
-        "58.20.236.52"
-      ]
-    },
-    {
-      "hassh": "0a07365cc01fa9fc82608ba4019af499",
-      "signature": "Generic scanner",
-      "session_count": 7,
-      "unique_ips": [
-        "5.255.99.194",
-        "77.239.124.146",
-        "77.239.124.243"
+        "152.32.204.201",
+        "200.105.172.184",
+        "202.1.27.61",
+        "211.240.117.200",
+        "41.93.28.12",
+        "61.76.38.54",
+        "94.254.25.158"
       ]
     },
     {
       "hassh": "7d01d047ace68f3151ea773e1e0d4838",
       "signature": "Mirai/variant",
-      "session_count": 5,
+      "session_count": 4,
       "unique_ips": [
         "138.226.239.233",
         "77.90.185.29",
@@ -115,49 +67,31 @@
       ]
     },
     {
-      "hassh": "dd9bcf093c355da7000132131cb36fd0",
-      "signature": "Mirai/variant",
-      "session_count": 3,
-      "unique_ips": [
-        "198.235.24.214",
-        "198.235.24.239",
-        "205.210.31.201"
-      ]
-    },
-    {
-      "hassh": "084386fa7ae5039bcf6f07298a05a227",
-      "signature": "Mirai/variant",
-      "session_count": 3,
-      "unique_ips": [
-        "213.177.179.91",
-        "77.239.124.243",
-        "85.155.15.188"
-      ]
-    },
-    {
-      "hassh": "e54ef3ec27fe1fea7ab64d3fa05359fd",
+      "hassh": "16443846184eafde36765c9bab2f4397",
       "signature": "Generic scanner",
-      "session_count": 2,
+      "session_count": 4,
       "unique_ips": [
-        "134.122.106.248",
-        "3.129.187.38"
+        "101.126.55.95",
+        "118.99.124.243",
+        "183.56.216.153",
+        "58.20.201.4"
       ]
     },
     {
-      "hassh": "d1c5d296d5327da6ddb7e1367f528868",
-      "signature": "Modern SSH client",
-      "session_count": 2,
-      "unique_ips": [
-        "121.167.171.219"
-      ]
-    },
-    {
-      "hassh": "52c99fce46b6758a467102ce5bd1c565",
+      "hassh": "14b2ddda386a4d1006108ccd231b42fc",
       "signature": "Mirai/variant",
       "session_count": 2,
       "unique_ips": [
-        "66.132.159.115",
-        "66.132.224.83"
+        "94.125.103.130"
+      ]
+    },
+    {
+      "hassh": "3c0eaacec19ba322a90a5541dac09a06",
+      "signature": "Mirai/variant",
+      "session_count": 2,
+      "unique_ips": [
+        "195.184.76.130",
+        "91.230.168.144"
       ]
     },
     {
@@ -165,34 +99,40 @@
       "signature": "Modern SSH client",
       "session_count": 2,
       "unique_ips": [
-        "106.243.155.71"
+        "119.96.157.188",
+        "221.229.218.50"
       ]
     },
     {
-      "hassh": "1f2f2f9b0a736952f743e5490c64c98a",
-      "signature": "Mirai/variant",
-      "session_count": 2,
+      "hassh": "d1c5d296d5327da6ddb7e1367f528868",
+      "signature": "Modern SSH client",
+      "session_count": 1,
       "unique_ips": [
-        "80.94.95.115",
-        "80.94.95.116"
+        "121.167.171.219"
       ]
     },
     {
-      "hassh": "bc9e7273cde22b1209d6673b5fd10bd5",
+      "hassh": "9052c4ab4164c78256e71143dcfc7eac",
       "signature": "Mirai/variant",
-      "session_count": 2,
+      "session_count": 1,
       "unique_ips": [
-        "188.240.59.50",
-        "217.146.80.125"
+        "184.192.226.13"
       ]
     },
     {
-      "hassh": "f555226df1963d1d3c09daf865abdc9a",
-      "signature": "Mirai/variant",
-      "session_count": 2,
+      "hassh": "4e066189c3bbeec38c99b1855113733a",
+      "signature": "Generic scanner",
+      "session_count": 1,
       "unique_ips": [
-        "180.76.229.30",
-        "77.87.40.114"
+        "45.33.80.243"
+      ]
+    },
+    {
+      "hassh": "7216c7c473918b4f83d1139b3c70dbf9",
+      "signature": "Mirai/variant",
+      "session_count": 1,
+      "unique_ips": [
+        "64.62.197.31"
       ]
     },
     {
@@ -200,87 +140,15 @@
       "signature": "Mirai/variant",
       "session_count": 1,
       "unique_ips": [
-        "39.105.56.130"
+        "47.120.30.67"
       ]
     },
     {
-      "hassh": "b7ecb387a4d7bed8e546b94f9b40877a",
-      "signature": "Generic scanner",
-      "session_count": 1,
-      "unique_ips": [
-        "35.210.18.235"
-      ]
-    },
-    {
-      "hassh": "39810c8bc443678b01c3b856ad168ba9",
+      "hassh": "dd9bcf093c355da7000132131cb36fd0",
       "signature": "Mirai/variant",
       "session_count": 1,
       "unique_ips": [
-        "35.210.18.235"
-      ]
-    },
-    {
-      "hassh": "98ddc5604ef6a1006a2b49a58759fbe6",
-      "signature": "Modern SSH client",
-      "session_count": 1,
-      "unique_ips": [
-        "117.72.158.83"
-      ]
-    },
-    {
-      "hassh": "e788c657d1a22971d5026526ffd2e918",
-      "signature": "Mirai/variant",
-      "session_count": 1,
-      "unique_ips": [
-        "35.206.184.41"
-      ]
-    },
-    {
-      "hassh": "98f63c4d9c87edbd97ed4747fa031019",
-      "signature": "Generic scanner",
-      "session_count": 1,
-      "unique_ips": [
-        "206.42.56.78"
-      ]
-    },
-    {
-      "hassh": "44ac1859818d6cacfb48ec9cb230b3f0",
-      "signature": "Mirai/variant",
-      "session_count": 1,
-      "unique_ips": [
-        "94.182.136.137"
-      ]
-    },
-    {
-      "hassh": "8a32da6f71328dfd037f34b34af2a683",
-      "signature": "Generic scanner",
-      "session_count": 1,
-      "unique_ips": [
-        "152.231.77.202"
-      ]
-    },
-    {
-      "hassh": "3c0eaacec19ba322a90a5541dac09a06",
-      "signature": "Mirai/variant",
-      "session_count": 1,
-      "unique_ips": [
-        "91.196.152.96"
-      ]
-    },
-    {
-      "hassh": "65749d652e7be1fa7dc573f650b79bac",
-      "signature": "Modern SSH client",
-      "session_count": 1,
-      "unique_ips": [
-        "170.231.237.214"
-      ]
-    },
-    {
-      "hassh": "f45fb203c31069bb280067b71ed92ccb",
-      "signature": "Mirai/variant",
-      "session_count": 1,
-      "unique_ips": [
-        "134.228.80.225"
+        "162.216.150.128"
       ]
     }
   ],
@@ -292,405 +160,92 @@
       "version_strings": [
         "SSH-2.0-Go"
       ],
-      "session_count": 200,
+      "session_count": 25,
       "unique_ips": [
-        "2.57.122.150",
-        "80.94.92.179",
-        "92.118.39.50",
-        "92.118.39.63",
-        "92.118.39.75",
-        "92.118.39.78"
+        "92.118.39.77"
       ],
       "sessions": [
-        "IR-d19343064ec3",
-        "IR-66b7b7e1dbe6",
-        "IR-1ab3cd969925",
-        "IR-49ad9638af46",
-        "IR-9578acfb6856",
-        "IR-c2114de7dcc3",
-        "IR-e5be6e13c857",
-        "IR-951e2382c181",
-        "IR-f8d4752d9325",
-        "IR-d4175e7be36c",
-        "IR-66ff7b9b4cc3",
-        "IR-aeaaf08cc83b",
-        "IR-d7fc3377a090",
-        "IR-13d49e644c2d",
-        "IR-6363dbb30965",
-        "IR-ba8bbd9cbe62",
-        "IR-75c6d5acad08",
-        "IR-1435701e00ba",
-        "IR-9578bc55473d",
-        "IR-af8d61758638",
-        "IR-68c3c7218549",
-        "IR-046a155c94f7",
-        "IR-a07535e0e686",
-        "IR-eec3a964e1f9",
-        "IR-eb5f93d7effb",
-        "IR-690718c8be09",
-        "IR-dd4d7f3648ac",
-        "IR-bc5cfbe2f0bc",
-        "IR-d1f9d6e1b09f",
-        "IR-703dd38b1a51",
-        "IR-7a9401d29e3f",
-        "IR-c30c2f2c40d1",
-        "IR-2acb02a9beb5",
-        "IR-9a7932b550c5",
-        "IR-5964cec3d554",
-        "IR-d156afeccb3a",
-        "IR-8de7da790e36",
-        "IR-5e7a6e091465",
-        "IR-46783b6a7c6b",
-        "IR-361296ddea3e",
-        "IR-b2c2a71e3a5e",
-        "IR-7541eca5132c",
-        "IR-165cb0b91a75",
-        "IR-2f7189718442",
-        "IR-0533366fb60c",
-        "IR-ac6a7022432c",
-        "IR-a5d486ce97ee",
-        "IR-d72efe9b94b9",
-        "IR-f8772ae3af69",
-        "IR-45043d97f20b",
-        "IR-ab2c96abe985",
-        "IR-5b69f094a6af",
-        "IR-1676cb2c370e",
-        "IR-596f79cf7274",
-        "IR-e91daec4e499",
-        "IR-8d0bf3abde5d",
-        "IR-9fff4d0ae703",
-        "IR-1d870afb0721",
-        "IR-9c5b68de8d3a",
-        "IR-0276f05aba34",
-        "IR-f17a6f4087d9",
-        "IR-e94e86586dad",
-        "IR-590f21499b97",
-        "IR-512f77960afd",
-        "IR-9f203aeab86b",
-        "IR-f718d0ef2ab8",
-        "IR-35e002987b64",
-        "IR-4b2c89b50037",
-        "IR-4fb465131d56",
-        "IR-7635b716fc9f",
-        "IR-e7d3db3301cc",
-        "IR-4299ab75d2a1",
-        "IR-aae5246f8d6a",
-        "IR-851bca15bf06",
-        "IR-0400b294d30e",
-        "IR-bcc50664f39e",
-        "IR-8138556c35c1",
-        "IR-ecd1ce53e956",
-        "IR-e5350a97c002",
-        "IR-9fcb5972ff0e",
-        "IR-3e37f3356061",
-        "IR-95f9b5554f16",
-        "IR-02ff01153956",
-        "IR-a69b2e6f9dc0",
-        "IR-9b3f0f5f43a3",
-        "IR-4a79ff353a3d",
-        "IR-d09ce3846024",
-        "IR-2e677499bfe6",
-        "IR-189de2d13982",
-        "IR-324f22d65822",
-        "IR-7feb1ca5f294",
-        "IR-2df45f265266",
-        "IR-d6fd7dbe9391",
-        "IR-65f280fb359e",
-        "IR-5b9f884ed396",
-        "IR-8dc0b3c52d87",
-        "IR-d6c2cb5c393e",
-        "IR-acd154e092e7",
-        "IR-a9080cc55ab9",
-        "IR-34762519105b",
-        "IR-c8b6a7efec45",
-        "IR-edb470a8407f",
-        "IR-280889f542b0",
-        "IR-49fed2226d43",
-        "IR-3c1e12a49db8",
-        "IR-4a0e139cf831",
-        "IR-12e025310265",
-        "IR-92e74187a9cb",
-        "IR-5435478cf665",
-        "IR-991dbc51c3ea",
-        "IR-c82df512a596",
-        "IR-ad3f7e47427a",
-        "IR-114ce281fd37",
-        "IR-d83023f60c00",
-        "IR-064a9ff309ea",
-        "IR-44f44d016e24",
-        "IR-c5740d2d2e96",
-        "IR-13ae86a983c2",
-        "IR-f8bcaec1f114",
-        "IR-8a7d787c385a",
-        "IR-b3536650c037",
-        "IR-942978ad9189",
-        "IR-398599f5d9fe",
-        "IR-cf80ca7164ff",
-        "IR-bcb3fbdb3c7f",
-        "IR-29a9b5a9a21d",
-        "IR-5bfceeaa4d12",
-        "IR-62173e8eeee1",
-        "IR-bf026239df9a",
-        "IR-af5dabd71352",
-        "IR-b2e7c4182060",
-        "IR-895dfeed37f5",
-        "IR-2568f846e3ea",
-        "IR-91b812ad8812",
-        "IR-fbe429ecd4f4",
-        "IR-1c648f0db835",
-        "IR-7b6203380ad9",
-        "IR-a06d731fcf4b",
-        "IR-4edad9adc1d1",
-        "IR-0fa417998ef4",
-        "IR-8c3382adc63e",
-        "IR-d1dc412dbb36",
-        "IR-c48ca7dfdee3",
-        "IR-96dd429f555d",
-        "IR-b5372d8e4dbd",
-        "IR-ffa564e67571",
-        "IR-d1d581a73690",
-        "IR-903d7832ccf1",
-        "IR-fc9c3faaf9c6",
-        "IR-f4c34abf6f4e",
-        "IR-8f00b782b7b0",
-        "IR-60175d0416e1",
-        "IR-bfa55a471858",
-        "IR-614ea69d8bc9",
-        "IR-de6a16f00642",
-        "IR-4e01ea264e5c",
-        "IR-74fa4cc37935",
-        "IR-8c91bedcff2f",
-        "IR-31a95c514866",
-        "IR-81b61f60a83c",
-        "IR-453a2421dbda",
-        "IR-8eec4a6a2477",
-        "IR-e2f8627a7923",
-        "IR-35987f422cb0",
-        "IR-017ef27e57bd",
-        "IR-ab659c2d3f27",
-        "IR-7030d908c7fe",
-        "IR-32c407c70697",
-        "IR-6b6516522886",
-        "IR-614537c25604",
-        "IR-fa3201d92f0c",
-        "IR-f140562de3ac",
-        "IR-4d284d4791ea",
-        "IR-6b3751953997",
-        "IR-e46113678f8c",
-        "IR-4e9d00550f95",
-        "IR-0357fcc24214",
-        "IR-794cc802681b",
-        "IR-93ddcb6b261a",
-        "IR-07afeeb8fe62",
-        "IR-307929f79b62",
-        "IR-33f6462604e5",
-        "IR-f93e22995015",
-        "IR-054e629d1b2b",
-        "IR-f4c4913545b1",
-        "IR-d1e5c66ca61e",
-        "IR-760548ccfd77",
-        "IR-5d85ce2a3bc9",
-        "IR-369d9b0314d5",
-        "IR-876221f3445d",
-        "IR-adb73341029d",
-        "IR-c046f164c6b7",
-        "IR-6eb31eea9580",
-        "IR-7ba67367bd2f",
-        "IR-68e41f9eeb96",
-        "IR-5d2da748e927",
-        "IR-e0c8209d16d3",
-        "IR-537066cd08c4",
-        "IR-16a6bc7f3e42",
-        "IR-e711d7cbdef4"
+        "IR-96b13e3a77c4",
+        "IR-44c74606da23",
+        "IR-34fcbb467a0c",
+        "IR-9b50804834b9",
+        "IR-fbb35914968e",
+        "IR-bb2e9f430c98",
+        "IR-879b8e189209",
+        "IR-e54ee4a90e94",
+        "IR-0d22f7a7b698",
+        "IR-8f67b4f14fae",
+        "IR-7c1dc62a205b",
+        "IR-ff07fcc1577b",
+        "IR-705aeab42f39",
+        "IR-97e92def4dc3",
+        "IR-90021975fb27",
+        "IR-90e7e9d06b06",
+        "IR-6582b4442a91",
+        "IR-38d86503e277",
+        "IR-b65672cc9091",
+        "IR-fbb4b873230d",
+        "IR-9c97473f3a1e",
+        "IR-30927fe90668",
+        "IR-57c26ede8c9d",
+        "IR-2961ffcf10f5",
+        "IR-29393a1efec4"
       ],
       "kex_algs": "curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group-exchange-sha1,diffie-hellman-group16-sha512,diffie-hellman-group14-sha256,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1,ext-info-c,kex-strict-c-v00@openssh.com",
       "enc_algs": "aes128-ctr,aes192-ctr,aes256-ctr,aes128-gcm@openssh.com,aes256-gcm@openssh.com,chacha20-poly1305@openssh.com,arcfour256,arcfour128,arcfour,3des-cbc,aes128-cbc",
       "mac_algs": "hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1,hmac-sha1-96",
       "comp_algs": "none",
-      "first_seen": "2026-12-17T04:20:52.574620Z",
-      "last_seen": "2026-12-17T13:57:49.184557Z",
-      "unique_ip_count": 6
+      "first_seen": "2026-12-18T01:40:55.739068Z",
+      "last_seen": "2026-12-18T02:28:30.058328Z",
+      "unique_ip_count": 1
     },
     {
       "hassh": "f02b0c4629050efa53687c1acd216b58",
       "client_family": "OpenSSH",
       "botnet_signature": "libssh-based",
       "version_strings": [
-        "SSH-2.0-OpenSSH_9.5p1",
-        "SSH-2.0-OpenSSH_8.9p1 Ubuntu-3ubuntu0.11",
-        "SSH-2.0-OpenSSH_8.4p1",
-        "SSH-2.0-OpenSSH_9.4p1 Debian-1",
-        "SSH-2.0-OpenSSH_7.4",
-        "SSH-2.0-OpenSSH_7.9p1 Debian-10+deb10u2",
-        "SSH-2.0-OpenSSH_9.9",
-        "SSH-2.0-OpenSSH_9.8p1 Debian-1",
-        "SSH-2.0-OpenSSH_9.2p1 Debian-2+deb12u2",
-        "SSH-2.0-OpenSSH_8.7"
+        "SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.5",
+        "SSH-2.0-OpenSSH_6.0p1 Debian-4+deb7u4",
+        "SSH-2.0-OpenSSH_9.9p1 Ubuntu-3ubuntu1",
+        "SSH-2.0-OpenSSH_6.6p1",
+        "SSH-2.0-OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.10",
+        "SSH-2.0-OpenSSH_8.2p1 Ubuntu-4ubuntu0.5",
+        "SSH-2.0-OpenSSH_7.2p2 Ubuntu-4ubuntu2.4",
+        "SSH-2.0-OpenSSH_7.4p1 Debian-10+deb9u7",
+        "SSH-2.0-OpenSSH_7.9p1 Raspbian-10+deb10u1"
       ],
-      "session_count": 21,
+      "session_count": 10,
       "unique_ips": [
-        "103.63.101.24",
-        "119.93.153.181",
+        "103.152.179.78",
+        "107.155.15.218",
         "125.162.167.112",
-        "136.248.121.226",
-        "141.94.245.19",
-        "152.32.163.183",
-        "163.7.11.155",
-        "172.190.13.234",
-        "183.56.197.63",
-        "189.178.87.65",
-        "197.44.15.210",
-        "20.193.141.133",
-        "20.229.185.186",
-        "202.165.22.173",
-        "222.107.156.227",
-        "41.205.88.70",
-        "42.96.20.16",
-        "51.91.96.79",
-        "62.234.190.216",
-        "78.135.111.47",
-        "98.70.48.241"
+        "152.32.204.201",
+        "200.105.172.184",
+        "202.1.27.61",
+        "211.240.117.200",
+        "41.93.28.12",
+        "61.76.38.54",
+        "94.254.25.158"
       ],
       "sessions": [
-        "IR-d6248b6fd8a6",
-        "IR-2d8a6ff50504",
-        "IR-e1bcf854a268",
-        "IR-1c36bcfb7c44",
-        "IR-767d58b8714d",
-        "IR-63c0898dc2fa",
-        "IR-befabee0881e",
-        "IR-243e87b00661",
-        "IR-87c030c29239",
-        "IR-4a5dfe0b6e54",
-        "IR-13c0a4a9c6d9",
-        "IR-b51a9298a234",
-        "IR-4b988c9165a0",
-        "IR-b0ec2b30a1d8",
-        "IR-db983b07a0aa",
-        "IR-b6ed133c180b",
-        "IR-ba9ae6575034",
-        "IR-d85cf370ff5f",
-        "IR-63cdce0c1d99",
-        "IR-0a3226f23d3c",
-        "IR-b3a204077cb6"
+        "IR-5a8f09fd8ce1",
+        "IR-110404987408",
+        "IR-b8c74ca6e287",
+        "IR-635810a679dd",
+        "IR-abd62745478a",
+        "IR-cfe509e87c16",
+        "IR-fd0695c6217c",
+        "IR-285d7f9d1a65",
+        "IR-e8cd911f259d",
+        "IR-45821a5dd854"
       ],
       "kex_algs": "ext-info-c,kex-strict-c-v00@openssh.com,curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group14-sha256",
       "enc_algs": "chacha20-poly1305@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr,aes128-gcm@openssh.com,aes256-gcm@openssh.com,aes128-cbc,aes192-cbc,aes256-cbc",
       "mac_algs": "hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha2-256,hmac-sha2-512",
       "comp_algs": "none",
-      "first_seen": "2026-12-17T03:06:31.786353Z",
-      "last_seen": "2026-12-17T16:40:57.291718Z",
-      "unique_ip_count": 21
-    },
-    {
-      "hassh": "16443846184eafde36765c9bab2f4397",
-      "client_family": "Go SSH scanner",
-      "botnet_signature": "Generic scanner",
-      "version_strings": [
-        "SSH-2.0-Go"
-      ],
-      "session_count": 16,
-      "unique_ips": [
-        "101.96.193.183",
-        "115.190.185.243",
-        "115.79.192.73",
-        "118.145.236.200",
-        "118.196.36.59",
-        "14.103.111.16",
-        "14.103.120.124",
-        "14.161.40.22",
-        "45.148.10.183",
-        "49.0.87.123",
-        "58.20.236.52"
-      ],
-      "sessions": [
-        "IR-29ce43bdd0c2",
-        "IR-bfced61da148",
-        "IR-e22dd22ca7c1",
-        "IR-996361892f96",
-        "IR-71ab4eb19903",
-        "IR-9894ab8c6ef6",
-        "IR-5aa8e80adc91",
-        "IR-eb9f19dbd093",
-        "IR-ac9fca225577",
-        "IR-d4d982097d1c",
-        "IR-7df214308679",
-        "IR-6664253f5ec1",
-        "IR-67ff912e4577",
-        "IR-9522bc33bca4",
-        "IR-fc0242f3524d",
-        "IR-b92a97f99026"
-      ],
-      "kex_algs": "mlkem768x25519-sha256,curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group14-sha256,diffie-hellman-group14-sha1,ext-info-c,kex-strict-c-v00@openssh.com",
-      "enc_algs": "aes128-gcm@openssh.com,aes256-gcm@openssh.com,chacha20-poly1305@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr",
-      "mac_algs": "hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1,hmac-sha1-96",
-      "comp_algs": "none",
-      "first_seen": "2026-12-17T03:31:09.174020Z",
-      "last_seen": "2026-12-17T16:13:59.664890Z",
-      "unique_ip_count": 11
-    },
-    {
-      "hassh": "0a07365cc01fa9fc82608ba4019af499",
-      "client_family": "Go SSH scanner",
-      "botnet_signature": "Generic scanner",
-      "version_strings": [
-        "SSH-2.0-Go"
-      ],
-      "session_count": 7,
-      "unique_ips": [
-        "5.255.99.194",
-        "77.239.124.146",
-        "77.239.124.243"
-      ],
-      "sessions": [
-        "IR-1f7d02cda081",
-        "IR-e6e994f2dc4a",
-        "IR-2d4ea8709d09",
-        "IR-50f83af3be9a",
-        "IR-12b30057142a",
-        "IR-1b99d20b1621",
-        "IR-44a0afdb4e23"
-      ],
-      "kex_algs": "curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group14-sha256,diffie-hellman-group14-sha1,ext-info-c,kex-strict-c-v00@openssh.com",
-      "enc_algs": "aes128-gcm@openssh.com,aes256-gcm@openssh.com,chacha20-poly1305@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr",
-      "mac_algs": "hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1,hmac-sha1-96",
-      "comp_algs": "none",
-      "first_seen": "2026-12-17T02:55:03.457442Z",
-      "last_seen": "2026-12-17T09:33:21.557455Z",
-      "unique_ip_count": 3
-    },
-    {
-      "hassh": "95420f9d932ddd22833f17b96a80bedb",
-      "client_family": "Unknown",
-      "botnet_signature": null,
-      "version_strings": [
-        "GET / HTTP/1.1",
-        "\u0016\u0003\u0001\u0005\\xc6\u0001\u0000\u0005\\xc2\u0003\u0003Y\\xefl\\xfa\u00123T\\x92\u0007\\xa1\\xf4\u0558\\x91FK\\xf3F\u0134y\\xb7'\\x94\\x9f\\xd8]\\xff\\xe6\\x86#\\xb8 '4\u000f\\xf5\\xaav+\u01ef\u001e\\xe3\\xbde<\\xa8xP\u00050\\xfc\\xd6i\\xb0\\xd0\u001f\\xbd|\\x81b\\x87^\\xad\u0000\u001a\\xc0+\\xc0/\\xc0,\\xc00\u0329\u0328\\xc0\t\\xc0\u0013\\xc0",
-        "\u0016\u0003\u0003\u0002c\u0001\u0000\u0002_\u0003\u0003\\x90\b$\\x97fN\t\\x918\\xe8\\x81\\xde\\xea\\xc7a\\xff\u0503?\\xd2\\xd0\\xf3!\\xc4\u0017\\xd35\\xec\\xe2\\xb9",
-        "\u0016\u0003\u0001\u0000\\xfe\u0001\u0000\u0000\\xfa\u0003\u0003\\xb2\\xe3\\xfb\u0007\\xacyU\\xb6\\xe6\\xa6\\xf1eh+\f\u0011\\xedQ\\x87\\xbf\\xbe \\xb9~\\x87]\u0005\\xf0\u001a\\xa7C} \u001e\\xd8\\xd2\\xc7w\\xbb\\xf6\\xd9S\\xdf\\xcd\\xf9\\x9eT\\xb3\"W\\xdei\u0013\\xf9\f\\x9e\\x8cQ\u001b**P\\xf9\\x83\\xd8\u00002\\xc0+\\xc0/\\xc0,\\xc00\u0329\u0328\\xc0\t\\xc0\u0013\\xc0"
-      ],
-      "session_count": 5,
-      "unique_ips": [
-        "147.182.181.195",
-        "162.216.150.88",
-        "47.236.191.79",
-        "65.49.1.122",
-        "91.196.152.143"
-      ],
-      "sessions": [
-        "IR-3e7ffdeca085",
-        "IR-b3ca1323e9c1",
-        "IR-cabd9547f96e",
-        "IR-985942dfcdfb",
-        "IR-2456bcd5998b"
-      ],
-      "kex_algs": null,
-      "enc_algs": null,
-      "mac_algs": null,
-      "comp_algs": null,
-      "first_seen": "2026-12-17T04:32:09.025354Z",
-      "last_seen": "2026-12-17T14:55:17.784334Z",
-      "unique_ip_count": 5
+      "first_seen": "2026-12-18T00:38:23.774493Z",
+      "last_seen": "2026-12-18T01:04:07.138376Z",
+      "unique_ip_count": 10
     },
     {
       "hassh": "7d01d047ace68f3151ea773e1e0d4838",
@@ -699,148 +254,127 @@
       "version_strings": [
         "SSH-2.0-Go"
       ],
-      "session_count": 5,
+      "session_count": 4,
       "unique_ips": [
         "138.226.239.233",
         "77.90.185.29",
         "80.94.95.118"
       ],
       "sessions": [
-        "IR-733f2c526dbc",
-        "IR-2f17833b2be1",
-        "IR-5d2ec2e1740a",
-        "IR-4c09b4e83b52",
-        "IR-6304f3a51dd4"
+        "IR-7c11859c59ed",
+        "IR-171446f75af3",
+        "IR-a7e3c446f14b",
+        "IR-892becc29ddd"
       ],
       "kex_algs": "curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group16-sha512,diffie-hellman-group14-sha256,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1,ext-info-c,kex-strict-c-v00@openssh.com",
       "enc_algs": "chacha20-poly1305@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr,aes128-gcm@openssh.com,aes256-gcm@openssh.com,aes128-cbc,3des-cbc",
       "mac_algs": "hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1",
       "comp_algs": "none",
-      "first_seen": "2026-12-17T09:41:48.978829Z",
-      "last_seen": "2026-12-17T15:53:17.218891Z",
+      "first_seen": "2026-12-18T00:07:25.881497Z",
+      "last_seen": "2026-12-18T02:11:06.236419Z",
       "unique_ip_count": 3
     },
     {
-      "hassh": "dd9bcf093c355da7000132131cb36fd0",
-      "client_family": "Unknown",
-      "botnet_signature": "Mirai/variant",
-      "version_strings": [
-        "SSH-2.0-ZGrab ZGrab SSH Survey"
-      ],
-      "session_count": 3,
-      "unique_ips": [
-        "198.235.24.214",
-        "198.235.24.239",
-        "205.210.31.201"
-      ],
-      "sessions": [
-        "IR-9e2a8ae22a47",
-        "IR-5fd0ece46cde",
-        "IR-5205557ed8b3"
-      ],
-      "kex_algs": "diffie-hellman-group-exchange-sha256,diffie-hellman-group-exchange-sha1,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1",
-      "enc_algs": "aes128-ctr,aes192-ctr,aes256-ctr,arcfour256,arcfour128,aes128-gcm@openssh.com,aes256-gcm@openssh.com,chacha20-poly1305@openssh.com,aes128-cbc,3des-cbc,blowfish-cbc,cast128-cbc,aes192-cbc,aes256-cbc,arcfour,rijndael-cbc@lysator.liu.se",
-      "mac_algs": "hmac-md5-etm@openssh.com,hmac-sha1-etm@openssh.com,umac-64-etm@openssh.com,umac-128-etm@openssh.com,hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-ripemd160-etm@openssh.com,hmac-sha1-96-etm@openssh.com,hmac-md5-96-etm@openssh.com,hmac-md5,hmac-sha1,umac-64@openssh.com,umac-128@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-ripemd160,hmac-ripemd160@openssh.com,hmac-sha1-96,hmac-md5-96",
-      "comp_algs": "none,zlib@openssh.com,zlib",
-      "first_seen": "2026-12-17T04:29:11.299252Z",
-      "last_seen": "2026-12-17T16:45:50.437200Z",
-      "unique_ip_count": 3
-    },
-    {
-      "hassh": "084386fa7ae5039bcf6f07298a05a227",
-      "client_family": "Go SSH scanner",
-      "botnet_signature": "Mirai/variant",
-      "version_strings": [
-        "SSH-2.0-Go"
-      ],
-      "session_count": 3,
-      "unique_ips": [
-        "213.177.179.91",
-        "77.239.124.243",
-        "85.155.15.188"
-      ],
-      "sessions": [
-        "IR-ac52f883a514",
-        "IR-dd61ef4a037b",
-        "IR-f7fb3b8ba720"
-      ],
-      "kex_algs": "curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1",
-      "enc_algs": "aes128-ctr,aes192-ctr,aes256-ctr,aes128-gcm@openssh.com,arcfour256,arcfour128,aes128-ctr,aes192-ctr,aes256-ctr,aes128-gcm@openssh.com,arcfour256,arcfour128",
-      "mac_algs": "hmac-sha2-256,hmac-sha1,hmac-sha1-96",
-      "comp_algs": "none",
-      "first_seen": "2026-12-17T07:06:29.120531Z",
-      "last_seen": "2026-12-17T15:47:35.296714Z",
-      "unique_ip_count": 3
-    },
-    {
-      "hassh": "e54ef3ec27fe1fea7ab64d3fa05359fd",
+      "hassh": "16443846184eafde36765c9bab2f4397",
       "client_family": "Go SSH scanner",
       "botnet_signature": "Generic scanner",
       "version_strings": [
         "SSH-2.0-Go"
       ],
-      "session_count": 2,
+      "session_count": 4,
       "unique_ips": [
-        "134.122.106.248",
-        "3.129.187.38"
+        "101.126.55.95",
+        "118.99.124.243",
+        "183.56.216.153",
+        "58.20.201.4"
       ],
       "sessions": [
-        "IR-88acee7cb145",
-        "IR-2de201d5af44"
+        "IR-01a105490d37",
+        "IR-80e832af29e8",
+        "IR-9c9bc37125b3",
+        "IR-296d76de393e"
       ],
-      "kex_algs": "curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group1-sha1,diffie-hellman-group14-sha256,diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha256,diffie-hellman-group-exchange-sha1",
-      "enc_algs": "chacha20-poly1305@openssh.com,aes128-gcm@openssh.com,aes256-gcm@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr,aes128-cbc,arcfour256,arcfour128,arcfour,3des-cbc",
-      "mac_algs": "hmac-sha2-256-etm@openssh.com,hmac-sha2-256,hmac-sha1,hmac-sha1-96",
+      "kex_algs": "mlkem768x25519-sha256,curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group14-sha256,diffie-hellman-group14-sha1,ext-info-c,kex-strict-c-v00@openssh.com",
+      "enc_algs": "aes128-gcm@openssh.com,aes256-gcm@openssh.com,chacha20-poly1305@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr",
+      "mac_algs": "hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1,hmac-sha1-96",
       "comp_algs": "none",
-      "first_seen": "2026-12-17T03:11:55.320395Z",
-      "last_seen": "2026-12-17T11:04:23.290169Z",
-      "unique_ip_count": 2
+      "first_seen": "2026-12-18T00:36:08.058392Z",
+      "last_seen": "2026-12-18T02:01:26.759924Z",
+      "unique_ip_count": 4
     },
     {
-      "hassh": "d1c5d296d5327da6ddb7e1367f528868",
-      "client_family": "AsyncSSH (Python)",
-      "botnet_signature": "Modern SSH client",
+      "hassh": "95420f9d932ddd22833f17b96a80bedb",
+      "client_family": "Unknown",
+      "botnet_signature": null,
       "version_strings": [
-        "SSH-2.0-AsyncSSH_2.14.2"
+        "GET / HTTP/1.1",
+        "\u0016\u0003\u0003\u0002c\u0001\u0000\u0002_\u0003\u0003",
+        "\u0016\u0003\u0001\u0001"
+      ],
+      "session_count": 3,
+      "unique_ips": [
+        "172.236.228.222",
+        "45.79.207.110",
+        "91.230.168.72"
+      ],
+      "sessions": [
+        "IR-c9d4e1f19594",
+        "IR-7ed1987a9c08",
+        "IR-259714998f71"
+      ],
+      "kex_algs": null,
+      "enc_algs": null,
+      "mac_algs": null,
+      "comp_algs": null,
+      "first_seen": "2026-12-18T00:36:13.732561Z",
+      "last_seen": "2026-12-18T01:08:33.538496Z",
+      "unique_ip_count": 3
+    },
+    {
+      "hassh": "14b2ddda386a4d1006108ccd231b42fc",
+      "client_family": "libssh",
+      "botnet_signature": "Mirai/variant",
+      "version_strings": [
+        "SSH-2.0-libssh2_1.11.0"
       ],
       "session_count": 2,
       "unique_ips": [
-        "121.167.171.219"
+        "94.125.103.130"
       ],
       "sessions": [
-        "IR-c2a00b11eb6b",
-        "IR-c8b1e901b7b4"
+        "IR-031aff8b0610",
+        "IR-4b7b4fd5b41f"
       ],
-      "kex_algs": "curve25519-sha256,curve25519-sha256@libssh.org,curve448-sha512,ecdh-sha2-nistp521,ecdh-sha2-nistp384,ecdh-sha2-nistp256,ecdh-sha2-1.3.132.0.10,diffie-hellman-group-exchange-sha256,diffie-hellman-group14-sha256,diffie-hellman-group15-sha512,diffie-hellman-group16-sha512,diffie-hellman-group17-sha512,diffie-hellman-group18-sha512,diffie-hellman-group14-sha256@ssh.com,diffie-hellman-group14-sha1,rsa2048-sha256,ext-info-c,kex-strict-c-v00@openssh.com",
-      "enc_algs": "chacha20-poly1305@openssh.com,aes256-gcm@openssh.com,aes128-gcm@openssh.com,aes256-ctr,aes192-ctr,aes128-ctr",
-      "mac_algs": "umac-64-etm@openssh.com,umac-128-etm@openssh.com,hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha1-etm@openssh.com,umac-64@openssh.com,umac-128@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1,hmac-sha256-2@ssh.com,hmac-sha224@ssh.com,hmac-sha256@ssh.com,hmac-sha384@ssh.com,hmac-sha512@ssh.com",
-      "comp_algs": "zlib@openssh.com,none",
-      "first_seen": "2026-12-17T05:11:26.985035Z",
-      "last_seen": "2026-12-17T08:08:43.529692Z",
+      "kex_algs": "curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group14-sha256,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1,diffie-hellman-group-exchange-sha1,ext-info-c",
+      "enc_algs": "aes256-gcm@openssh.com,aes128-gcm@openssh.com,aes256-ctr,aes192-ctr,aes128-ctr,aes256-cbc,rijndael-cbc@lysator.liu.se,aes192-cbc,aes128-cbc,blowfish-cbc,arcfour128,arcfour,cast128-cbc,3des-cbc",
+      "mac_algs": "hmac-sha2-256,hmac-sha2-256-etm@openssh.com,hmac-sha2-512,hmac-sha2-512-etm@openssh.com,hmac-sha1,hmac-sha1-etm@openssh.com,hmac-sha1-96,hmac-md5,hmac-md5-96,hmac-ripemd160,hmac-ripemd160@openssh.com",
+      "comp_algs": "none",
+      "first_seen": "2026-12-18T00:24:06.398432Z",
+      "last_seen": "2026-12-18T02:26:26.459604Z",
       "unique_ip_count": 1
     },
     {
-      "hassh": "52c99fce46b6758a467102ce5bd1c565",
-      "client_family": "Go SSH scanner",
+      "hassh": "3c0eaacec19ba322a90a5541dac09a06",
+      "client_family": "Perl Net::SSH",
       "botnet_signature": "Mirai/variant",
       "version_strings": [
-        "SSH-2.0-Go"
+        "SSH-2.0-perlssh"
       ],
       "session_count": 2,
       "unique_ips": [
-        "66.132.159.115",
-        "66.132.224.83"
+        "195.184.76.130",
+        "91.230.168.144"
       ],
       "sessions": [
-        "IR-6c1c089f567a",
-        "IR-c9f09fe5d4aa"
+        "IR-2d33131f3804",
+        "IR-06458d6609e9"
       ],
-      "kex_algs": "curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1,diffie-hellman-group-exchange-sha256",
-      "enc_algs": "aes128-ctr,aes192-ctr,aes256-ctr,aes128-gcm@openssh.com,arcfour256,arcfour128,aes128-cbc,3des-cbc",
-      "mac_algs": "hmac-sha2-256,hmac-sha1,hmac-sha1-96",
+      "kex_algs": "diffie-hellman-group-exchange-sha256,diffie-hellman-group-exchange-sha1,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1",
+      "enc_algs": "aes128-ctr,aes192-ctr,aes256-ctr,arcfour256,arcfour128,aes128-cbc,3des-cbc,blowfish-cbc,cast128-cbc,aes192-cbc,aes256-cbc,arcfour,rijndael-cbc@lysator.liu.se",
+      "mac_algs": "hmac-md5,hmac-sha1,umac-64@openssh.com,hmac-ripemd160,hmac-ripemd160@openssh.com,hmac-sha1-96,hmac-md5-96",
       "comp_algs": "none",
-      "first_seen": "2026-12-17T06:10:59.636701Z",
-      "last_seen": "2026-12-17T14:40:01.842666Z",
+      "first_seen": "2026-12-18T01:02:17.339383Z",
+      "last_seen": "2026-12-18T01:03:16.432659Z",
       "unique_ip_count": 2
     },
     {
@@ -852,91 +386,108 @@
       ],
       "session_count": 2,
       "unique_ips": [
-        "106.243.155.71"
+        "119.96.157.188",
+        "221.229.218.50"
       ],
       "sessions": [
-        "IR-a9536858478f",
-        "IR-e36d62ad633b"
+        "IR-1f60ec7d6a96",
+        "IR-2eeb41c17e7f"
       ],
       "kex_algs": "curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group18-sha512,diffie-hellman-group16-sha512,diffie-hellman-group-exchange-sha256,diffie-hellman-group14-sha256,ext-info-c,kex-strict-c-v00@openssh.com",
       "enc_algs": "chacha20-poly1305@openssh.com,aes256-gcm@openssh.com,aes128-gcm@openssh.com,aes256-ctr,aes192-ctr,aes128-ctr",
       "mac_algs": "hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha2-256,hmac-sha2-512",
       "comp_algs": "none,zlib@openssh.com",
-      "first_seen": "2026-12-17T09:14:34.120507Z",
-      "last_seen": "2026-12-17T09:14:37.648031Z",
+      "first_seen": "2026-12-18T01:05:40.905624Z",
+      "last_seen": "2026-12-18T01:27:37.227151Z",
+      "unique_ip_count": 2
+    },
+    {
+      "hassh": "d1c5d296d5327da6ddb7e1367f528868",
+      "client_family": "AsyncSSH (Python)",
+      "botnet_signature": "Modern SSH client",
+      "version_strings": [
+        "SSH-2.0-AsyncSSH_2.14.2"
+      ],
+      "session_count": 1,
+      "unique_ips": [
+        "121.167.171.219"
+      ],
+      "sessions": [
+        "IR-2d6e3f93dcc9"
+      ],
+      "kex_algs": "curve25519-sha256,curve25519-sha256@libssh.org,curve448-sha512,ecdh-sha2-nistp521,ecdh-sha2-nistp384,ecdh-sha2-nistp256,ecdh-sha2-1.3.132.0.10,diffie-hellman-group-exchange-sha256,diffie-hellman-group14-sha256,diffie-hellman-group15-sha512,diffie-hellman-group16-sha512,diffie-hellman-group17-sha512,diffie-hellman-group18-sha512,diffie-hellman-group14-sha256@ssh.com,diffie-hellman-group14-sha1,rsa2048-sha256,ext-info-c,kex-strict-c-v00@openssh.com",
+      "enc_algs": "chacha20-poly1305@openssh.com,aes256-gcm@openssh.com,aes128-gcm@openssh.com,aes256-ctr,aes192-ctr,aes128-ctr",
+      "mac_algs": "umac-64-etm@openssh.com,umac-128-etm@openssh.com,hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha1-etm@openssh.com,umac-64@openssh.com,umac-128@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1,hmac-sha256-2@ssh.com,hmac-sha224@ssh.com,hmac-sha256@ssh.com,hmac-sha384@ssh.com,hmac-sha512@ssh.com",
+      "comp_algs": "zlib@openssh.com,none",
+      "first_seen": "2026-12-18T00:05:00.134117Z",
+      "last_seen": "2026-12-18T00:05:00.134117Z",
       "unique_ip_count": 1
     },
     {
-      "hassh": "1f2f2f9b0a736952f743e5490c64c98a",
-      "client_family": "libssh",
+      "hassh": "9052c4ab4164c78256e71143dcfc7eac",
+      "client_family": "Go SSH scanner",
       "botnet_signature": "Mirai/variant",
       "version_strings": [
-        "SSH-2.0-libssh_0.10.5"
+        "SSH-2.0-Go"
       ],
-      "session_count": 2,
+      "session_count": 1,
       "unique_ips": [
-        "80.94.95.115",
-        "80.94.95.116"
+        "184.192.226.13"
       ],
       "sessions": [
-        "IR-84badf2ac0aa",
-        "IR-f05f866cf589"
+        "IR-abb91528ff24"
       ],
-      "kex_algs": "curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group18-sha512,diffie-hellman-group16-sha512,diffie-hellman-group-exchange-sha256,diffie-hellman-group14-sha256,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1,ext-info-c",
-      "enc_algs": "aes256-gcm@openssh.com,aes128-gcm@openssh.com,aes256-ctr,aes192-ctr,aes128-ctr,aes256-cbc,aes192-cbc,aes128-cbc,chacha20-poly1305@openssh.com,3des-cbc",
-      "mac_algs": "hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha1-etm@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1,hmac-md5",
-      "comp_algs": "none,zlib@openssh.com",
-      "first_seen": "2026-12-17T09:29:00.827475Z",
-      "last_seen": "2026-12-17T09:39:31.425322Z",
-      "unique_ip_count": 2
+      "kex_algs": "curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group14-sha256,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1,curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group14-sha256,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1,ext-info-c",
+      "enc_algs": "aes128-ctr,aes192-ctr,aes256-ctr,aes128-gcm@openssh.com,aes256-gcm@openssh.com,chacha20-poly1305@openssh.com,arcfour256,arcfour128,arcfour,aes128-cbc,3des-cbc,aes128-ctr,aes192-ctr,aes256-ctr,aes128-gcm@openssh.com,aes256-gcm@openssh.com,chacha20-poly1305@openssh.com,arcfour256,arcfour128,arcfour,aes128-cbc,3des-cbc",
+      "mac_algs": "hmac-sha2-256-etm@openssh.com,hmac-sha2-256,hmac-sha1,hmac-sha1-96",
+      "comp_algs": "none",
+      "first_seen": "2026-12-18T00:23:17.110866Z",
+      "last_seen": "2026-12-18T00:23:17.110866Z",
+      "unique_ip_count": 1
     },
     {
-      "hassh": "bc9e7273cde22b1209d6673b5fd10bd5",
-      "client_family": "OpenSSH",
-      "botnet_signature": "Mirai/variant",
+      "hassh": "4e066189c3bbeec38c99b1855113733a",
+      "client_family": "Go SSH scanner",
+      "botnet_signature": "Generic scanner",
       "version_strings": [
-        "SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.8"
+        "SSH-2.0-Go"
       ],
-      "session_count": 2,
+      "session_count": 1,
       "unique_ips": [
-        "188.240.59.50",
-        "217.146.80.125"
+        "45.33.80.243"
       ],
       "sessions": [
-        "IR-5f2c23fd3d64",
-        "IR-107a6b5b3943"
+        "IR-e1e3d3df3686"
       ],
-      "kex_algs": "curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1,diffie-hellman-group-exchange-sha1,diffie-hellman-group-exchange-sha256",
-      "enc_algs": "aes128-ctr,aes192-ctr,aes256-ctr,aes128-gcm@openssh.com,arcfour256,arcfour128,arcfour,aes128-cbc,3des-cbc",
-      "mac_algs": "hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1,hmac-sha1-96",
+      "kex_algs": "curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group14-sha256,diffie-hellman-group14-sha1,ext-info-c",
+      "enc_algs": "aes128-gcm@openssh.com,chacha20-poly1305@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr",
+      "mac_algs": "hmac-sha2-256-etm@openssh.com,hmac-sha2-256,hmac-sha1,hmac-sha1-96",
       "comp_algs": "none",
-      "first_seen": "2026-12-17T12:11:25.216194Z",
-      "last_seen": "2026-12-17T12:16:27.122327Z",
-      "unique_ip_count": 2
+      "first_seen": "2026-12-18T00:36:29.524878Z",
+      "last_seen": "2026-12-18T00:36:29.524878Z",
+      "unique_ip_count": 1
     },
     {
-      "hassh": "f555226df1963d1d3c09daf865abdc9a",
-      "client_family": "libssh",
+      "hassh": "7216c7c473918b4f83d1139b3c70dbf9",
+      "client_family": "Go SSH scanner",
       "botnet_signature": "Mirai/variant",
       "version_strings": [
-        "SSH-2.0-libssh_0.9.6"
+        "SSH-2.0-Go"
       ],
-      "session_count": 2,
+      "session_count": 1,
       "unique_ips": [
-        "180.76.229.30",
-        "77.87.40.114"
+        "64.62.197.31"
       ],
       "sessions": [
-        "IR-dc03142caf95",
-        "IR-f34a459a0d8a"
+        "IR-7cb38e5e3775"
       ],
-      "kex_algs": "curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group18-sha512,diffie-hellman-group16-sha512,diffie-hellman-group-exchange-sha256,diffie-hellman-group14-sha256,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1,ext-info-c",
-      "enc_algs": "aes256-gcm@openssh.com,aes128-gcm@openssh.com,aes256-ctr,aes192-ctr,aes128-ctr,aes256-cbc,aes192-cbc,aes128-cbc,3des-cbc",
-      "mac_algs": "hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha1-etm@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1",
+      "kex_algs": "curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1,diffie-hellman-group-exchange-sha256,diffie-hellman-group-exchange-sha1",
+      "enc_algs": "aes128-ctr,aes192-ctr,aes256-ctr,aes128-gcm@openssh.com,arcfour256,arcfour128,aes128-ctr,aes192-ctr,aes256-ctr,aes128-gcm@openssh.com,arcfour256,arcfour128,aes128-cbc,3des-cbc,arcfour",
+      "mac_algs": "hmac-sha2-256,hmac-sha1,hmac-sha1-96",
       "comp_algs": "none",
-      "first_seen": "2026-12-17T12:48:29.207011Z",
-      "last_seen": "2026-12-17T14:56:55.664496Z",
-      "unique_ip_count": 2
+      "first_seen": "2026-12-18T00:57:24.289209Z",
+      "last_seen": "2026-12-18T00:57:24.289209Z",
+      "unique_ip_count": 1
     },
     {
       "hassh": "e37f354a101aff5871ba233aa82b84ec",
@@ -947,237 +498,39 @@
       ],
       "session_count": 1,
       "unique_ips": [
-        "39.105.56.130"
+        "47.120.30.67"
       ],
       "sessions": [
-        "IR-15216e390093"
+        "IR-a08ce85b7d2a"
       ],
       "kex_algs": "curve25519-sha256@libssh.org,ecdh-sha2-nistp256,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1",
       "enc_algs": "aes256-ctr,aes192-ctr,aes128-ctr,aes256-cbc,aes192-cbc,aes128-cbc,3des-cbc",
       "mac_algs": "hmac-sha2-256,hmac-sha2-512,hmac-sha1",
       "comp_algs": "none",
-      "first_seen": "2026-12-17T03:19:02.406601Z",
-      "last_seen": "2026-12-17T03:19:02.406601Z",
+      "first_seen": "2026-12-18T01:47:55.383967Z",
+      "last_seen": "2026-12-18T01:47:55.383967Z",
       "unique_ip_count": 1
     },
     {
-      "hassh": "b7ecb387a4d7bed8e546b94f9b40877a",
+      "hassh": "dd9bcf093c355da7000132131cb36fd0",
       "client_family": "Unknown",
-      "botnet_signature": "Generic scanner",
-      "version_strings": [
-        "SSH-2.0-Fingerprintx-SSH2"
-      ],
-      "session_count": 1,
-      "unique_ips": [
-        "35.210.18.235"
-      ],
-      "sessions": [
-        "IR-4521222dcaa4"
-      ],
-      "kex_algs": "mlkem768x25519-sha256,curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group14-sha256,diffie-hellman-group14-sha1,ext-info-c",
-      "enc_algs": "aes128-gcm@openssh.com,aes256-gcm@openssh.com,chacha20-poly1305@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr",
-      "mac_algs": "hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1,hmac-sha1-96",
-      "comp_algs": "none",
-      "first_seen": "2026-12-17T03:49:30.846854Z",
-      "last_seen": "2026-12-17T03:49:30.846854Z",
-      "unique_ip_count": 1
-    },
-    {
-      "hassh": "39810c8bc443678b01c3b856ad168ba9",
-      "client_family": "Go SSH scanner",
       "botnet_signature": "Mirai/variant",
       "version_strings": [
-        "SSH-2.0-Go"
+        "SSH-2.0-ZGrab ZGrab SSH Survey"
       ],
       "session_count": 1,
       "unique_ips": [
-        "35.210.18.235"
+        "162.216.150.128"
       ],
       "sessions": [
-        "IR-8dc3f8ac742e"
-      ],
-      "kex_algs": "diffie-hellman-group-exchange-sha256,diffie-hellman-group-exchange-sha1,diffie-hellman-group1-sha1,diffie-hellman-group14-sha1,diffie-hellman-group14-sha256,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,curve25519-sha256@libssh.org,curve25519-sha256,ext-info-c,kex-strict-c-v00@openssh.com",
-      "enc_algs": "aes128-ctr,aes192-ctr,aes256-ctr,aes128-gcm@openssh.com,chacha20-poly1305@openssh.com,arcfour256,arcfour128,arcfour,aes128-cbc,3des-cbc",
-      "mac_algs": "hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1,hmac-sha1-96",
-      "comp_algs": "none",
-      "first_seen": "2026-12-17T03:49:31.197401Z",
-      "last_seen": "2026-12-17T03:49:31.197401Z",
-      "unique_ip_count": 1
-    },
-    {
-      "hassh": "98ddc5604ef6a1006a2b49a58759fbe6",
-      "client_family": "Go SSH scanner",
-      "botnet_signature": "Modern SSH client",
-      "version_strings": [
-        "SSH-2.0-Go"
-      ],
-      "session_count": 1,
-      "unique_ips": [
-        "117.72.158.83"
-      ],
-      "sessions": [
-        "IR-a644cb33b720"
-      ],
-      "kex_algs": "curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group14-sha1",
-      "enc_algs": "aes128-gcm@openssh.com,chacha20-poly1305@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr",
-      "mac_algs": "hmac-sha2-256-etm@openssh.com,hmac-sha2-256,hmac-sha1,hmac-sha1-96",
-      "comp_algs": "none",
-      "first_seen": "2026-12-17T04:01:34.402745Z",
-      "last_seen": "2026-12-17T04:01:34.402745Z",
-      "unique_ip_count": 1
-    },
-    {
-      "hassh": "e788c657d1a22971d5026526ffd2e918",
-      "client_family": "Nmap scanner",
-      "botnet_signature": "Mirai/variant",
-      "version_strings": [
-        "SSH-2.0-Nmap-SSH2-Hostkey"
-      ],
-      "session_count": 1,
-      "unique_ips": [
-        "35.206.184.41"
-      ],
-      "sessions": [
-        "IR-e9e9d2a54d6d"
-      ],
-      "kex_algs": "diffie-hellman-group1-sha1,diffie-hellman-group14-sha1,diffie-hellman-group14-sha256,diffie-hellman-group16-sha512,diffie-hellman-group-exchange-sha1,diffie-hellman-group-exchange-sha256",
-      "enc_algs": "aes128-cbc,3des-cbc,blowfish-cbc,aes192-cbc,aes256-cbc,aes128-ctr,aes192-ctr,aes256-ctr",
-      "mac_algs": "hmac-md5,hmac-sha1,hmac-ripemd160",
-      "comp_algs": "none",
-      "first_seen": "2026-12-17T04:19:33.208218Z",
-      "last_seen": "2026-12-17T04:19:33.208218Z",
-      "unique_ip_count": 1
-    },
-    {
-      "hassh": "98f63c4d9c87edbd97ed4747fa031019",
-      "client_family": "Go SSH scanner",
-      "botnet_signature": "Generic scanner",
-      "version_strings": [
-        "SSH-2.0-Go"
-      ],
-      "session_count": 1,
-      "unique_ips": [
-        "206.42.56.78"
-      ],
-      "sessions": [
-        "IR-04472e400c3d"
-      ],
-      "kex_algs": "curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group14-sha256,diffie-hellman-group14-sha1,ext-info-c",
-      "enc_algs": "aes128-gcm@openssh.com,aes256-gcm@openssh.com,chacha20-poly1305@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr",
-      "mac_algs": "hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1,hmac-sha1-96",
-      "comp_algs": "none",
-      "first_seen": "2026-12-17T04:51:35.971498Z",
-      "last_seen": "2026-12-17T04:51:35.971498Z",
-      "unique_ip_count": 1
-    },
-    {
-      "hassh": "44ac1859818d6cacfb48ec9cb230b3f0",
-      "client_family": "libssh",
-      "botnet_signature": "Mirai/variant",
-      "version_strings": [
-        "SSH-2.0-libssh2_1.11.0"
-      ],
-      "session_count": 1,
-      "unique_ips": [
-        "94.182.136.137"
-      ],
-      "sessions": [
-        "IR-0465ef3c1348"
-      ],
-      "kex_algs": "curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group14-sha256,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1,diffie-hellman-group-exchange-sha1,ext-info-c,kex-strict-c-v00@openssh.com",
-      "enc_algs": "aes256-gcm@openssh.com,aes128-gcm@openssh.com,aes256-ctr,aes192-ctr,aes128-ctr,aes256-cbc,rijndael-cbc@lysator.liu.se,aes192-cbc,aes128-cbc,blowfish-cbc,arcfour128,arcfour,cast128-cbc,3des-cbc",
-      "mac_algs": "hmac-sha2-256,hmac-sha2-256-etm@openssh.com,hmac-sha2-512,hmac-sha2-512-etm@openssh.com,hmac-sha1,hmac-sha1-etm@openssh.com,hmac-sha1-96,hmac-md5,hmac-md5-96,hmac-ripemd160,hmac-ripemd160@openssh.com",
-      "comp_algs": "none",
-      "first_seen": "2026-12-17T07:19:15.202256Z",
-      "last_seen": "2026-12-17T07:19:15.202256Z",
-      "unique_ip_count": 1
-    },
-    {
-      "hassh": "8a32da6f71328dfd037f34b34af2a683",
-      "client_family": "OpenSSH",
-      "botnet_signature": "Generic scanner",
-      "version_strings": [
-        "SSH-2.0-OpenSSH_7.4"
-      ],
-      "session_count": 1,
-      "unique_ips": [
-        "152.231.77.202"
-      ],
-      "sessions": [
-        "IR-a0ef583a956f"
-      ],
-      "kex_algs": "curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group-exchange-sha1,diffie-hellman-group14-sha256,diffie-hellman-group14-sha1",
-      "enc_algs": "chacha20-poly1305@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr,aes128-gcm@openssh.com,aes256-gcm@openssh.com,aes128-cbc,aes192-cbc,aes256-cbc",
-      "mac_algs": "umac-64-etm@openssh.com,umac-128-etm@openssh.com,hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha1-etm@openssh.com,umac-64@openssh.com,umac-128@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1",
-      "comp_algs": "none,zlib@openssh.com",
-      "first_seen": "2026-12-17T08:08:49.554962Z",
-      "last_seen": "2026-12-17T08:08:49.554962Z",
-      "unique_ip_count": 1
-    },
-    {
-      "hassh": "3c0eaacec19ba322a90a5541dac09a06",
-      "client_family": "Perl Net::SSH",
-      "botnet_signature": "Mirai/variant",
-      "version_strings": [
-        "SSH-2.0-perlssh"
-      ],
-      "session_count": 1,
-      "unique_ips": [
-        "91.196.152.96"
-      ],
-      "sessions": [
-        "IR-c792235f4e04"
+        "IR-d57a86c1f8d0"
       ],
       "kex_algs": "diffie-hellman-group-exchange-sha256,diffie-hellman-group-exchange-sha1,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1",
-      "enc_algs": "aes128-ctr,aes192-ctr,aes256-ctr,arcfour256,arcfour128,aes128-cbc,3des-cbc,blowfish-cbc,cast128-cbc,aes192-cbc,aes256-cbc,arcfour,rijndael-cbc@lysator.liu.se",
-      "mac_algs": "hmac-md5,hmac-sha1,umac-64@openssh.com,hmac-ripemd160,hmac-ripemd160@openssh.com,hmac-sha1-96,hmac-md5-96",
-      "comp_algs": "none",
-      "first_seen": "2026-12-17T08:41:14.969449Z",
-      "last_seen": "2026-12-17T08:41:14.969449Z",
-      "unique_ip_count": 1
-    },
-    {
-      "hassh": "65749d652e7be1fa7dc573f650b79bac",
-      "client_family": "Unknown",
-      "botnet_signature": "Modern SSH client",
-      "version_strings": [
-        "SSH-2.0-ApcosysScanner_1.0"
-      ],
-      "session_count": 1,
-      "unique_ips": [
-        "170.231.237.214"
-      ],
-      "sessions": [
-        "IR-1dc240c37cc6"
-      ],
-      "kex_algs": "curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256",
-      "enc_algs": "aes128-ctr,aes256-ctr",
-      "mac_algs": "hmac-sha2-256,hmac-sha2-512",
-      "comp_algs": "none",
-      "first_seen": "2026-12-17T10:33:40.765803Z",
-      "last_seen": "2026-12-17T10:33:40.765803Z",
-      "unique_ip_count": 1
-    },
-    {
-      "hassh": "f45fb203c31069bb280067b71ed92ccb",
-      "client_family": "libssh",
-      "botnet_signature": "Mirai/variant",
-      "version_strings": [
-        "SSH-2.0-libssh2_1.11.1"
-      ],
-      "session_count": 1,
-      "unique_ips": [
-        "134.228.80.225"
-      ],
-      "sessions": [
-        "IR-1fc6a0777f1f"
-      ],
-      "kex_algs": "ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group14-sha256,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1,diffie-hellman-group-exchange-sha1,ext-info-c,kex-strict-c-v00@openssh.com",
-      "enc_algs": "chacha20-poly1305@openssh.com,aes256-ctr,aes192-ctr,aes128-ctr,aes256-cbc,rijndael-cbc@lysator.liu.se,aes192-cbc,aes128-cbc,blowfish-cbc,arcfour128,arcfour,cast128-cbc,3des-cbc",
-      "mac_algs": "hmac-sha2-256,hmac-sha2-256-etm@openssh.com,hmac-sha2-512,hmac-sha2-512-etm@openssh.com,hmac-sha1,hmac-sha1-etm@openssh.com,hmac-sha1-96,hmac-md5,hmac-md5-96,hmac-ripemd160,hmac-ripemd160@openssh.com",
-      "comp_algs": "none",
-      "first_seen": "2026-12-17T16:52:48.836644Z",
-      "last_seen": "2026-12-17T16:52:48.836644Z",
+      "enc_algs": "aes128-ctr,aes192-ctr,aes256-ctr,arcfour256,arcfour128,aes128-gcm@openssh.com,aes256-gcm@openssh.com,chacha20-poly1305@openssh.com,aes128-cbc,3des-cbc,blowfish-cbc,cast128-cbc,aes192-cbc,aes256-cbc,arcfour,rijndael-cbc@lysator.liu.se",
+      "mac_algs": "hmac-md5-etm@openssh.com,hmac-sha1-etm@openssh.com,umac-64-etm@openssh.com,umac-128-etm@openssh.com,hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-ripemd160-etm@openssh.com,hmac-sha1-96-etm@openssh.com,hmac-md5-96-etm@openssh.com,hmac-md5,hmac-sha1,umac-64@openssh.com,umac-128@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-ripemd160,hmac-ripemd160@openssh.com,hmac-sha1-96,hmac-md5-96",
+      "comp_algs": "none,zlib@openssh.com,zlib",
+      "first_seen": "2026-12-18T02:43:43.839495Z",
+      "last_seen": "2026-12-18T02:43:43.839495Z",
       "unique_ip_count": 1
     }
   ]
