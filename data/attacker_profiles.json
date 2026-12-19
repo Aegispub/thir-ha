@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:33:23.487158+00:00",
+  "generated_at": "2026-12-19T17:13:32.178750+00:00",
   "thresholds": {
     "credential_replay_min_unique_ips": 50,
     "fingerprint_concentration_min_sessions": 10000,
@@ -14,9 +14,9 @@
         "username": "345gs5662d34",
         "password": "345gs5662d34",
         "unique_source_ips": 2234,
-        "total_success_events": 4395,
+        "total_success_events": 4398,
         "first_seen": "2026-08-30T03:20:37.711864+00:00",
-        "last_seen": "2026-12-04T13:27:59.378253+00:00",
+        "last_seen": "2026-12-19T17:13:31.641101+00:00",
         "note": "2234 distinct source IPs successfully authenticated with this credential pair -- consistent with credential stuffing or botnet replay of a known-valid credential, not organic independent discovery."
       },
       {
@@ -43,11 +43,11 @@
         "corpus_key": "26ac484ab33dea0a0737411fff787c6a3a0c5427838f0196e8377b13c8ccf892",
         "username": "admin",
         "password": "admin",
-        "unique_source_ips": 494,
-        "total_success_events": 1062,
+        "unique_source_ips": 495,
+        "total_success_events": 1067,
         "first_seen": "2026-08-30T14:51:51.555984+00:00",
-        "last_seen": "2026-12-19T05:33:23.139408+00:00",
-        "note": "494 distinct source IPs successfully authenticated with this credential pair -- consistent with credential stuffing or botnet replay of a known-valid credential, not organic independent discovery."
+        "last_seen": "2026-12-19T17:13:31.641101+00:00",
+        "note": "495 distinct source IPs successfully authenticated with this credential pair -- consistent with credential stuffing or botnet replay of a known-valid credential, not organic independent discovery."
       },
       {
         "corpus_key": "fb8f1728889e8f882df9b45b723b1eb8c4a7cb5c9104579d1d6c9d08237c8710",
@@ -70,6 +70,16 @@
         "note": "298 distinct source IPs successfully authenticated with this credential pair -- consistent with credential stuffing or botnet replay of a known-valid credential, not organic independent discovery."
       },
       {
+        "corpus_key": "7cfa29cbd8d2b346052943296e452b785653fc19bfe90a666215b20c46a09d3e",
+        "username": "GET / HTTP/1.1",
+        "password": "Host: 129.80.119.236:23",
+        "unique_source_ips": 175,
+        "total_success_events": 186,
+        "first_seen": "2026-08-31T20:03:28.504417+00:00",
+        "last_seen": "2026-12-19T17:13:31.641101+00:00",
+        "note": "175 distinct source IPs successfully authenticated with this credential pair -- consistent with credential stuffing or botnet replay of a known-valid credential, not organic independent discovery."
+      },
+      {
         "corpus_key": "b6eadb3fd04c6dc6ee9b5b73b1a112718cd3bee376a2647c1d56c98f97bca78d",
         "username": "root",
         "password": "admin",
@@ -78,16 +88,6 @@
         "first_seen": "2026-09-02T00:11:59.133446+00:00",
         "last_seen": "2026-12-19T05:33:23.139408+00:00",
         "note": "175 distinct source IPs successfully authenticated with this credential pair -- consistent with credential stuffing or botnet replay of a known-valid credential, not organic independent discovery."
-      },
-      {
-        "corpus_key": "7cfa29cbd8d2b346052943296e452b785653fc19bfe90a666215b20c46a09d3e",
-        "username": "GET / HTTP/1.1",
-        "password": "Host: 129.80.119.236:23",
-        "unique_source_ips": 171,
-        "total_success_events": 182,
-        "first_seen": "2026-08-31T20:03:28.504417+00:00",
-        "last_seen": "2026-12-18T05:43:20.088616+00:00",
-        "note": "171 distinct source IPs successfully authenticated with this credential pair -- consistent with credential stuffing or botnet replay of a known-valid credential, not organic independent discovery."
       },
       {
         "corpus_key": "e393c1d0458f85729b92dcbd86204f7ef2cf8a9ed21a6bf1c6dbf3c020822cfc",
