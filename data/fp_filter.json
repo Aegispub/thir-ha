@@ -1,468 +1,96 @@
 {
-  "generated_at": "2026-12-18T17:02:33Z",
+  "generated_at": "2026-12-19T02:58:29Z",
   "threshold_used": 25,
-  "total_cases_in": 240,
-  "confirmed_threats": 186,
-  "flagged_as_fp": 54,
-  "fp_rate": 0.225,
+  "total_cases_in": 48,
+  "confirmed_threats": 39,
+  "flagged_as_fp": 9,
+  "fp_rate": 0.1875,
   "fp_cases": [
     {
-      "case_id": "IR-0126fbc945fc",
-      "src_ip": "147.185.132.220",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-c81496e1de39",
-      "src_ip": "31.128.189.249",
+      "case_id": "IR-bf886219af1a",
+      "src_ip": "177.245.176.153",
       "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
     },
     {
-      "case_id": "IR-ef79c5acb14e",
-      "src_ip": "147.185.132.140",
+      "case_id": "IR-520440b06253",
+      "src_ip": "31.14.254.55",
       "reason": "AbuseIPDB score 0 below threshold 25"
     },
     {
-      "case_id": "IR-715153292372",
-      "src_ip": "121.167.171.219",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-07cb08da41f2",
-      "src_ip": "5.226.140.27",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-9b58dd6f6f42",
-      "src_ip": "190.172.98.255",
+      "case_id": "IR-81cd81a46b08",
+      "src_ip": "105.96.149.181",
       "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
     },
     {
-      "case_id": "IR-6b3ecf5e8de3",
-      "src_ip": "198.235.24.133",
+      "case_id": "IR-b06d96f5f074",
+      "src_ip": "31.14.254.120",
       "reason": "AbuseIPDB score 0 below threshold 25"
     },
     {
-      "case_id": "IR-4bfcaa2025e4",
-      "src_ip": "121.46.71.41",
-      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
-    },
-    {
-      "case_id": "IR-393c6e34e60e",
-      "src_ip": "31.14.254.103",
+      "case_id": "IR-ccc4840b12bd",
+      "src_ip": "69.5.169.107",
       "reason": "AbuseIPDB score 0 below threshold 25"
     },
     {
-      "case_id": "IR-cf94d1481110",
-      "src_ip": "197.158.42.134",
-      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
-    },
-    {
-      "case_id": "IR-583380b8d9f2",
-      "src_ip": "205.210.31.143",
+      "case_id": "IR-c3a26882d54b",
+      "src_ip": "194.50.235.149",
       "reason": "AbuseIPDB score 0 below threshold 25"
     },
     {
-      "case_id": "IR-8a837e4fd9ac",
-      "src_ip": "171.236.69.151",
-      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
-    },
-    {
-      "case_id": "IR-58400cdb26f8",
-      "src_ip": "222.127.75.225",
-      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
-    },
-    {
-      "case_id": "IR-76db1fc82a56",
-      "src_ip": "198.235.24.107",
+      "case_id": "IR-69f6b2c6a6a2",
+      "src_ip": "147.185.133.102",
       "reason": "AbuseIPDB score 0 below threshold 25"
     },
     {
-      "case_id": "IR-998717c2dfd2",
-      "src_ip": "198.235.24.149",
+      "case_id": "IR-165bf837bcb1",
+      "src_ip": "147.185.132.233",
       "reason": "AbuseIPDB score 0 below threshold 25"
     },
     {
-      "case_id": "IR-9ebc4811ca4c",
-      "src_ip": "115.22.245.47",
-      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
-    },
-    {
-      "case_id": "IR-0dc462528718",
-      "src_ip": "195.19.85.2",
-      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
-    },
-    {
-      "case_id": "IR-67fe721fd05c",
-      "src_ip": "121.167.171.219",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-bfb3ae63fb5d",
-      "src_ip": "217.146.80.108",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-9ed1497575f8",
-      "src_ip": "217.146.80.123",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-636740fc1204",
-      "src_ip": "101.51.229.179",
-      "reason": "AbuseIPDB score 23 below threshold 25"
-    },
-    {
-      "case_id": "IR-933f77e0bb35",
-      "src_ip": "91.196.152.123",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-3df5130aec55",
-      "src_ip": "91.196.152.35",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-ab8a076c0859",
-      "src_ip": "91.196.152.125",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-00f6063b5ba0",
-      "src_ip": "91.196.152.120",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-b868e5630bfb",
-      "src_ip": "91.196.152.224",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-abd19bf0c1ab",
-      "src_ip": "91.196.152.172",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-97f283744524",
-      "src_ip": "66.9.171.218",
-      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
-    },
-    {
-      "case_id": "IR-62e7c2a86dd9",
-      "src_ip": "205.210.31.111",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-b553ce2c881c",
-      "src_ip": "106.115.164.216",
-      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
-    },
-    {
-      "case_id": "IR-bed45139d7e2",
-      "src_ip": "2.57.17.250",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-27fc948028b6",
-      "src_ip": "217.146.80.125",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-798c14680dac",
-      "src_ip": "148.224.59.108",
-      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
-    },
-    {
-      "case_id": "IR-0a357c7813e1",
-      "src_ip": "2.57.17.244",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-6f150e5f754d",
-      "src_ip": "115.22.245.47",
-      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
-    },
-    {
-      "case_id": "IR-9977df4f380e",
-      "src_ip": "195.184.76.124",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-feed21bc737f",
-      "src_ip": "195.184.76.96",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-d8bbd844eb38",
-      "src_ip": "195.184.76.127",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-216ca791adcc",
-      "src_ip": "172.200.175.1",
-      "reason": "AbuseIPDB score 23 below threshold 25"
-    },
-    {
-      "case_id": "IR-24d129a063cb",
-      "src_ip": "147.45.77.223",
+      "case_id": "IR-d343029f7570",
+      "src_ip": "14.192.215.65",
       "reason": "AbuseIPDB score 24 below threshold 25"
-    },
-    {
-      "case_id": "IR-763ffcda44b3",
-      "src_ip": "89.22.232.193",
-      "reason": "AbuseIPDB score 19 below threshold 25"
-    },
-    {
-      "case_id": "IR-49e86fd87303",
-      "src_ip": "91.186.216.80",
-      "reason": "AbuseIPDB score 24 below threshold 25"
-    },
-    {
-      "case_id": "IR-a71b470c5553",
-      "src_ip": "89.22.232.193",
-      "reason": "AbuseIPDB score 19 below threshold 25"
-    },
-    {
-      "case_id": "IR-827e7c0a18b6",
-      "src_ip": "45.70.208.194",
-      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
-    },
-    {
-      "case_id": "IR-f4e3bdc533d9",
-      "src_ip": "2.26.255.47",
-      "reason": "AbuseIPDB score 19 below threshold 25"
-    },
-    {
-      "case_id": "IR-a51e72d095f3",
-      "src_ip": "89.22.232.193",
-      "reason": "AbuseIPDB score 19 below threshold 25"
-    },
-    {
-      "case_id": "IR-15de7e55fc87",
-      "src_ip": "197.158.21.175",
-      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
-    },
-    {
-      "case_id": "IR-777a3acd8683",
-      "src_ip": "109.120.133.142",
-      "reason": "AbuseIPDB score 22 below threshold 25"
-    },
-    {
-      "case_id": "IR-92ff65181821",
-      "src_ip": "91.186.216.80",
-      "reason": "AbuseIPDB score 24 below threshold 25"
-    },
-    {
-      "case_id": "IR-7a6ad62aaa36",
-      "src_ip": "103.215.60.138",
-      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
-    },
-    {
-      "case_id": "IR-1ee9168d72e1",
-      "src_ip": "189.89.80.96",
-      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
-    },
-    {
-      "case_id": "IR-256ee6ee222b",
-      "src_ip": "205.210.31.87",
-      "reason": "AbuseIPDB score 0 below threshold 25"
-    },
-    {
-      "case_id": "IR-deb77b05d243",
-      "src_ip": "2.26.255.47",
-      "reason": "AbuseIPDB score 19 below threshold 25"
-    },
-    {
-      "case_id": "IR-b3751bfa15d2",
-      "src_ip": "46.32.86.243",
-      "reason": "Mass-scanner pattern: no commands, no downloads, \u22642 login attempts"
     }
   ],
   "clean_cases": [
-    "IR-29ad9ea7693d",
-    "IR-29b9c045f25b",
-    "IR-cfbb0ed088ce",
-    "IR-bd6a02f00a6d",
-    "IR-818edddaa4c7",
-    "IR-ac7f17f929ed",
-    "IR-a1c97be9362a",
-    "IR-83d05ce2be0f",
-    "IR-5c74037480e9",
-    "IR-607fa5b25f8e",
-    "IR-5e5c83ee26bd",
-    "IR-e3fbbbc23e1b",
-    "IR-5132c580a445",
-    "IR-cf65f885ba33",
-    "IR-c39b58e6f2ac",
-    "IR-8e4d144bf5cf",
-    "IR-078a26f4e100",
-    "IR-acb76a7614b2",
-    "IR-1f08c53775e4",
-    "IR-23d977db3dda",
-    "IR-50cd45263660",
-    "IR-0b27199bca14",
-    "IR-9387e65df0c3",
-    "IR-e92e0fb4039e",
-    "IR-0a241eff972b",
-    "IR-ea1250be3416",
-    "IR-b288c31569d6",
-    "IR-3e89da0fd3b7",
-    "IR-b0ff2b9edd83",
-    "IR-b4fa2bc11711",
-    "IR-7b0bad14399a",
-    "IR-6f5b028fc348",
-    "IR-ae463dd3bc2b",
-    "IR-bd415788686f",
-    "IR-e9e1d49e41b2",
-    "IR-8fdce936a893",
-    "IR-02e320ac3e97",
-    "IR-b02a4894599b",
-    "IR-16d8f547cf67",
-    "IR-5b370598112f",
-    "IR-64e1ae3c9f1c",
-    "IR-a96c706870bd",
-    "IR-bfddb98de297",
-    "IR-299e79cb4b5e",
-    "IR-552e49c51555",
-    "IR-acdcc5d5387d",
-    "IR-4f77476458f7",
-    "IR-2e9a739043a7",
-    "IR-677f0783b394",
-    "IR-c9624132f70a",
-    "IR-855cf22aaea1",
-    "IR-d25a47db0146",
-    "IR-94f0128cde80",
-    "IR-2ea90ec4b568",
-    "IR-847bfea1c393",
-    "IR-078ea59ef1a6",
-    "IR-203fd6828fcd",
-    "IR-f10efee3653f",
-    "IR-462392b67695",
-    "IR-36b7e726645a",
-    "IR-254790ef5b6c",
-    "IR-bec2ac8914e9",
-    "IR-a33d0e0b9b10",
-    "IR-f9a30a1aba84",
-    "IR-111aa61c6065",
-    "IR-fe8b027af772",
-    "IR-7b5d2525156a",
-    "IR-bbf8a47f37fd",
-    "IR-53650802f69c",
-    "IR-c00eda3cfae6",
-    "IR-3a6c4d3dc79f",
-    "IR-251daf3f80c4",
-    "IR-530e3af414ed",
-    "IR-36a7399bd2b9",
-    "IR-94a1ed1232d4",
-    "IR-f473354dfc13",
-    "IR-e7d58ef99f40",
-    "IR-d78138eb10e0",
-    "IR-0dde81576248",
-    "IR-f77ae020f58f",
-    "IR-529fac2db3db",
-    "IR-0bf2d1701dba",
-    "IR-38ffe6d6438a",
-    "IR-abeb9b330614",
-    "IR-03fba892da6e",
-    "IR-cdf0854d9028",
-    "IR-22839472d955",
-    "IR-4a9a9e7c4041",
-    "IR-73fe7d7d2dfd",
-    "IR-a033176af90a",
-    "IR-3f86a6d51682",
-    "IR-9119208ba44d",
-    "IR-aa27946c9163",
-    "IR-9d0ed1eec567",
-    "IR-76ffe0a7064f",
-    "IR-42d8f349ded8",
-    "IR-4602b1050a37",
-    "IR-cb4bd73b53ec",
-    "IR-7116b3c7574e",
-    "IR-3875b4b12c0c",
-    "IR-74b090e30c59",
-    "IR-a8430816c744",
-    "IR-e0e33bb6194b",
-    "IR-05c9f23d2ec4",
-    "IR-ff02ade8f7a5",
-    "IR-e17bddabee37",
-    "IR-696a54da9a51",
-    "IR-0c02de6e6a85",
-    "IR-af67b4918462",
-    "IR-dd447a086657",
-    "IR-231cbeea9256",
-    "IR-6c9c9dd05576",
-    "IR-93ecba4a22d9",
-    "IR-620ceaca8b0f",
-    "IR-06df9f44537e",
-    "IR-ad3e181f41f1",
-    "IR-11598913a1e9",
-    "IR-f5286d2aaa6d",
-    "IR-d77dd6059a5d",
-    "IR-cc0015f38a38",
-    "IR-fdb885c0dc8d",
-    "IR-99ad0768bc8d",
-    "IR-0e40cc150b76",
-    "IR-f0f4e9251ace",
-    "IR-19a275bbf7d6",
-    "IR-f62800bd0726",
-    "IR-222300e31068",
-    "IR-57ffb2129bb8",
-    "IR-ad6ffa8fcac3",
-    "IR-cca85e119241",
-    "IR-9a29ccde41f8",
-    "IR-00e66598bb2a",
-    "IR-aaf6094e9574",
-    "IR-a5c189db801b",
-    "IR-e1f63a6de10e",
-    "IR-30908b02c4e5",
-    "IR-f922b42f204b",
-    "IR-0b37e772a517",
-    "IR-aa7102d82fcc",
-    "IR-ffa45da329d4",
-    "IR-4010403afa2b",
-    "IR-ce3c418f69cd",
-    "IR-26350a820edc",
-    "IR-ea8281c5fdb3",
-    "IR-4e9725c5a4c7",
-    "IR-f51b5be46199",
-    "IR-8604c66269af",
-    "IR-78b6233dc748",
-    "IR-0d9e84ea4f3a",
-    "IR-2e4d9708b04f",
-    "IR-8f9a118f2c66",
-    "IR-4bfe8efb9b1e",
-    "IR-187e4ce4d8cc",
-    "IR-5fb8ffa2ab43",
-    "IR-53e430bc9c97",
-    "IR-c68cd25295ae",
-    "IR-3f50b52dad82",
-    "IR-a223b3fd02b6",
-    "IR-20a760d81a86",
-    "IR-96cd2cebdfe5",
-    "IR-e5895face42a",
-    "IR-95cd351e4e9c",
-    "IR-00e54e4c3c38",
-    "IR-1dc6819b13ec",
-    "IR-9874a1de4c13",
-    "IR-8e2f4a7ccdba",
-    "IR-ab7e7d6fbdd1",
-    "IR-9548ce1f62f5",
-    "IR-f82ba35bd01a",
-    "IR-95143d4d5aea",
-    "IR-71feffdb77c2",
-    "IR-295b6ea548d6",
-    "IR-b5c471ec2865",
-    "IR-89bf0f368927",
-    "IR-ccf66fb4a149",
-    "IR-3399ae12c43d",
-    "IR-7d70c9cd7cd5",
-    "IR-215f6e45f339",
-    "IR-4c0b86218c75",
-    "IR-8c88b15cfbe3",
-    "IR-50210a60845c",
-    "IR-b0a5e09f0961",
-    "IR-95962363e7ce",
-    "IR-d1c5075794a9",
-    "IR-6eff0d0f5b98",
-    "IR-eb936253208f"
+    "IR-e7b789bea600",
+    "IR-6e931f62fb1c",
+    "IR-6537d66e1e31",
+    "IR-2544fd1863b2",
+    "IR-ab8204179150",
+    "IR-308d41c0b66f",
+    "IR-1d03cc63914a",
+    "IR-bbd67d07289f",
+    "IR-ed76c5f54d9f",
+    "IR-a6ff660db525",
+    "IR-2d0904f73ba9",
+    "IR-4efddaaecf06",
+    "IR-868e0b9c6a78",
+    "IR-c78f4be8b2aa",
+    "IR-2e782a8b8489",
+    "IR-a8ed06929e69",
+    "IR-de7daabf7ade",
+    "IR-aef24ff9e57f",
+    "IR-f9b848bb9b6c",
+    "IR-24359f12c141",
+    "IR-7040535e24bc",
+    "IR-8b810c984548",
+    "IR-993f596b731c",
+    "IR-4a808f9b7e14",
+    "IR-fa29a50ff177",
+    "IR-8ad252c8b67e",
+    "IR-d48037d340a6",
+    "IR-85629b1243e1",
+    "IR-d53d13788f1d",
+    "IR-0e3fdc2993de",
+    "IR-0fdf67c96d48",
+    "IR-fbd3586d8c6e",
+    "IR-215e26680aae",
+    "IR-fb28411501b2",
+    "IR-ce413924e0e2",
+    "IR-babb0d0a3764",
+    "IR-6d28184a3e09",
+    "IR-e514fedd3bdc",
+    "IR-a269f6af6e3b"
   ]
 }
