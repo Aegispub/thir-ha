@@ -1,163 +1,42 @@
 {
-  "generated_at": "2026-12-20T16:29:18Z",
+  "generated_at": "2026-12-21T02:59:08Z",
   "source_file": "data/threat_ips.json",
-  "total_ips_analyzed": 144,
-  "unique_asns": 82,
+  "total_ips_analyzed": 38,
+  "unique_asns": 22,
   "top_attack_asns": [
     {
       "asn": "AS0",
       "asn_name": "",
-      "ip_count": 26,
+      "ip_count": 10,
       "risk_tier": "HIGH",
       "anon_count": 0
     },
     {
       "asn": "AS25369",
       "asn_name": "Hydra Communications Ltd",
-      "ip_count": 8,
+      "ip_count": 3,
+      "risk_tier": "LOW",
+      "anon_count": 0
+    },
+    {
+      "asn": "AS8075",
+      "asn_name": "Microsoft Corporation",
+      "ip_count": 3,
+      "risk_tier": "HIGH",
+      "anon_count": 0
+    },
+    {
+      "asn": "AS30058",
+      "asn_name": "FDCservers.net",
+      "ip_count": 2,
       "risk_tier": "HIGH",
       "anon_count": 0
     },
     {
       "asn": "AS396982",
       "asn_name": "Google LLC",
-      "ip_count": 6,
+      "ip_count": 2,
       "risk_tier": "LOW",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS15169",
-      "asn_name": "Google LLC",
-      "ip_count": 6,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS14061",
-      "asn_name": "DigitalOcean, LLC",
-      "ip_count": 6,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS398324",
-      "asn_name": "Censys, Inc.",
-      "ip_count": 3,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS269897",
-      "asn_name": "C Y M INTERNET S.R.L.",
-      "ip_count": 3,
-      "risk_tier": "MEDIUM",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS8075",
-      "asn_name": "Microsoft Corporation",
-      "ip_count": 3,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS198364",
-      "asn_name": "BANATSYNC SRL",
-      "ip_count": 2,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS31898",
-      "asn_name": "Oracle Corporation",
-      "ip_count": 2,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    }
-  ],
-  "high_risk_asns": [
-    {
-      "asn": "AS0",
-      "asn_name": "",
-      "ip_count": 26,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS25369",
-      "asn_name": "Hydra Communications Ltd",
-      "ip_count": 8,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS15169",
-      "asn_name": "Google LLC",
-      "ip_count": 6,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS14061",
-      "asn_name": "DigitalOcean, LLC",
-      "ip_count": 6,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS398324",
-      "asn_name": "Censys, Inc.",
-      "ip_count": 3,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS8075",
-      "asn_name": "Microsoft Corporation",
-      "ip_count": 3,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS198364",
-      "asn_name": "BANATSYNC SRL",
-      "ip_count": 2,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS31898",
-      "asn_name": "Oracle Corporation",
-      "ip_count": 2,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS6939",
-      "asn_name": "Hurricane Electric LLC",
-      "ip_count": 2,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS24560",
-      "asn_name": "Bharti Airtel Ltd., Telemedia Services",
-      "ip_count": 2,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS211298",
-      "asn_name": "Driftnet Ltd",
-      "ip_count": 2,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS209334",
-      "asn_name": "Modat B.V.",
-      "ip_count": 2,
-      "risk_tier": "HIGH",
       "anon_count": 0
     },
     {
@@ -168,22 +47,15 @@
       "anon_count": 0
     },
     {
-      "asn": "AS135377",
-      "asn_name": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-      "ip_count": 2,
+      "asn": "AS215633",
+      "asn_name": "AbrBaranIDC.NET",
+      "ip_count": 1,
       "risk_tier": "HIGH",
       "anon_count": 0
     },
     {
-      "asn": "AS48090",
-      "asn_name": "TECHOFF SRV LIMITED",
-      "ip_count": 2,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS12876",
-      "asn_name": "Scaleway SAS",
+      "asn": "AS14061",
+      "asn_name": "DigitalOcean, LLC",
       "ip_count": 1,
       "risk_tier": "HIGH",
       "anon_count": 0
@@ -196,323 +68,129 @@
       "anon_count": 0
     },
     {
-      "asn": "AS328471",
-      "asn_name": "HERO TELECOMS (PTY) LTD",
+      "asn": "AS9335",
+      "asn_name": "National Telecom Public Company Limited",
+      "ip_count": 1,
+      "risk_tier": "HIGH",
+      "anon_count": 0
+    }
+  ],
+  "high_risk_asns": [
+    {
+      "asn": "AS0",
+      "asn_name": "",
+      "ip_count": 10,
+      "risk_tier": "HIGH",
+      "anon_count": 0
+    },
+    {
+      "asn": "AS8075",
+      "asn_name": "Microsoft Corporation",
+      "ip_count": 3,
+      "risk_tier": "HIGH",
+      "anon_count": 0
+    },
+    {
+      "asn": "AS30058",
+      "asn_name": "FDCservers.net",
+      "ip_count": 2,
+      "risk_tier": "HIGH",
+      "anon_count": 0
+    },
+    {
+      "asn": "AS63949",
+      "asn_name": "Akamai Connected Cloud",
+      "ip_count": 2,
+      "risk_tier": "HIGH",
+      "anon_count": 0
+    },
+    {
+      "asn": "AS215633",
+      "asn_name": "AbrBaranIDC.NET",
       "ip_count": 1,
       "risk_tier": "HIGH",
       "anon_count": 0
     },
     {
-      "asn": "AS22168",
-      "asn_name": "The Shadowserver Foundation, Inc.",
+      "asn": "AS14061",
+      "asn_name": "DigitalOcean, LLC",
       "ip_count": 1,
       "risk_tier": "HIGH",
       "anon_count": 0
     },
     {
-      "asn": "AS12322",
-      "asn_name": "Free SAS",
+      "asn": "AS150436",
+      "asn_name": "Byteplus Pte. Ltd.",
       "ip_count": 1,
       "risk_tier": "HIGH",
       "anon_count": 0
     },
     {
-      "asn": "AS218063",
-      "asn_name": "Raihan Fauzan Hakim",
+      "asn": "AS9335",
+      "asn_name": "National Telecom Public Company Limited",
       "ip_count": 1,
       "risk_tier": "HIGH",
       "anon_count": 0
     },
     {
-      "asn": "AS2860",
-      "asn_name": "NOS COMUNICACOES, S.A.",
+      "asn": "AS137718",
+      "asn_name": "Beijing Volcano Engine Technology Co., Ltd.",
       "ip_count": 1,
       "risk_tier": "HIGH",
       "anon_count": 0
     },
     {
-      "asn": "AS138152",
-      "asn_name": "YISU CLOUD LTD",
+      "asn": "AS211680",
+      "asn_name": "NSEC - Sistemas Informaticos, S.A.",
       "ip_count": 1,
       "risk_tier": "HIGH",
       "anon_count": 0
     },
     {
-      "asn": "AS58495",
-      "asn_name": "PT Parsaoran Global Datatrans",
+      "asn": "AS39927",
+      "asn_name": "E-Light-Telecom Ltd.",
       "ip_count": 1,
       "risk_tier": "HIGH",
       "anon_count": 0
     },
     {
-      "asn": "AS213388",
-      "asn_name": "IIC RAIL LIMITED",
+      "asn": "AS4750",
+      "asn_name": "CS LOXINFO PUBLIC COMPANY LIMITED",
       "ip_count": 1,
       "risk_tier": "HIGH",
       "anon_count": 0
     },
     {
-      "asn": "AS272025",
-      "asn_name": "NETV SPA",
+      "asn": "AS37963",
+      "asn_name": "Hangzhou Alibaba Advertising Co.,Ltd.",
       "ip_count": 1,
       "risk_tier": "HIGH",
       "anon_count": 0
     },
     {
-      "asn": "AS47890",
-      "asn_name": "UNMANAGED LTD",
+      "asn": "AS6849",
+      "asn_name": "JSC \"Ukrtelecom\"",
       "ip_count": 1,
       "risk_tier": "HIGH",
       "anon_count": 0
     },
     {
-      "asn": "AS53667",
-      "asn_name": "FranTech Solutions",
+      "asn": "AS31898",
+      "asn_name": "Oracle Corporation",
       "ip_count": 1,
       "risk_tier": "HIGH",
       "anon_count": 0
     },
     {
-      "asn": "AS3215",
-      "asn_name": "Orange S.A.",
+      "asn": "AS29238",
+      "asn_name": "Nisatel LTD",
       "ip_count": 1,
       "risk_tier": "HIGH",
       "anon_count": 0
     },
     {
-      "asn": "AS202425",
-      "asn_name": "IP Volume inc",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS16591",
-      "asn_name": "Google Fiber Inc.",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS37061",
-      "asn_name": "Safaricom Limited",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS215590",
-      "asn_name": "DpkgSoft International Limited",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS208573",
-      "asn_name": "Bondarev Andrei Gennadievich",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS197834",
-      "asn_name": "Ucom CJSC",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS34700",
-      "asn_name": "MAXNET TELECOM, LTD",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS328847",
-      "asn_name": "THE KONZA TECHNOPOLIS DEVELOPMENT AUTHORITY",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS209630",
-      "asn_name": "LLC VASH KREDIT BANK",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS5089",
-      "asn_name": "Virgin Media Limited",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS134739",
-      "asn_name": "AGB Communication Co., Ltd",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS58224",
-      "asn_name": "Iran Telecommunication Company PJS",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS215925",
-      "asn_name": "VPSVAULT.HOST LTD",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS17451",
-      "asn_name": "BIZNET NETWORKS",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS266360",
-      "asn_name": "UTOPIANET INFORMATICA E TELECOMUNICACOES LTDA",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS7713",
-      "asn_name": "PT Telekomunikasi Indonesia",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS9829",
-      "asn_name": "National Internet Backbone",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS208137",
-      "asn_name": "Feo Prest SRL",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS34665",
-      "asn_name": "Petersburg Internet Network ltd.",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS3269",
-      "asn_name": "Telecom Italia S.p.A.",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS17877",
-      "asn_name": "KX NexG Co., LTD",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS4134",
-      "asn_name": "CHINANET BACKBONE",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS9341",
-      "asn_name": "PT INDONESIA COMNETS PLUS",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS200729",
-      "asn_name": "AzInTelecom LLC",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS9808",
-      "asn_name": "China Mobile Communications Group Co., Ltd.",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS4811",
-      "asn_name": "China Telecom (Group)",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS140641",
-      "asn_name": "YOTTA NETWORK SERVICES PRIVATE LIMITED",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS212913",
-      "asn_name": "TIME-HOST LTD",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS29571",
-      "asn_name": "Orange Côte d'Ivoire",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS131429",
-      "asn_name": "MOBIFONE Corporation",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS4766",
-      "asn_name": "Korea Telecom",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS29518",
-      "asn_name": "Bredband2 AB",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS12989",
-      "asn_name": "Black HOST Ltd",
-      "ip_count": 1,
-      "risk_tier": "HIGH",
-      "anon_count": 0
-    },
-    {
-      "asn": "AS200651",
-      "asn_name": "FlokiNET ehf",
+      "asn": "AS14618",
+      "asn_name": "Amazon.com, Inc.",
       "ip_count": 1,
       "risk_tier": "HIGH",
       "anon_count": 0
@@ -523,72 +201,27 @@
     {
       "country": "US",
       "code": "",
-      "count": 29
-    },
-    {
-      "country": "NL",
-      "code": "",
-      "count": 16
+      "count": 12
     },
     {
       "country": "GB",
       "code": "",
-      "count": 11
-    },
-    {
-      "country": "BE",
-      "code": "",
-      "count": 7
-    },
-    {
-      "country": "IN",
-      "code": "",
-      "count": 7
-    },
-    {
-      "country": "RU",
-      "code": "",
-      "count": 6
-    },
-    {
-      "country": "ID",
-      "code": "",
       "count": 5
     },
     {
-      "country": "RO",
+      "country": "IR",
       "code": "",
-      "count": 5
+      "count": 2
     },
     {
       "country": "CN",
       "code": "",
-      "count": 5
-    },
-    {
-      "country": "CA",
-      "code": "",
-      "count": 5
-    },
-    {
-      "country": "BR",
-      "code": "",
-      "count": 5
+      "count": 2
     },
     {
       "country": "UA",
       "code": "",
-      "count": 5
-    },
-    {
-      "country": "AR",
-      "code": "",
-      "count": 4
-    },
-    {
-      "country": "FR",
-      "code": "",
-      "count": 3
+      "count": 2
     },
     {
       "country": "FI",
@@ -596,62 +229,22 @@
       "count": 2
     },
     {
-      "country": "DE",
-      "code": "",
-      "count": 2
-    },
-    {
-      "country": "TW",
-      "code": "",
-      "count": 2
-    },
-    {
-      "country": "KR",
-      "code": "",
-      "count": 2
-    },
-    {
-      "country": "KE",
-      "code": "",
-      "count": 2
-    },
-    {
-      "country": "MM",
-      "code": "",
-      "count": 1
-    },
-    {
       "country": "TH",
       "code": "",
-      "count": 1
-    },
-    {
-      "country": "ZA",
-      "code": "",
-      "count": 1
-    },
-    {
-      "country": "AM",
-      "code": "",
-      "count": 1
-    },
-    {
-      "country": "HK",
-      "code": "",
-      "count": 1
-    },
-    {
-      "country": "IL",
-      "code": "",
-      "count": 1
-    },
-    {
-      "country": "CL",
-      "code": "",
-      "count": 1
+      "count": 2
     },
     {
       "country": "VN",
+      "code": "",
+      "count": 1
+    },
+    {
+      "country": "RU",
+      "code": "",
+      "count": 1
+    },
+    {
+      "country": "KR",
       "code": "",
       "count": 1
     },
@@ -661,62 +254,37 @@
       "count": 1
     },
     {
-      "country": "PT",
+      "country": "IN",
       "code": "",
       "count": 1
     },
     {
-      "country": "AO",
+      "country": "CA",
       "code": "",
       "count": 1
     },
     {
-      "country": "LT",
+      "country": "RO",
       "code": "",
       "count": 1
     },
     {
-      "country": "IT",
+      "country": "BR",
       "code": "",
       "count": 1
     },
     {
-      "country": "UY",
+      "country": "AL",
       "code": "",
       "count": 1
     },
     {
-      "country": "AE",
+      "country": "AR",
       "code": "",
       "count": 1
     },
     {
-      "country": "CI",
-      "code": "",
-      "count": 1
-    },
-    {
-      "country": "SE",
-      "code": "",
-      "count": 1
-    },
-    {
-      "country": "",
-      "code": "",
-      "count": 1
-    },
-    {
-      "country": "TG",
-      "code": "",
-      "count": 1
-    },
-    {
-      "country": "IR",
-      "code": "",
-      "count": 1
-    },
-    {
-      "country": "AZ",
+      "country": "NL",
       "code": "",
       "count": 1
     }
@@ -725,48 +293,31 @@
     {
       "asn": "AS0",
       "asn_name": "",
-      "ip_count": 26,
+      "ip_count": 10,
       "unique_ips": [
-        "101.66.165.103",
         "104.238.118.239",
-        "127.0.0.1",
-        "144.22.238.238",
-        "147.185.133.39",
-        "18.116.101.220",
-        "18.218.118.203",
+        "112.197.2.116",
+        "121.167.171.219",
         "186.195.16.41",
-        "195.178.110.227",
-        "198.235.24.107",
-        "199.165.159.65",
-        "213.177.179.80",
-        "45.148.10.61",
-        "45.198.224.192",
-        "45.79.115.134",
-        "64.62.197.167",
-        "66.205.236.194",
-        "66.228.62.150",
-        "69.181.53.193",
+        "31.14.254.91",
+        "45.194.92.131",
+        "70.32.86.195",
         "77.90.185.29",
-        "80.94.95.118",
         "85.155.15.188",
-        "89.248.172.12",
-        "92.118.39.49",
-        "92.118.39.75",
-        "94.125.103.130"
+        "92.118.39.71"
       ],
       "countries": [
         "BR",
         "CA",
-        "CN",
-        "FI",
         "GB",
+        "KR",
         "NL",
         "RO",
-        "TW",
-        "US"
+        "US",
+        "VN"
       ],
-      "top_country": "US",
-      "avg_abuse_score": 88.46153846153847,
+      "top_country": "GB",
+      "avg_abuse_score": 80,
       "max_abuse_score": 100,
       "total_reports": 0,
       "tor_count": 0,
@@ -780,89 +331,31 @@
         "high-abuse",
         "bulk-attacker"
       ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
       "isps": [
-        "Amazon Technologies Inc.",
         "BRASIL TECPAR | AMIGO | AVATO",
-        "Comcast Cable Communications Holdings, Inc",
         "DMZHOST",
-        "Feo Prest SRL",
-        "FiberXpress BV",
         "GoDaddy.com, LLC",
         "IIC RAIL LIMITED",
-        "Intezio Worldwide Limited",
-        "Linode",
-        "Oracle Corporation",
-        "Palo Alto Networks, Inc",
+        "Infrawatch Limited",
+        "Korea Telecom",
+        "SaiGon Tourist cable Televition Company",
         "Solid Core Hosting LTD",
-        "TECHOFF SRV LIMITED",
-        "The Shadowserver Foundation, Inc.",
-        "UNICOM ZheJiang Province Network",
-        "UNMANAGED LTD",
-        "UPTele Inc.",
         "VPSVAULT.HOST LTD"
       ]
     },
     {
       "asn": "AS25369",
       "asn_name": "Hydra Communications Ltd",
-      "ip_count": 8,
+      "ip_count": 3,
       "unique_ips": [
-        "154.16.44.35",
-        "185.216.145.174",
-        "185.223.235.41",
-        "193.124.20.248",
-        "200.138.46.90",
-        "37.10.113.221",
-        "5.226.140.118",
-        "89.37.172.145"
+        "154.16.44.126",
+        "188.240.59.2",
+        "45.133.173.196"
       ],
       "countries": [
-        "DE",
-        "GB",
-        "NL"
-      ],
-      "top_country": "GB",
-      "avg_abuse_score": 12.5,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Digital Energy Technologies Limited",
-        "Infrawatch Limited",
-        "Triathlon Trading FZCO"
-      ]
-    },
-    {
-      "asn": "AS396982",
-      "asn_name": "Google LLC",
-      "ip_count": 6,
-      "unique_ips": [
-        "198.235.24.253",
-        "198.235.24.45",
-        "205.210.31.18",
-        "205.210.31.195",
-        "35.203.211.198",
-        "35.203.211.46"
-      ],
-      "countries": [
-        "BE",
-        "BR",
-        "GB",
-        "TW",
-        "US"
+        "GB"
       ],
       "top_country": "GB",
       "avg_abuse_score": 0,
@@ -875,148 +368,13 @@
       "high_risk_count": 0,
       "critical_count": 0,
       "risk_tier": "LOW",
-      "tags": [
-        "cloud-provider"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Google LLC",
-        "Palo Alto Networks, Inc"
-      ]
-    },
-    {
-      "asn": "AS15169",
-      "asn_name": "Google LLC",
-      "ip_count": 6,
-      "unique_ips": [
-        "35.206.136.135",
-        "35.206.183.112",
-        "35.210.10.117",
-        "35.210.106.159",
-        "35.210.123.92",
-        "35.210.184.225"
-      ],
-      "countries": [
-        "BE"
-      ],
-      "top_country": "BE",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse",
-        "cloud-provider"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Google LLC"
-      ]
-    },
-    {
-      "asn": "AS14061",
-      "asn_name": "DigitalOcean, LLC",
-      "ip_count": 6,
-      "unique_ips": [
-        "104.248.214.179",
-        "138.197.23.186",
-        "157.230.217.156",
-        "164.92.115.22",
-        "206.189.233.193",
-        "64.227.159.78"
-      ],
-      "countries": [
-        "IN",
-        "US"
-      ],
-      "top_country": "US",
-      "avg_abuse_score": 75.33333333333333,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "DigitalOcean, LLC"
-      ]
-    },
-    {
-      "asn": "AS398324",
-      "asn_name": "Censys, Inc.",
-      "ip_count": 3,
-      "unique_ips": [
-        "66.132.172.138",
-        "66.132.186.197",
-        "66.132.195.169"
-      ],
-      "countries": [
-        "US"
-      ],
-      "top_country": "US",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Censys, Inc."
-      ]
-    },
-    {
-      "asn": "AS269897",
-      "asn_name": "C Y M INTERNET S.R.L.",
-      "ip_count": 3,
-      "unique_ips": [
-        "190.112.138.171",
-        "190.112.138.213",
-        "190.112.138.229"
-      ],
-      "countries": [
-        "AR"
-      ],
-      "top_country": "AR",
-      "avg_abuse_score": 55.666666666666664,
-      "max_abuse_score": 60,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "MEDIUM",
       "tags": [],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
       "isps": [
-        "C Y M INTERNET S.R.L."
+        "Digital Energy Technologies Limited",
+        "Infrawatch Limited",
+        "Internet Utilities Europe and Asia Limited"
       ]
     },
     {
@@ -1024,15 +382,16 @@
       "asn_name": "Microsoft Corporation",
       "ip_count": 3,
       "unique_ips": [
-        "172.202.114.239",
-        "40.121.200.75",
-        "52.156.133.51"
+        "135.235.138.43",
+        "172.173.200.62",
+        "20.84.150.204"
       ],
       "countries": [
+        "IN",
         "US"
       ],
       "top_country": "US",
-      "avg_abuse_score": 85.33333333333333,
+      "avg_abuse_score": 77,
       "max_abuse_score": 100,
       "total_reports": 0,
       "tor_count": 0,
@@ -1045,84 +404,20 @@
       "tags": [
         "high-abuse"
       ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
       "isps": [
         "Microsoft Corporation",
         "Microsoft Limited"
       ]
     },
     {
-      "asn": "AS198364",
-      "asn_name": "BANATSYNC SRL",
+      "asn": "AS30058",
+      "asn_name": "FDCservers.net",
       "ip_count": 2,
       "unique_ips": [
-        "77.239.124.120",
-        "77.239.124.158"
-      ],
-      "countries": [
-        "NL"
-      ],
-      "top_country": "NL",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "ROCKET \u0026 MARINICA LTD"
-      ]
-    },
-    {
-      "asn": "AS31898",
-      "asn_name": "Oracle Corporation",
-      "ip_count": 2,
-      "unique_ips": [
-        "108.174.146.228",
-        "129.121.145.187"
-      ],
-      "countries": [
-        "BR",
-        "SG"
-      ],
-      "top_country": "BR",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "HostGator.com LLC",
-        "Oso Grande IP Services, LLC"
-      ]
-    },
-    {
-      "asn": "AS6939",
-      "asn_name": "Hurricane Electric LLC",
-      "ip_count": 2,
-      "unique_ips": [
-        "64.62.197.107",
-        "65.49.20.69"
+        "23.237.106.194",
+        "23.237.106.198"
       ],
       "countries": [
         "US"
@@ -1141,482 +436,24 @@
       "tags": [
         "high-abuse"
       ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
       "isps": [
-        "The Shadowserver Foundation, Inc."
+        "FDCservers.net"
       ]
     },
     {
-      "asn": "AS24560",
-      "asn_name": "Bharti Airtel Ltd., Telemedia Services",
+      "asn": "AS396982",
+      "asn_name": "Google LLC",
       "ip_count": 2,
       "unique_ips": [
-        "122.176.117.147",
-        "122.179.16.221"
+        "147.185.133.231",
+        "147.185.133.27"
       ],
       "countries": [
-        "IN"
+        "FI"
       ],
-      "top_country": "IN",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "ABTS (Karnataka),",
-        "BHARTI TELENET LTD. NEW DELHI"
-      ]
-    },
-    {
-      "asn": "AS211298",
-      "asn_name": "Driftnet Ltd",
-      "ip_count": 2,
-      "unique_ips": [
-        "185.247.137.248",
-        "195.96.139.157"
-      ],
-      "countries": [
-        "GB"
-      ],
-      "top_country": "GB",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Driftnet Ltd"
-      ]
-    },
-    {
-      "asn": "AS209334",
-      "asn_name": "Modat B.V.",
-      "ip_count": 2,
-      "unique_ips": [
-        "85.217.149.5",
-        "85.217.149.55"
-      ],
-      "countries": [
-        "CA"
-      ],
-      "top_country": "CA",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Modat B.V."
-      ]
-    },
-    {
-      "asn": "AS63949",
-      "asn_name": "Akamai Connected Cloud",
-      "ip_count": 2,
-      "unique_ips": [
-        "172.236.228.245",
-        "45.79.128.205"
-      ],
-      "countries": [
-        "US"
-      ],
-      "top_country": "US",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse",
-        "cloud-provider"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Linode"
-      ]
-    },
-    {
-      "asn": "AS135377",
-      "asn_name": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-      "ip_count": 2,
-      "unique_ips": [
-        "154.83.196.237",
-        "156.229.21.54"
-      ],
-      "countries": [
-        "RU",
-        "US"
-      ],
-      "top_country": "RU",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse",
-        "cloud-provider"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "UCLOUD INFORMATION TECHNOLOGY HK LIMITED"
-      ]
-    },
-    {
-      "asn": "AS48090",
-      "asn_name": "TECHOFF SRV LIMITED",
-      "ip_count": 2,
-      "unique_ips": [
-        "195.178.110.228",
-        "195.178.110.232"
-      ],
-      "countries": [
-        "NL"
-      ],
-      "top_country": "NL",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "TECHOFF SRV LIMITED"
-      ]
-    },
-    {
-      "asn": "AS12876",
-      "asn_name": "Scaleway SAS",
-      "ip_count": 1,
-      "unique_ips": [
-        "51.159.4.12"
-      ],
-      "countries": [
-        "FR"
-      ],
-      "top_country": "FR",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Scaleway"
-      ]
-    },
-    {
-      "asn": "AS150436",
-      "asn_name": "Byteplus Pte. Ltd.",
-      "ip_count": 1,
-      "unique_ips": [
-        "163.7.8.79"
-      ],
-      "countries": [
-        "ID"
-      ],
-      "top_country": "ID",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "BYTEPLUS"
-      ]
-    },
-    {
-      "asn": "AS328471",
-      "asn_name": "HERO TELECOMS (PTY) LTD",
-      "ip_count": 1,
-      "unique_ips": [
-        "102.66.192.127"
-      ],
-      "countries": [
-        "ZA"
-      ],
-      "top_country": "ZA",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Herotel"
-      ]
-    },
-    {
-      "asn": "AS22168",
-      "asn_name": "The Shadowserver Foundation, Inc.",
-      "ip_count": 1,
-      "unique_ips": [
-        "199.165.159.81"
-      ],
-      "countries": [
-        "US"
-      ],
-      "top_country": "US",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "The Shadowserver Foundation, Inc."
-      ]
-    },
-    {
-      "asn": "AS12322",
-      "asn_name": "Free SAS",
-      "ip_count": 1,
-      "unique_ips": [
-        "88.185.192.51"
-      ],
-      "countries": [
-        "FR"
-      ],
-      "top_country": "FR",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Proxad / Free SAS"
-      ]
-    },
-    {
-      "asn": "AS218063",
-      "asn_name": "Raihan Fauzan Hakim",
-      "ip_count": 1,
-      "unique_ips": [
-        "185.242.3.39"
-      ],
-      "countries": [
-        "DE"
-      ],
-      "top_country": "DE",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Ghosty Networks LLC"
-      ]
-    },
-    {
-      "asn": "AS6057",
-      "asn_name": "Administracion Nacional de Telecomunicaciones",
-      "ip_count": 1,
-      "unique_ips": [
-        "167.62.171.140"
-      ],
-      "countries": [
-        "UY"
-      ],
-      "top_country": "UY",
-      "avg_abuse_score": 77,
-      "max_abuse_score": 77,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "MEDIUM",
-      "tags": [],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Administracion Nacional de Telecomunicaciones"
-      ]
-    },
-    {
-      "asn": "AS2860",
-      "asn_name": "NOS COMUNICACOES, S.A.",
-      "ip_count": 1,
-      "unique_ips": [
-        "85.138.110.229"
-      ],
-      "countries": [
-        "PT"
-      ],
-      "top_country": "PT",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "NOS COMUNICACOES S.A."
-      ]
-    },
-    {
-      "asn": "AS138152",
-      "asn_name": "YISU CLOUD LTD",
-      "ip_count": 1,
-      "unique_ips": [
-        "103.144.246.94"
-      ],
-      "countries": [
-        "US"
-      ],
-      "top_country": "US",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse",
-        "cloud-provider"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "HK XINKAI TECHNOLOGY CO LIMITED"
-      ]
-    },
-    {
-      "asn": "AS45609",
-      "asn_name": "Bharti Airtel Ltd. AS for GPRS Service",
-      "ip_count": 1,
-      "unique_ips": [
-        "223.188.74.10"
-      ],
-      "countries": [
-        "IN"
-      ],
-      "top_country": "IN",
+      "top_country": "FI",
       "avg_abuse_score": 0,
       "max_abuse_score": 0,
       "total_reports": 0,
@@ -1627,24 +464,58 @@
       "high_risk_count": 0,
       "critical_count": 0,
       "risk_tier": "LOW",
-      "tags": [],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
+      "tags": [
+        "cloud-provider"
+      ],
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
       "isps": [
-        "K 21, Malviya Marg, C Scheme, Jaipur - 302001"
+        "Palo Alto Networks, Inc"
       ]
     },
     {
-      "asn": "AS58495",
-      "asn_name": "PT Parsaoran Global Datatrans",
-      "ip_count": 1,
+      "asn": "AS63949",
+      "asn_name": "Akamai Connected Cloud",
+      "ip_count": 2,
       "unique_ips": [
-        "103.95.40.58"
+        "172.104.31.12",
+        "172.238.180.231"
       ],
       "countries": [
-        "ID"
+        "US"
       ],
-      "top_country": "ID",
+      "top_country": "US",
+      "avg_abuse_score": 87,
+      "max_abuse_score": 100,
+      "total_reports": 0,
+      "tor_count": 0,
+      "proxy_count": 0,
+      "vpn_count": 0,
+      "anon_count": 0,
+      "high_risk_count": 0,
+      "critical_count": 0,
+      "risk_tier": "HIGH",
+      "tags": [
+        "high-abuse",
+        "cloud-provider"
+      ],
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
+      "isps": [
+        "Linode"
+      ]
+    },
+    {
+      "asn": "AS215633",
+      "asn_name": "AbrBaranIDC.NET",
+      "ip_count": 1,
+      "unique_ips": [
+        "94.184.22.214"
+      ],
+      "countries": [
+        "IR"
+      ],
+      "top_country": "IR",
       "avg_abuse_score": 100,
       "max_abuse_score": 100,
       "total_reports": 0,
@@ -1658,108 +529,18 @@
       "tags": [
         "high-abuse"
       ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
       "isps": [
-        "PT. PARSAORAN GLOBAL DATATRANS (JTT)"
+        "Abr Baran Information Technologists"
       ]
     },
     {
-      "asn": "AS213388",
-      "asn_name": "IIC RAIL LIMITED",
+      "asn": "AS14061",
+      "asn_name": "DigitalOcean, LLC",
       "ip_count": 1,
       "unique_ips": [
-        "77.90.185.14"
-      ],
-      "countries": [
-        "LT"
-      ],
-      "top_country": "LT",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "IIC RAIL LIMITED"
-      ]
-    },
-    {
-      "asn": "AS272025",
-      "asn_name": "NETV SPA",
-      "ip_count": 1,
-      "unique_ips": [
-        "181.224.66.110"
-      ],
-      "countries": [
-        "CL"
-      ],
-      "top_country": "CL",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "NETV SPA"
-      ]
-    },
-    {
-      "asn": "AS47890",
-      "asn_name": "UNMANAGED LTD",
-      "ip_count": 1,
-      "unique_ips": [
-        "193.32.162.84"
-      ],
-      "countries": [
-        "RO"
-      ],
-      "top_country": "RO",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "UNMANAGED LTD"
-      ]
-    },
-    {
-      "asn": "AS53667",
-      "asn_name": "FranTech Solutions",
-      "ip_count": 1,
-      "unique_ips": [
-        "45.61.187.220"
+        "159.223.97.218"
       ],
       "countries": [
         "US"
@@ -1778,23 +559,23 @@
       "tags": [
         "high-abuse"
       ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
       "isps": [
-        "FranTech Solutions"
+        "DigitalOcean, LLC"
       ]
     },
     {
-      "asn": "AS3215",
-      "asn_name": "Orange S.A.",
+      "asn": "AS150436",
+      "asn_name": "Byteplus Pte. Ltd.",
       "ip_count": 1,
       "unique_ips": [
-        "90.24.58.236"
+        "101.47.12.35"
       ],
       "countries": [
-        "FR"
+        "SG"
       ],
-      "top_country": "FR",
+      "top_country": "SG",
       "avg_abuse_score": 100,
       "max_abuse_score": 100,
       "total_reports": 0,
@@ -1808,23 +589,23 @@
       "tags": [
         "high-abuse"
       ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
       "isps": [
-        "Orange S.A."
+        "BYTEPLUS"
       ]
     },
     {
-      "asn": "AS202425",
-      "asn_name": "IP Volume inc",
+      "asn": "AS9335",
+      "asn_name": "National Telecom Public Company Limited",
       "ip_count": 1,
       "unique_ips": [
-        "185.242.226.17"
+        "202.139.196.200"
       ],
       "countries": [
-        "NL"
+        "TH"
       ],
-      "top_country": "NL",
+      "top_country": "TH",
       "avg_abuse_score": 100,
       "max_abuse_score": 100,
       "total_reports": 0,
@@ -1838,18 +619,314 @@
       "tags": [
         "high-abuse"
       ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
       "isps": [
-        "HostUS Solutions LLC"
+        "catCloud-TH Nonthaburi"
       ]
     },
     {
-      "asn": "AS16591",
-      "asn_name": "Google Fiber Inc.",
+      "asn": "AS137718",
+      "asn_name": "Beijing Volcano Engine Technology Co., Ltd.",
       "ip_count": 1,
       "unique_ips": [
-        "136.49.191.72"
+        "118.145.246.44"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "top_country": "CN",
+      "avg_abuse_score": 100,
+      "max_abuse_score": 100,
+      "total_reports": 0,
+      "tor_count": 0,
+      "proxy_count": 0,
+      "vpn_count": 0,
+      "anon_count": 0,
+      "high_risk_count": 0,
+      "critical_count": 0,
+      "risk_tier": "HIGH",
+      "tags": [
+        "high-abuse"
+      ],
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
+      "isps": [
+        "Beijing Volcano Engine Technology Co., Ltd."
+      ]
+    },
+    {
+      "asn": "AS211680",
+      "asn_name": "NSEC - Sistemas Informaticos, S.A.",
+      "ip_count": 1,
+      "unique_ips": [
+        "45.156.129.164"
+      ],
+      "countries": [
+        "US"
+      ],
+      "top_country": "US",
+      "avg_abuse_score": 100,
+      "max_abuse_score": 100,
+      "total_reports": 0,
+      "tor_count": 0,
+      "proxy_count": 0,
+      "vpn_count": 0,
+      "anon_count": 0,
+      "high_risk_count": 0,
+      "critical_count": 0,
+      "risk_tier": "HIGH",
+      "tags": [
+        "high-abuse"
+      ],
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
+      "isps": [
+        "INAP-CHI-1"
+      ]
+    },
+    {
+      "asn": "AS39927",
+      "asn_name": "E-Light-Telecom Ltd.",
+      "ip_count": 1,
+      "unique_ips": [
+        "158.46.93.220"
+      ],
+      "countries": [
+        "RU"
+      ],
+      "top_country": "RU",
+      "avg_abuse_score": 100,
+      "max_abuse_score": 100,
+      "total_reports": 0,
+      "tor_count": 0,
+      "proxy_count": 0,
+      "vpn_count": 0,
+      "anon_count": 0,
+      "high_risk_count": 0,
+      "critical_count": 0,
+      "risk_tier": "HIGH",
+      "tags": [
+        "high-abuse"
+      ],
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
+      "isps": [
+        "E-Light-Telecom"
+      ]
+    },
+    {
+      "asn": "AS4750",
+      "asn_name": "CS LOXINFO PUBLIC COMPANY LIMITED",
+      "ip_count": 1,
+      "unique_ips": [
+        "27.254.190.148"
+      ],
+      "countries": [
+        "TH"
+      ],
+      "top_country": "TH",
+      "avg_abuse_score": 100,
+      "max_abuse_score": 100,
+      "total_reports": 0,
+      "tor_count": 0,
+      "proxy_count": 0,
+      "vpn_count": 0,
+      "anon_count": 0,
+      "high_risk_count": 0,
+      "critical_count": 0,
+      "risk_tier": "HIGH",
+      "tags": [
+        "high-abuse"
+      ],
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
+      "isps": [
+        "reassign to Cloud Computing ACloud service (Arista)"
+      ]
+    },
+    {
+      "asn": "AS37963",
+      "asn_name": "Hangzhou Alibaba Advertising Co.,Ltd.",
+      "ip_count": 1,
+      "unique_ips": [
+        "120.26.211.216"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "top_country": "CN",
+      "avg_abuse_score": 100,
+      "max_abuse_score": 100,
+      "total_reports": 0,
+      "tor_count": 0,
+      "proxy_count": 0,
+      "vpn_count": 0,
+      "anon_count": 0,
+      "high_risk_count": 0,
+      "critical_count": 0,
+      "risk_tier": "HIGH",
+      "tags": [
+        "high-abuse"
+      ],
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
+      "isps": [
+        "Aliyun Computing Co., LTD"
+      ]
+    },
+    {
+      "asn": "AS58224",
+      "asn_name": "Iran Telecommunication Company PJS",
+      "ip_count": 1,
+      "unique_ips": [
+        "2.176.145.115"
+      ],
+      "countries": [
+        "IR"
+      ],
+      "top_country": "IR",
+      "avg_abuse_score": 37,
+      "max_abuse_score": 37,
+      "total_reports": 0,
+      "tor_count": 0,
+      "proxy_count": 0,
+      "vpn_count": 0,
+      "anon_count": 0,
+      "high_risk_count": 0,
+      "critical_count": 0,
+      "risk_tier": "LOW",
+      "tags": [],
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
+      "isps": [
+        "Telecommunication Company of Tehran(tct)"
+      ]
+    },
+    {
+      "asn": "AS6849",
+      "asn_name": "JSC \"Ukrtelecom\"",
+      "ip_count": 1,
+      "unique_ips": [
+        "37.52.136.113"
+      ],
+      "countries": [
+        "UA"
+      ],
+      "top_country": "UA",
+      "avg_abuse_score": 98,
+      "max_abuse_score": 98,
+      "total_reports": 0,
+      "tor_count": 0,
+      "proxy_count": 0,
+      "vpn_count": 0,
+      "anon_count": 0,
+      "high_risk_count": 0,
+      "critical_count": 0,
+      "risk_tier": "HIGH",
+      "tags": [
+        "high-abuse"
+      ],
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
+      "isps": [
+        "JSC Ukrtelecom"
+      ]
+    },
+    {
+      "asn": "AS31898",
+      "asn_name": "Oracle Corporation",
+      "ip_count": 1,
+      "unique_ips": [
+        "129.121.139.41"
+      ],
+      "countries": [
+        "US"
+      ],
+      "top_country": "US",
+      "avg_abuse_score": 100,
+      "max_abuse_score": 100,
+      "total_reports": 0,
+      "tor_count": 0,
+      "proxy_count": 0,
+      "vpn_count": 0,
+      "anon_count": 0,
+      "high_risk_count": 0,
+      "critical_count": 0,
+      "risk_tier": "HIGH",
+      "tags": [
+        "high-abuse"
+      ],
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
+      "isps": [
+        "Oso Grande IP Services, LLC"
+      ]
+    },
+    {
+      "asn": "AS7303",
+      "asn_name": "Telecom Argentina S.A.",
+      "ip_count": 1,
+      "unique_ips": [
+        "181.169.54.248"
+      ],
+      "countries": [
+        "AR"
+      ],
+      "top_country": "AR",
+      "avg_abuse_score": 86,
+      "max_abuse_score": 86,
+      "total_reports": 0,
+      "tor_count": 0,
+      "proxy_count": 0,
+      "vpn_count": 0,
+      "anon_count": 0,
+      "high_risk_count": 0,
+      "critical_count": 0,
+      "risk_tier": "MEDIUM",
+      "tags": [],
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
+      "isps": [
+        "Telecom Argentina S.A."
+      ]
+    },
+    {
+      "asn": "AS29238",
+      "asn_name": "Nisatel LTD",
+      "ip_count": 1,
+      "unique_ips": [
+        "79.98.115.24"
+      ],
+      "countries": [
+        "AL"
+      ],
+      "top_country": "AL",
+      "avg_abuse_score": 100,
+      "max_abuse_score": 100,
+      "total_reports": 0,
+      "tor_count": 0,
+      "proxy_count": 0,
+      "vpn_count": 0,
+      "anon_count": 0,
+      "high_risk_count": 0,
+      "critical_count": 0,
+      "risk_tier": "HIGH",
+      "tags": [
+        "high-abuse"
+      ],
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
+      "isps": [
+        "Nisatel Operator Publik i Telekomunikacioneve"
+      ]
+    },
+    {
+      "asn": "AS14618",
+      "asn_name": "Amazon.com, Inc.",
+      "ip_count": 1,
+      "unique_ips": [
+        "3.82.227.206"
       ],
       "countries": [
         "US"
@@ -1869,113 +946,25 @@
         "high-abuse",
         "cloud-provider"
       ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
       "isps": [
-        "Google Fiber Inc."
+        "Amazon Data Services Northern Virginia"
       ]
     },
     {
-      "asn": "AS37061",
-      "asn_name": "Safaricom Limited",
+      "asn": "AS203451",
+      "asn_name": "K-telekom LLC",
       "ip_count": 1,
       "unique_ips": [
-        "197.248.178.226"
+        "185.92.139.26"
       ],
       "countries": [
-        "KE"
+        "UA"
       ],
-      "top_country": "KE",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Safaricom Limited"
-      ]
-    },
-    {
-      "asn": "AS215590",
-      "asn_name": "DpkgSoft International Limited",
-      "ip_count": 1,
-      "unique_ips": [
-        "2.26.69.10"
-      ],
-      "countries": [
-        "FI"
-      ],
-      "top_country": "FI",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Xorek.Cloud Helsinki"
-      ]
-    },
-    {
-      "asn": "AS12737",
-      "asn_name": "KrasPromStroy, LLC",
-      "ip_count": 1,
-      "unique_ips": [
-        "45.15.113.240"
-      ],
-      "countries": [
-        "RU"
-      ],
-      "top_country": "RU",
-      "avg_abuse_score": 51,
-      "max_abuse_score": 51,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "MEDIUM",
-      "tags": [],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "KrasPromStroy, LLC"
-      ]
-    },
-    {
-      "asn": "AS136188",
-      "asn_name": "NINGBO, ZHEJIANG Province, P.R.China.",
-      "ip_count": 1,
-      "unique_ips": [
-        "114.66.11.162"
-      ],
-      "countries": [
-        "CN"
-      ],
-      "top_country": "CN",
-      "avg_abuse_score": 32,
-      "max_abuse_score": 32,
+      "top_country": "UA",
+      "avg_abuse_score": 31,
+      "max_abuse_score": 31,
       "total_reports": 0,
       "tor_count": 0,
       "proxy_count": 0,
@@ -1985,1274 +974,10 @@
       "critical_count": 0,
       "risk_tier": "LOW",
       "tags": [],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Beijing Yunlin Network Technology Co.,Ltd"
-      ]
-    },
-    {
-      "asn": "AS208573",
-      "asn_name": "Bondarev Andrei Gennadievich",
-      "ip_count": 1,
-      "unique_ips": [
-        "87.250.212.48"
-      ],
-      "countries": [
-        "RU"
-      ],
-      "top_country": "RU",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "JSC ER-Telecom Holding"
-      ]
-    },
-    {
-      "asn": "AS24812",
-      "asn_name": "RPC HomeNet Ltd.",
-      "ip_count": 1,
-      "unique_ips": [
-        "176.105.222.91"
-      ],
-      "countries": [
-        "UA"
-      ],
-      "top_country": "UA",
-      "avg_abuse_score": 17,
-      "max_abuse_score": 17,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "LOW",
-      "tags": [],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "RPC HomeNet Ltd."
-      ]
-    },
-    {
-      "asn": "AS17552",
-      "asn_name": "True Online",
-      "ip_count": 1,
-      "unique_ips": [
-        "27.145.112.232"
-      ],
-      "countries": [
-        "TH"
-      ],
-      "top_country": "TH",
-      "avg_abuse_score": 72,
-      "max_abuse_score": 72,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "MEDIUM",
-      "tags": [],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "TRUE BROADBAND"
-      ]
-    },
-    {
-      "asn": "AS197834",
-      "asn_name": "Ucom CJSC",
-      "ip_count": 1,
-      "unique_ips": [
-        "176.32.193.16"
-      ],
-      "countries": [
-        "AM"
-      ],
-      "top_country": "AM",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Ucom CJSC"
-      ]
-    },
-    {
-      "asn": "AS17813",
-      "asn_name": "Mahanagar Telephone Nigam Limited",
-      "ip_count": 1,
-      "unique_ips": [
-        "120.57.122.5"
-      ],
-      "countries": [
-        "IN"
-      ],
-      "top_country": "IN",
-      "avg_abuse_score": 16,
-      "max_abuse_score": 16,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "LOW",
-      "tags": [],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Mahanagar Telephone Nigam Limited"
-      ]
-    },
-    {
-      "asn": "AS5384",
-      "asn_name": "Emirates Internet",
-      "ip_count": 1,
-      "unique_ips": [
-        "92.99.122.12"
-      ],
-      "countries": [
-        "AE"
-      ],
-      "top_country": "AE",
-      "avg_abuse_score": 65,
-      "max_abuse_score": 65,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "MEDIUM",
-      "tags": [],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Emirates Telecommunications Corporation"
-      ]
-    },
-    {
-      "asn": "AS34700",
-      "asn_name": "MAXNET TELECOM, LTD",
-      "ip_count": 1,
-      "unique_ips": [
-        "5.255.174.120"
-      ],
-      "countries": [
-        "UA"
-      ],
-      "top_country": "UA",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Maxnet LLC, Kharkiv"
-      ]
-    },
-    {
-      "asn": "AS202845",
-      "asn_name": "LLC Unetco Corp",
-      "ip_count": 1,
-      "unique_ips": [
-        "212.8.58.90"
-      ],
-      "countries": [
-        "UA"
-      ],
-      "top_country": "UA",
-      "avg_abuse_score": 55,
-      "max_abuse_score": 55,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "MEDIUM",
-      "tags": [],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "GYUSS PKF LTD"
-      ]
-    },
-    {
-      "asn": "AS328847",
-      "asn_name": "THE KONZA TECHNOPOLIS DEVELOPMENT AUTHORITY",
-      "ip_count": 1,
-      "unique_ips": [
-        "102.210.148.92"
-      ],
-      "countries": [
-        "KE"
-      ],
-      "top_country": "KE",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "THE KONZA TECHNOPOLIS DEVELOPMENT AUTHORITY"
-      ]
-    },
-    {
-      "asn": "AS209630",
-      "asn_name": "LLC VASH KREDIT BANK",
-      "ip_count": 1,
-      "unique_ips": [
-        "151.243.11.160"
-      ],
-      "countries": [
-        "NL"
-      ],
-      "top_country": "NL",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "LLC VASH KREDIT BANK"
-      ]
-    },
-    {
-      "asn": "AS5089",
-      "asn_name": "Virgin Media Limited",
-      "ip_count": 1,
-      "unique_ips": [
-        "82.2.222.240"
-      ],
-      "countries": [
-        "GB"
-      ],
-      "top_country": "GB",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Virgin Media Limited"
-      ]
-    },
-    {
-      "asn": "AS134739",
-      "asn_name": "AGB Communication Co., Ltd",
-      "ip_count": 1,
-      "unique_ips": [
-        "121.54.165.62"
-      ],
-      "countries": [
-        "MM"
-      ],
-      "top_country": "MM",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "AGB Communication Co., Ltd"
-      ]
-    },
-    {
-      "asn": "AS22927",
-      "asn_name": "Telefonica de Argentina",
-      "ip_count": 1,
-      "unique_ips": [
-        "186.39.155.222"
-      ],
-      "countries": [
-        "AR"
-      ],
-      "top_country": "AR",
-      "avg_abuse_score": 66,
-      "max_abuse_score": 66,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "MEDIUM",
-      "tags": [],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Telefonica de Argentina"
-      ]
-    },
-    {
-      "asn": "AS58224",
-      "asn_name": "Iran Telecommunication Company PJS",
-      "ip_count": 1,
-      "unique_ips": [
-        "2.187.150.118"
-      ],
-      "countries": [
-        "IR"
-      ],
-      "top_country": "IR",
-      "avg_abuse_score": 93,
-      "max_abuse_score": 93,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Iran Information Technology Company PJSC"
-      ]
-    },
-    {
-      "asn": "AS215925",
-      "asn_name": "VPSVAULT.HOST LTD",
-      "ip_count": 1,
-      "unique_ips": [
-        "45.194.92.131"
-      ],
-      "countries": [
-        "CA"
-      ],
-      "top_country": "CA",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "VPSVAULT.HOST LTD"
-      ]
-    },
-    {
-      "asn": "AS51522",
-      "asn_name": "ONLINE LLC",
-      "ip_count": 1,
-      "unique_ips": [
-        "185.99.156.59"
-      ],
-      "countries": [
-        "UA"
-      ],
-      "top_country": "UA",
-      "avg_abuse_score": 26,
-      "max_abuse_score": 26,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "LOW",
-      "tags": [],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
+      "first_seen": "2026-12-21T02:59:05Z",
+      "last_seen": "2026-12-21T02:59:05Z",
       "isps": [
         "CRELCOM LLC"
-      ]
-    },
-    {
-      "asn": "AS17451",
-      "asn_name": "BIZNET NETWORKS",
-      "ip_count": 1,
-      "unique_ips": [
-        "182.253.170.14"
-      ],
-      "countries": [
-        "ID"
-      ],
-      "top_country": "ID",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Biznet Metronet"
-      ]
-    },
-    {
-      "asn": "AS1680",
-      "asn_name": "Cellcom Fixed Line Communication L.P",
-      "ip_count": 1,
-      "unique_ips": [
-        "93.172.61.43"
-      ],
-      "countries": [
-        "IL"
-      ],
-      "top_country": "IL",
-      "avg_abuse_score": 51,
-      "max_abuse_score": 51,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "MEDIUM",
-      "tags": [],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "013 Netvision"
-      ]
-    },
-    {
-      "asn": "AS266360",
-      "asn_name": "UTOPIANET INFORMATICA E TELECOMUNICACOES LTDA",
-      "ip_count": 1,
-      "unique_ips": [
-        "170.239.255.181"
-      ],
-      "countries": [
-        "BR"
-      ],
-      "top_country": "BR",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "UTOPIANET INFORMATICA E TELECOMUNICACOES LTDA"
-      ]
-    },
-    {
-      "asn": "AS7713",
-      "asn_name": "PT Telekomunikasi Indonesia",
-      "ip_count": 1,
-      "unique_ips": [
-        "180.243.35.14"
-      ],
-      "countries": [
-        "ID"
-      ],
-      "top_country": "ID",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "PT TELKOM INDONESIA"
-      ]
-    },
-    {
-      "asn": "AS9829",
-      "asn_name": "National Internet Backbone",
-      "ip_count": 1,
-      "unique_ips": [
-        "117.250.74.67"
-      ],
-      "countries": [
-        "IN"
-      ],
-      "top_country": "IN",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "NIB (National Internet Backbone)"
-      ]
-    },
-    {
-      "asn": "AS208137",
-      "asn_name": "Feo Prest SRL",
-      "ip_count": 1,
-      "unique_ips": [
-        "213.177.179.61"
-      ],
-      "countries": [
-        "NL"
-      ],
-      "top_country": "NL",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Feo Prest SRL"
-      ]
-    },
-    {
-      "asn": "AS34665",
-      "asn_name": "Petersburg Internet Network ltd.",
-      "ip_count": 1,
-      "unique_ips": [
-        "31.184.195.248"
-      ],
-      "countries": [
-        "RU"
-      ],
-      "top_country": "RU",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "public vlans of DC"
-      ]
-    },
-    {
-      "asn": "AS3269",
-      "asn_name": "Telecom Italia S.p.A.",
-      "ip_count": 1,
-      "unique_ips": [
-        "95.238.57.144"
-      ],
-      "countries": [
-        "IT"
-      ],
-      "top_country": "IT",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Telecom Italia S.p.A."
-      ]
-    },
-    {
-      "asn": "AS17877",
-      "asn_name": "KX NexG Co., LTD",
-      "ip_count": 1,
-      "unique_ips": [
-        "122.199.225.53"
-      ],
-      "countries": [
-        "KR"
-      ],
-      "top_country": "KR",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "KX NexG Co., LTD"
-      ]
-    },
-    {
-      "asn": "AS4134",
-      "asn_name": "CHINANET BACKBONE",
-      "ip_count": 1,
-      "unique_ips": [
-        "218.72.248.106"
-      ],
-      "countries": [
-        "CN"
-      ],
-      "top_country": "CN",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "zhongguorenshou"
-      ]
-    },
-    {
-      "asn": "AS9341",
-      "asn_name": "PT INDONESIA COMNETS PLUS",
-      "ip_count": 1,
-      "unique_ips": [
-        "103.49.188.186"
-      ],
-      "countries": [
-        "ID"
-      ],
-      "top_country": "ID",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "PT Indonesia Comnets Plus"
-      ]
-    },
-    {
-      "asn": "AS200729",
-      "asn_name": "AzInTelecom LLC",
-      "ip_count": 1,
-      "unique_ips": [
-        "185.143.197.45"
-      ],
-      "countries": [
-        "AZ"
-      ],
-      "top_country": "AZ",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "AzInTelecom LLC"
-      ]
-    },
-    {
-      "asn": "AS9808",
-      "asn_name": "China Mobile Communications Group Co., Ltd.",
-      "ip_count": 1,
-      "unique_ips": [
-        "36.134.203.156"
-      ],
-      "countries": [
-        "CN"
-      ],
-      "top_country": "CN",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "China Mobile Communications Corporation"
-      ]
-    },
-    {
-      "asn": "AS401615",
-      "asn_name": "ACCK LLC",
-      "ip_count": 1,
-      "unique_ips": [
-        "82.29.36.39"
-      ],
-      "countries": [
-        "HK"
-      ],
-      "top_country": "HK",
-      "avg_abuse_score": 43,
-      "max_abuse_score": 43,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "LOW",
-      "tags": [],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Internet Utilities Europe and Asia Limited"
-      ]
-    },
-    {
-      "asn": "AS4811",
-      "asn_name": "China Telecom (Group)",
-      "ip_count": 1,
-      "unique_ips": [
-        "14.103.105.40"
-      ],
-      "countries": [
-        "CN"
-      ],
-      "top_country": "CN",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Beijing Volcano Engine Technology Co., Ltd."
-      ]
-    },
-    {
-      "asn": "AS140641",
-      "asn_name": "YOTTA NETWORK SERVICES PRIVATE LIMITED",
-      "ip_count": 1,
-      "unique_ips": [
-        "103.91.246.101"
-      ],
-      "countries": [
-        "IN"
-      ],
-      "top_country": "IN",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "YOTTA NETWORK SERVICES PRIVATE LIMITED"
-      ]
-    },
-    {
-      "asn": "AS36907",
-      "asn_name": "TV CABO ANGOLA LDA",
-      "ip_count": 1,
-      "unique_ips": [
-        "41.222.252.162"
-      ],
-      "countries": [
-        "AO"
-      ],
-      "top_country": "AO",
-      "avg_abuse_score": 53,
-      "max_abuse_score": 53,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "MEDIUM",
-      "tags": [],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "TV CABO ANGOLA LDA"
-      ]
-    },
-    {
-      "asn": "AS212913",
-      "asn_name": "TIME-HOST LTD",
-      "ip_count": 1,
-      "unique_ips": [
-        "193.3.23.253"
-      ],
-      "countries": [
-        "RU"
-      ],
-      "top_country": "RU",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Time-Host Ltd"
-      ]
-    },
-    {
-      "asn": "AS29571",
-      "asn_name": "Orange Côte d'Ivoire",
-      "ip_count": 1,
-      "unique_ips": [
-        "160.155.68.8"
-      ],
-      "countries": [
-        "CI"
-      ],
-      "top_country": "CI",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "ORANGE COTE D'IVOIRE"
-      ]
-    },
-    {
-      "asn": "AS41275",
-      "asn_name": "Lovitel LLC",
-      "ip_count": 1,
-      "unique_ips": [
-        "195.170.199.248"
-      ],
-      "countries": [
-        "RU"
-      ],
-      "top_country": "RU",
-      "avg_abuse_score": 81,
-      "max_abuse_score": 81,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "MEDIUM",
-      "tags": [],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Lovitel LLC"
-      ]
-    },
-    {
-      "asn": "AS131429",
-      "asn_name": "MOBIFONE Corporation",
-      "ip_count": 1,
-      "unique_ips": [
-        "42.1.65.89"
-      ],
-      "countries": [
-        "VN"
-      ],
-      "top_country": "VN",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Mobifone Corporation"
-      ]
-    },
-    {
-      "asn": "AS4766",
-      "asn_name": "Korea Telecom",
-      "ip_count": 1,
-      "unique_ips": [
-        "211.223.96.54"
-      ],
-      "countries": [
-        "KR"
-      ],
-      "top_country": "KR",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Korea Telecom"
-      ]
-    },
-    {
-      "asn": "AS56400",
-      "asn_name": "SPD Chernega Aleksandr Anatolevich",
-      "ip_count": 1,
-      "unique_ips": [
-        "91.225.162.146"
-      ],
-      "countries": [
-        "UA"
-      ],
-      "top_country": "UA",
-      "avg_abuse_score": 63,
-      "max_abuse_score": 63,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "MEDIUM",
-      "tags": [],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "SPD Chernega Aleksandr Anatolevich"
-      ]
-    },
-    {
-      "asn": "AS36924",
-      "asn_name": "GVA Cote d'Ivoire SAS",
-      "ip_count": 1,
-      "unique_ips": [
-        "156.38.87.225"
-      ],
-      "countries": [
-        "TG"
-      ],
-      "top_country": "TG",
-      "avg_abuse_score": 49,
-      "max_abuse_score": 49,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "LOW",
-      "tags": [],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "GVA Togo"
-      ]
-    },
-    {
-      "asn": "AS29518",
-      "asn_name": "Bredband2 AB",
-      "ip_count": 1,
-      "unique_ips": [
-        "88.129.165.39"
-      ],
-      "countries": [
-        "SE"
-      ],
-      "top_country": "SE",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Bredband2 AB"
-      ]
-    },
-    {
-      "asn": "AS12989",
-      "asn_name": "Black HOST Ltd",
-      "ip_count": 1,
-      "unique_ips": [
-        "86.54.31.34"
-      ],
-      "countries": [
-        "NL"
-      ],
-      "top_country": "NL",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "Black HOST Ltd."
-      ]
-    },
-    {
-      "asn": "AS200651",
-      "asn_name": "FlokiNET ehf",
-      "ip_count": 1,
-      "unique_ips": [
-        "185.100.87.24"
-      ],
-      "countries": [
-        "RO"
-      ],
-      "top_country": "RO",
-      "avg_abuse_score": 100,
-      "max_abuse_score": 100,
-      "total_reports": 0,
-      "tor_count": 0,
-      "proxy_count": 0,
-      "vpn_count": 0,
-      "anon_count": 0,
-      "high_risk_count": 0,
-      "critical_count": 0,
-      "risk_tier": "HIGH",
-      "tags": [
-        "high-abuse"
-      ],
-      "first_seen": "2026-12-20T16:28:59Z",
-      "last_seen": "2026-12-20T16:28:59Z",
-      "isps": [
-        "FlokiNET Ltd"
       ]
     }
   ]
