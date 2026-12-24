@@ -1,7 +1,7 @@
 {
   "98af0db988d5971c": {
     "sequence_hash": "98af0db988d5971c",
-    "cluster_id_last_seen_as": "CLU-127",
+    "cluster_id_last_seen_as": "CLU-005",
     "is_campaign": true,
     "campaign_name": "mdrfckr SSH Key Injection",
     "campaign_severity": "HIGH",
@@ -42,7 +42,7 @@
         "name": "T1105"
       }
     ],
-    "session_count": 5979,
+    "session_count": 5980,
     "unique_ips_ever": [
       "1.162.248.139",
       "1.214.214.114",
@@ -356,6 +356,7 @@
       "111.228.55.58",
       "111.231.60.55",
       "111.238.174.6",
+      "111.29.38.32",
       "111.48.160.201",
       "111.68.98.152",
       "112.120.171.95",
@@ -2605,9 +2606,9 @@
       "98.71.8.129",
       "99.92.204.98"
     ],
-    "unique_ip_count_ever": 2560,
+    "unique_ip_count_ever": 2561,
     "first_seen": "2026-08-30T03:20:37.640961+00:00",
-    "last_seen": "2026-12-23T19:12:33.088472+00:00",
+    "last_seen": "2026-12-24T06:31:19.462741+00:00",
     "status": "active"
   },
   "6fa4c8ac58e7a1d9": {
@@ -4622,7 +4623,7 @@
   },
   "247e5eacc7fee14d": {
     "sequence_hash": "247e5eacc7fee14d",
-    "cluster_id_last_seen_as": "CLU-224",
+    "cluster_id_last_seen_as": "CLU-003",
     "is_campaign": true,
     "campaign_name": "Mirai/IoT Botnet",
     "campaign_severity": "HIGH",
@@ -4654,13 +4655,14 @@
         "name": "T1059.004"
       }
     ],
-    "session_count": 54,
+    "session_count": 55,
     "unique_ips_ever": [
       "108.59.244.5",
       "147.90.214.201",
       "160.250.131.238",
       "169.128.70.53",
       "169.128.70.57",
+      "169.128.70.60",
       "176.65.132.132",
       "176.65.139.206",
       "176.65.149.4",
@@ -4690,10 +4692,10 @@
       "94.154.43.12",
       "94.154.43.196"
     ],
-    "unique_ip_count_ever": 33,
+    "unique_ip_count_ever": 34,
     "first_seen": "2026-08-31T20:03:28.402274+00:00",
-    "last_seen": "2026-12-08T23:40:54.685833+00:00",
-    "status": "ended"
+    "last_seen": "2026-12-24T06:31:19.462741+00:00",
+    "status": "active"
   },
   "d4f04b78376da2d7": {
     "sequence_hash": "d4f04b78376da2d7",
@@ -26969,14 +26971,14 @@
   },
   "2b848ad21c6b728b": {
     "sequence_hash": "2b848ad21c6b728b",
-    "cluster_id_last_seen_as": "CLU-058",
+    "cluster_id_last_seen_as": "CLU-004",
     "is_campaign": false,
     "campaign_name": null,
     "campaign_severity": null,
     "campaign_description": null,
     "matched_campaigns": [],
     "ttps": [],
-    "session_count": 16,
+    "session_count": 17,
     "unique_ips_ever": [
       "154.16.44.126",
       "185.223.235.16",
@@ -26989,15 +26991,16 @@
       "64.205.72.158",
       "64.205.72.21",
       "69.5.169.128",
+      "69.5.169.192",
       "69.5.169.74",
       "69.5.169.96",
       "77.67.26.83",
       "86.38.187.225",
       "86.38.187.26"
     ],
-    "unique_ip_count_ever": 16,
+    "unique_ip_count_ever": 17,
     "first_seen": "2026-11-03T19:41:53.755056+00:00",
-    "last_seen": "2026-12-22T19:31:20.480183+00:00",
+    "last_seen": "2026-12-24T06:31:19.462741+00:00",
     "status": "active"
   },
   "d435a55ff6a3df67": {
@@ -58951,7 +58954,7 @@
   },
   "d82e174a1eebfff4": {
     "sequence_hash": "d82e174a1eebfff4",
-    "cluster_id_last_seen_as": "CLU-053",
+    "cluster_id_last_seen_as": "CLU-002",
     "is_campaign": true,
     "campaign_name": "Mirai/IoT Botnet",
     "campaign_severity": "HIGH",
@@ -59003,14 +59006,15 @@
         "name": "T1059.004"
       }
     ],
-    "session_count": 1,
+    "session_count": 2,
     "unique_ips_ever": [
-      "128.199.173.169"
+      "128.199.173.169",
+      "47.114.172.7"
     ],
-    "unique_ip_count_ever": 1,
+    "unique_ip_count_ever": 2,
     "first_seen": "2026-11-17T08:14:42.361897+00:00",
-    "last_seen": "2026-11-17T08:14:42.361897+00:00",
-    "status": "ended"
+    "last_seen": "2026-12-24T06:31:19.462741+00:00",
+    "status": "active"
   },
   "3ffb9cb3fecb40ce": {
     "sequence_hash": "3ffb9cb3fecb40ce",
@@ -105224,17 +105228,18 @@
   },
   "854a6565ca07c77a": {
     "sequence_hash": "854a6565ca07c77a",
-    "cluster_id_last_seen_as": "CLU-117",
+    "cluster_id_last_seen_as": "CLU-001",
     "is_campaign": false,
     "campaign_name": null,
     "campaign_severity": null,
     "campaign_description": null,
     "matched_campaigns": [],
     "ttps": [],
-    "session_count": 11,
+    "session_count": 12,
     "unique_ips_ever": [
       "35.206.147.122",
       "35.206.151.215",
+      "35.206.163.251",
       "35.206.183.112",
       "35.210.112.85",
       "35.210.12.136",
@@ -105245,9 +105250,9 @@
       "35.210.33.61",
       "35.210.42.29"
     ],
-    "unique_ip_count_ever": 11,
+    "unique_ip_count_ever": 12,
     "first_seen": "2026-12-11T06:01:51.645050+00:00",
-    "last_seen": "2026-12-23T19:12:33.088472+00:00",
+    "last_seen": "2026-12-24T06:31:19.462741+00:00",
     "status": "active"
   },
   "eba47d70f0274d66": {
@@ -105270,17 +105275,18 @@
   },
   "5586dae13015f688": {
     "sequence_hash": "5586dae13015f688",
-    "cluster_id_last_seen_as": "CLU-128",
+    "cluster_id_last_seen_as": "CLU-006",
     "is_campaign": false,
     "campaign_name": null,
     "campaign_severity": null,
     "campaign_description": null,
     "matched_campaigns": [],
     "ttps": [],
-    "session_count": 30,
+    "session_count": 32,
     "unique_ips_ever": [
       "35.206.147.122",
       "35.206.151.215",
+      "35.206.163.251",
       "35.206.169.137",
       "35.206.172.81",
       "35.206.183.112",
@@ -105302,6 +105308,7 @@
       "35.210.223.127",
       "35.210.225.233",
       "35.210.244.127",
+      "35.210.250.71",
       "35.210.252.134",
       "35.210.33.61",
       "35.210.42.29",
@@ -105309,24 +105316,25 @@
       "35.210.8.195",
       "35.210.86.78"
     ],
-    "unique_ip_count_ever": 29,
+    "unique_ip_count_ever": 31,
     "first_seen": "2026-12-11T06:01:51.645050+00:00",
-    "last_seen": "2026-12-23T19:12:33.088472+00:00",
+    "last_seen": "2026-12-24T06:31:19.462741+00:00",
     "status": "active"
   },
   "436b6e0c42838949": {
     "sequence_hash": "436b6e0c42838949",
-    "cluster_id_last_seen_as": "CLU-129",
+    "cluster_id_last_seen_as": "CLU-007",
     "is_campaign": false,
     "campaign_name": null,
     "campaign_severity": null,
     "campaign_description": null,
     "matched_campaigns": [],
     "ttps": [],
-    "session_count": 11,
+    "session_count": 12,
     "unique_ips_ever": [
       "35.206.147.122",
       "35.206.151.215",
+      "35.206.163.251",
       "35.206.183.112",
       "35.210.112.85",
       "35.210.12.136",
@@ -105337,24 +105345,25 @@
       "35.210.33.61",
       "35.210.42.29"
     ],
-    "unique_ip_count_ever": 11,
+    "unique_ip_count_ever": 12,
     "first_seen": "2026-12-11T06:01:51.645050+00:00",
-    "last_seen": "2026-12-23T19:12:33.088472+00:00",
+    "last_seen": "2026-12-24T06:31:19.462741+00:00",
     "status": "active"
   },
   "cc1c3a6cc451a397": {
     "sequence_hash": "cc1c3a6cc451a397",
-    "cluster_id_last_seen_as": "CLU-132",
+    "cluster_id_last_seen_as": "CLU-009",
     "is_campaign": false,
     "campaign_name": null,
     "campaign_severity": null,
     "campaign_description": null,
     "matched_campaigns": [],
     "ttps": [],
-    "session_count": 11,
+    "session_count": 12,
     "unique_ips_ever": [
       "35.206.147.122",
       "35.206.151.215",
+      "35.206.163.251",
       "35.206.183.112",
       "35.210.112.85",
       "35.210.12.136",
@@ -105365,9 +105374,9 @@
       "35.210.33.61",
       "35.210.42.29"
     ],
-    "unique_ip_count_ever": 11,
+    "unique_ip_count_ever": 12,
     "first_seen": "2026-12-11T06:01:51.645050+00:00",
-    "last_seen": "2026-12-23T19:12:33.088472+00:00",
+    "last_seen": "2026-12-24T06:31:19.462741+00:00",
     "status": "active"
   },
   "647d548a98890676": {
@@ -127460,6 +127469,24 @@
     "unique_ip_count_ever": 1,
     "first_seen": "2026-12-23T19:12:33.088472+00:00",
     "last_seen": "2026-12-23T19:12:33.088472+00:00",
+    "status": "active"
+  },
+  "c1a84392aaed8ffc": {
+    "sequence_hash": "c1a84392aaed8ffc",
+    "cluster_id_last_seen_as": "CLU-008",
+    "is_campaign": false,
+    "campaign_name": null,
+    "campaign_severity": null,
+    "campaign_description": null,
+    "matched_campaigns": [],
+    "ttps": [],
+    "session_count": 1,
+    "unique_ips_ever": [
+      "163.61.110.196"
+    ],
+    "unique_ip_count_ever": 1,
+    "first_seen": "2026-12-24T06:31:19.462741+00:00",
+    "last_seen": "2026-12-24T06:31:19.462741+00:00",
     "status": "active"
   }
 }
