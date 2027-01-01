@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-10-05T04:13:59Z",
+  "generated_at": "2027-01-01T10:42:34Z",
   "corpus_name": "oracle-2026-06-08-onwards",
   "ir_cases": {
-    "total_sessions": 873009,
+    "total_sessions": 1306102,
     "severity_breakdown": {
-      "critical": 6295,
-      "high": 553267,
+      "critical": 12991,
+      "high": 922187,
       "medium": 0,
-      "low": 313447
+      "low": 370924
     }
   },
   "credentials": {
-    "total_attempts": 705703,
-    "unique_username_password_pairs": 126272,
-    "unique_usernames": 20147,
-    "unique_passwords": 70193,
-    "successful_auth_count": 702456,
+    "total_attempts": 1249345,
+    "unique_username_password_pairs": 199021,
+    "unique_usernames": 22764,
+    "unique_passwords": 84019,
+    "successful_auth_count": 1242937,
     "credential_diversity_index": "high"
   },
   "ssh_fingerprints": {
-    "unique_hassh_values": 123,
+    "unique_hassh_values": 176,
     "known_client_families_identified": 5,
-    "sessions_without_kex": 299597,
-    "botnet_signature_matches": 81
+    "sessions_without_kex": 346886,
+    "botnet_signature_matches": 105
   },
   "threat_ips": {
-    "unique_source_ips": 24660,
+    "unique_source_ips": 39830,
     "enriched": false,
     "note": "geo/ASN/abuse-score enrichment not performed by the historical processor \u2014 --skip-enrich is permanent"
   },
   "command_clusters": {
-    "total_clusters": 612,
-    "campaign_clusters": 49,
-    "singleton_clusters": 422,
-    "largest_cluster_session_count": 268067
+    "total_clusters": 10716,
+    "campaign_clusters": 93,
+    "singleton_clusters": 10379,
+    "largest_cluster_session_count": 529677
   }
 }
