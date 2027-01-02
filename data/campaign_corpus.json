@@ -3870,7 +3870,7 @@
   },
   "876deb10d4cf5b5c": {
     "sequence_hash": "876deb10d4cf5b5c",
-    "cluster_id_last_seen_as": "CLU-123",
+    "cluster_id_last_seen_as": "CLU-003",
     "is_campaign": false,
     "campaign_name": null,
     "campaign_severity": null,
@@ -3882,7 +3882,7 @@
         "name": "System Information Discovery"
       }
     ],
-    "session_count": 9223,
+    "session_count": 9351,
     "unique_ips_ever": [
       "103.159.2.113",
       "104.131.242.212",
@@ -3924,6 +3924,7 @@
       "195.178.110.26",
       "2.57.122.164",
       "2.57.122.165",
+      "2.57.122.166",
       "2.57.122.238",
       "2.57.122.53",
       "206.189.116.164",
@@ -3943,9 +3944,9 @@
       "93.123.109.181",
       "93.123.109.183"
     ],
-    "unique_ip_count_ever": 58,
+    "unique_ip_count_ever": 59,
     "first_seen": "2026-08-30T19:18:44.464598+00:00",
-    "last_seen": "2027-01-01T20:13:31.883994+00:00",
+    "last_seen": "2027-01-02T06:54:25.477244+00:00",
     "status": "active"
   },
   "ce810d21e5e52f01": {
@@ -4024,7 +4025,7 @@
   },
   "7ab552f01de999cb": {
     "sequence_hash": "7ab552f01de999cb",
-    "cluster_id_last_seen_as": "CLU-120",
+    "cluster_id_last_seen_as": "CLU-004",
     "is_campaign": false,
     "campaign_name": null,
     "campaign_severity": null,
@@ -4209,7 +4210,7 @@
     ],
     "unique_ip_count_ever": 168,
     "first_seen": "2026-08-30T22:43:41.693829+00:00",
-    "last_seen": "2027-01-01T20:13:31.883994+00:00",
+    "last_seen": "2027-01-02T06:54:25.477244+00:00",
     "status": "active"
   },
   "c32b4937ce8564ea": {
@@ -117392,7 +117393,7 @@
     "unique_ip_count_ever": 1,
     "first_seen": "2026-12-19T05:33:22.933052+00:00",
     "last_seen": "2026-12-19T05:33:22.933052+00:00",
-    "status": "active"
+    "status": "ended"
   },
   "4ceecf8637fce6b3": {
     "sequence_hash": "4ceecf8637fce6b3",
@@ -117419,7 +117420,7 @@
     "unique_ip_count_ever": 1,
     "first_seen": "2026-12-19T05:33:22.933052+00:00",
     "last_seen": "2026-12-19T05:33:22.933052+00:00",
-    "status": "active"
+    "status": "ended"
   },
   "5ebbd3ccbda535e2": {
     "sequence_hash": "5ebbd3ccbda535e2",
@@ -142714,6 +142715,55 @@
     "unique_ip_count_ever": 1,
     "first_seen": "2027-01-01T20:13:31.883994+00:00",
     "last_seen": "2027-01-01T20:13:31.883994+00:00",
+    "status": "active"
+  },
+  "ac376d143bfdf4fe": {
+    "sequence_hash": "ac376d143bfdf4fe",
+    "cluster_id_last_seen_as": "CLU-001",
+    "is_campaign": false,
+    "campaign_name": null,
+    "campaign_severity": null,
+    "campaign_description": null,
+    "matched_campaigns": [],
+    "ttps": [],
+    "session_count": 1,
+    "unique_ips_ever": [
+      "80.94.92.179"
+    ],
+    "unique_ip_count_ever": 1,
+    "first_seen": "2027-01-02T06:54:25.477244+00:00",
+    "last_seen": "2027-01-02T06:54:25.477244+00:00",
+    "status": "active"
+  },
+  "520b57de6d333ce9": {
+    "sequence_hash": "520b57de6d333ce9",
+    "cluster_id_last_seen_as": "CLU-002",
+    "is_campaign": false,
+    "campaign_name": null,
+    "campaign_severity": null,
+    "campaign_description": null,
+    "matched_campaigns": [],
+    "ttps": [
+      {
+        "id": "T1083",
+        "name": "File & Directory Discovery"
+      },
+      {
+        "id": "T1082",
+        "name": "System Information Discovery"
+      },
+      {
+        "id": "T1592",
+        "name": "Gather Victim Host Info"
+      }
+    ],
+    "session_count": 3,
+    "unique_ips_ever": [
+      "157.230.252.135"
+    ],
+    "unique_ip_count_ever": 1,
+    "first_seen": "2027-01-02T06:54:25.477244+00:00",
+    "last_seen": "2027-01-02T06:54:25.477244+00:00",
     "status": "active"
   }
 }
